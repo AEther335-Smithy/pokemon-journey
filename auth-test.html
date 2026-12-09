@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Champion's Log — Account Test</title>
+<style>
+:root{color-scheme:dark;--bg:#101722;--panel:#1b2738;--border:#42536a;--gold:#f9cd51;--muted:#aebed0;--green:#9be7b4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eef2f8;font:16px system-ui,sans-serif}main{max-width:620px;margin:48px auto;padding:20px}header{margin-bottom:24px}h1{color:var(--gold);margin:0;font-size:2rem}h2{margin:0 0 12px}p{line-height:1.5;color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:24px;margin:16px 0}.label{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}label{display:block;margin:16px 0 6px}input,button{font:inherit;border-radius:8px;padding:12px;width:100%}input{border:1px solid var(--border);background:var(--bg);color:#eef2f8}button{border:1px solid var(--gold);background:var(--gold);color:#101722;font-weight:700;cursor:pointer;margin-top:18px}button:disabled{opacity:.5;cursor:wait}a{color:var(--gold)}:focus-visible{outline:3px solid #f9cd51;outline-offset:3px}[hidden]{display:none!important}.notice{padding:12px;border-radius:8px;background:#233044;overflow-wrap:anywhere}.notice.ok{color:var(--green)}.notice.error{color:#ffb4b4}small{color:var(--muted);line-height:1.5;display:block}#accountEmail{overflow-wrap:anywhere}footer{font-size:.85rem;color:var(--muted);margin-top:24px}
+</style></head><body><main><header><div class="label">Private beta · Version 2.4.0</div><h1>Champion's Log</h1><p>Every encounter. Every adventure. Every champion.</p></header>
+<section class="panel"><h2>Account connection test</h2><p>Use the private player account you created in Supabase. Public registration and cloud saving are not included in this test.</p><div id="status" class="notice" role="status" aria-live="polite">Loading authentication library…</div>
+<form id="loginForm" hidden><label for="email">Email address</label><input id="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required><button id="loginButton" type="submit">Sign in</button></form>
+<div id="signedIn" hidden><h3>You're signed in!</h3><p id="accountEmail"></p><small>Authentication test passed. No adventure data has been read or uploaded.</small><button id="logoutButton" type="button">Sign out</button></div></section>
+<section class="panel"><h2>Local progress is safe</h2><p>This separate page does not read, modify, or transfer your existing save. Refreshing this test page ends the local test session; staying signed in across visits will be added later.</p><a href="./index.html">Return to your existing tracker</a></section><footer>Unofficial fan companion project. Not affiliated with Nintendo, Game Freak, Creatures Inc. or The Pokémon Company.</footer></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+'use strict';
+const PROJECT_URL='https://ezyuyarcqbrcmguzogyc.supabase.co';
+const PUBLISHABLE_KEY='sb_publishable_ZmiMm7glxJ_NJxoczcHrVQ_NCFzP-q2';
+const $=id=>document.getElementById(id);
+function status(message,kind=''){ $('status').textContent=message; $('status').className='notice '+kind; }
+let client;
+try{
+ if(!window.supabase?.createClient)throw new Error('Authentication library could not load. Check your internet connection and reload.');
+ client=window.supabase.createClient(PROJECT_URL,PUBLISHABLE_KEY,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}});
+ $('loginForm').hidden=false; status('Ready to test your account.');
+}catch(error){status(error.message,'error');}
+$('loginForm').addEventListener('submit',async event=>{
+ event.preventDefault(); if(!client)return;
+ $('loginButton').disabled=true; status('Signing in…');
+ const email=$('email').value.trim(),password=$('password').value;
+ try{
+  const {data,error}=await client.auth.signInWithPassword({email,password});
+  if(error)throw error;
+  if(!data.user||!data.session)throw new Error('No authenticated session was returned.');
+  $('accountEmail').textContent=data.user.email||'Authenticated trainer';
+  $('loginForm').hidden=true; $('signedIn').hidden=false;
+  status('Success — Supabase authenticated your account.','ok');
+ }catch(error){status('Sign-in failed: '+(error.message||'Unknown error'),'error');}
+ finally{$('password').value='';$('loginButton').disabled=false;}
+});
+$('logoutButton').addEventListener('click',async()=>{
+ $('logoutButton').disabled=true; status('Signing out…');
+ try{const {error}=await client.auth.signOut({scope:'local'});if(error)throw error;
+ $('signedIn').hidden=true;$('accountEmail').textContent='';$('loginForm').hidden=false;status('Signed out successfully.','ok');
+ }catch(error){status('Sign-out failed: '+(error.message||'Unknown error'),'error');}
+ finally{$('logoutButton').disabled=false;}
+});
+</script></body></html>
