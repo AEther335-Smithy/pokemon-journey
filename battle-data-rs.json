@@ -1,0 +1,1603 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "rs-rival1",
+      "name": "May / Brendan",
+      "location": "Route 103",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
+      "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
+      "sprite": "may",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 255,
+            "level": 5,
+            "moves": "Scratch \u00b7 Growl",
+            "ability": "Blaze",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 258,
+            "level": 5,
+            "moves": "Tackle \u00b7 Growl",
+            "ability": "Torrent",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 252,
+            "level": 5,
+            "moves": "Pound \u00b7 Leer",
+            "ability": "Overgrow",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-roxanne",
+      "name": "Roxanne",
+      "location": "Rustboro City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 74,
+          "level": 14,
+          "moves": "Tackle \u00b7 Defense Curl \u00b7 Rock Throw \u00b7 Rock Tomb",
+          "ability": "Rock Head or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 299,
+          "level": 15,
+          "moves": "Tackle \u00b7 Harden \u00b7 Rock Throw \u00b7 Rock Tomb",
+          "ability": "Sturdy or Magnet Pull",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-brawly",
+      "name": "Brawly",
+      "location": "Dewford Town",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 66,
+          "level": 17,
+          "moves": "Leer \u00b7 Karate Chop \u00b7 Seismic Toss \u00b7 Bulk Up",
+          "ability": "Guts",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 296,
+          "level": 18,
+          "moves": "Arm Thrust \u00b7 Knock Off \u00b7 Sand Attack \u00b7 Bulk Up",
+          "ability": "Thick Fat or Guts",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-rival2",
+      "name": "May / Brendan",
+      "location": "Route 110",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
+      "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
+      "sprite": "may",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 320,
+            "level": 18,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 285,
+            "level": 18,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 256,
+            "level": 20,
+            "moves": "",
+            "ability": "Blaze",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 285,
+            "level": 18,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 322,
+            "level": 18,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 259,
+            "level": 20,
+            "moves": "",
+            "ability": "Torrent",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 320,
+            "level": 18,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 322,
+            "level": 18,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 253,
+            "level": 20,
+            "moves": "",
+            "ability": "Overgrow",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-wally1",
+      "name": "Wally",
+      "location": "Mauville City",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 280,
+          "level": 16,
+          "moves": "Growl \u00b7 Confusion \u00b7 Double Team \u00b7 Teleport",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-wattson",
+      "name": "Wattson",
+      "location": "Mauville City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 81,
+          "level": 22,
+          "moves": "Supersonic \u00b7 Sonic Boom \u00b7 Thunder Shock \u00b7 Thunder Wave",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 100,
+          "level": 20,
+          "moves": "Rollout \u00b7 Self-Destruct \u00b7 Spark \u00b7 Sonic Boom",
+          "ability": "Soundproof or Static",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 82,
+          "level": 23,
+          "moves": "Supersonic \u00b7 Sonic Boom \u00b7 Shock Wave \u00b7 Thunder Wave",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-tabitha1",
+      "name": "Tabitha",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 20,
+          "moves": "Growl \u00b7 Tackle \u00b7 Ember \u00b7 Magnitude",
+          "ability": "Oblivious",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 261,
+          "level": 20,
+          "moves": "Howl \u00b7 Sand Attack \u00b7 Bite \u00b7 Odor Sleuth",
+          "ability": "Run Away",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 322,
+          "level": 20,
+          "moves": "Growl \u00b7 Tackle \u00b7 Ember \u00b7 Magnitude",
+          "ability": "Oblivious",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "tabitha"
+    },
+    {
+      "id": "rs-matt1",
+      "name": "Matt",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 318,
+          "level": 20,
+          "moves": "Bite \u00b7 Rage \u00b7 Focus Energy \u00b7 Scary Face",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 261,
+          "level": 20,
+          "moves": "Howl \u00b7 Sand Attack \u00b7 Bite \u00b7 Odor Sleuth",
+          "ability": "Run Away",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 318,
+          "level": 20,
+          "moves": "Bite \u00b7 Rage \u00b7 Focus Energy \u00b7 Scary Face",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "matt"
+    },
+    {
+      "id": "rs-maxie1",
+      "name": "Maxie",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 24,
+          "moves": "Sand Attack \u00b7 Bite \u00b7 Odor Sleuth \u00b7 Roar",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 24,
+          "moves": "Supersonic \u00b7 Astonish \u00b7 Bite \u00b7 Wing Attack",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 25,
+          "moves": "Ember \u00b7 Magnitude \u00b7 Focus Energy",
+          "ability": "Magma Armor",
+          "abilityBasis": "Only regular species ability in Generation III",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "Camerupt fourth move not verified.",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "maxie"
+    },
+    {
+      "id": "rs-archie1",
+      "name": "Archie",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 24,
+          "moves": "Sand Attack \u00b7 Bite \u00b7 Odor Sleuth \u00b7 Roar",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 24,
+          "moves": "Supersonic \u00b7 Astonish \u00b7 Bite \u00b7 Wing Attack",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 25,
+          "moves": "Rage \u00b7 Focus Energy \u00b7 Scary Face \u00b7 Crunch",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "archie"
+    },
+    {
+      "id": "rs-flannery",
+      "name": "Flannery",
+      "location": "Lavaridge Town",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 218,
+          "level": 26,
+          "moves": "Overheat \u00b7 Smog \u00b7 Light Screen \u00b7 Sunny Day",
+          "ability": "Magma Armor or Flame Body",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 218,
+          "level": 26,
+          "moves": "Flamethrower \u00b7 Rock Slide \u00b7 Light Screen \u00b7 Sunny Day",
+          "ability": "Magma Armor or Flame Body",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 324,
+          "level": 28,
+          "moves": "Overheat \u00b7 Body Slam \u00b7 Flail \u00b7 Attract",
+          "ability": "White Smoke",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-norman",
+      "name": "Norman",
+      "location": "Petalburg City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 289,
+          "level": 28,
+          "moves": "Encore \u00b7 Facade \u00b7 Yawn \u00b7 Feint Attack",
+          "ability": "Truant",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 288,
+          "level": 30,
+          "moves": "Slash \u00b7 Feint Attack \u00b7 Facade \u00b7 Encore",
+          "ability": "Vital Spirit",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 289,
+          "level": 31,
+          "moves": "Focus Punch \u00b7 Slack Off \u00b7 Facade \u00b7 Feint Attack",
+          "ability": "Truant",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-courtney1",
+      "name": "Courtney",
+      "location": "Weather Institute",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 28,
+          "moves": "Tackle \u00b7 Ember \u00b7 Magnitude \u00b7 Focus Energy",
+          "ability": "Oblivious",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 28,
+          "moves": "Bite \u00b7 Odor Sleuth \u00b7 Roar \u00b7 Swagger",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "courtney"
+    },
+    {
+      "id": "rs-shelly1",
+      "name": "Shelly",
+      "location": "Weather Institute",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 318,
+          "level": 28,
+          "moves": "Focus Energy \u00b7 Scary Face \u00b7 Crunch \u00b7 Screech",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 28,
+          "moves": "Bite \u00b7 Odor Sleuth \u00b7 Roar \u00b7 Swagger",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "shelly"
+    },
+    {
+      "id": "rs-rival3",
+      "name": "May / Brendan",
+      "location": "Route 119",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
+      "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
+      "sprite": "may",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 320,
+            "level": 29,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 285,
+            "level": 29,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 256,
+            "level": 31,
+            "moves": "",
+            "ability": "Blaze",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 285,
+            "level": 29,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 322,
+            "level": 29,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 259,
+            "level": 31,
+            "moves": "",
+            "ability": "Torrent",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 322,
+            "level": 29,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 320,
+            "level": 29,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 253,
+            "level": 31,
+            "moves": "",
+            "ability": "Overgrow",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-winona",
+      "name": "Winona",
+      "location": "Fortree City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 277,
+          "level": 31,
+          "moves": "Quick Attack \u00b7 Aerial Ace \u00b7 Double Team \u00b7 Endeavor",
+          "ability": "Guts",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 279,
+          "level": 30,
+          "moves": "Water Gun \u00b7 Supersonic \u00b7 Protect \u00b7 Aerial Ace",
+          "ability": "Keen Eye",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 227,
+          "level": 32,
+          "moves": "Sand Attack \u00b7 Fury Attack \u00b7 Steel Wing \u00b7 Aerial Ace",
+          "ability": "Keen Eye or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 334,
+          "level": 33,
+          "moves": "Earthquake \u00b7 Dragon Breath \u00b7 Dragon Dance \u00b7 Aerial Ace",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-rival4",
+      "name": "May / Brendan",
+      "location": "Lilycove City",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
+      "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
+      "sprite": "may",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 277,
+            "level": 31,
+            "moves": "",
+            "ability": "Guts",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 320,
+            "level": 32,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 285,
+            "level": 32,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 256,
+            "level": 34,
+            "moves": "",
+            "ability": "Blaze",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 277,
+            "level": 31,
+            "moves": "",
+            "ability": "Guts",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 285,
+            "level": 32,
+            "moves": "",
+            "ability": "Effect Spore",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 322,
+            "level": 32,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 259,
+            "level": 34,
+            "moves": "",
+            "ability": "Torrent",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 277,
+            "level": 31,
+            "moves": "",
+            "ability": "Guts",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 322,
+            "level": 32,
+            "moves": "",
+            "ability": "Oblivious",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          },
+          {
+            "id": 320,
+            "level": 32,
+            "moves": "",
+            "ability": "Water Veil or Oblivious",
+            "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+            "item": "None"
+          },
+          {
+            "id": 253,
+            "level": 34,
+            "moves": "",
+            "ability": "Overgrow",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rs-tabitha2",
+      "name": "Tabitha",
+      "location": "Magma Hideout",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 32,
+          "moves": "Magnitude \u00b7 Focus Energy \u00b7 Take Down \u00b7 Amnesia",
+          "ability": "Oblivious",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 32,
+          "moves": "Odor Sleuth \u00b7 Roar \u00b7 Swagger \u00b7 Scary Face",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 32,
+          "moves": "Magnitude \u00b7 Focus Energy \u00b7 Take Down \u00b7 Amnesia",
+          "ability": "Magma Armor",
+          "abilityBasis": "Only regular species ability in Generation III",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "tabitha"
+    },
+    {
+      "id": "rs-matt2",
+      "name": "Matt",
+      "location": "Aqua Hideout",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 318,
+          "level": 32,
+          "moves": "Scary Face \u00b7 Crunch \u00b7 Screech \u00b7 Take Down",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 32,
+          "moves": "Odor Sleuth \u00b7 Roar \u00b7 Swagger \u00b7 Scary Face",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 32,
+          "moves": "Focus Energy \u00b7 Scary Face \u00b7 Crunch \u00b7 Screech",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "matt"
+    },
+    {
+      "id": "rs-tateliza",
+      "name": "Tate & Liza",
+      "location": "Mossdeep City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 337,
+          "level": 42,
+          "moves": "Light Screen \u00b7 Psychic \u00b7 Hypnosis \u00b7 Calm Mind",
+          "ability": "Levitate",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 338,
+          "level": 42,
+          "moves": "Sunny Day \u00b7 Solar Beam \u00b7 Psychic \u00b7 Flamethrower",
+          "ability": "Levitate",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified.",
+      "sprite": "tateandliza"
+    },
+    {
+      "id": "rs-courtney2",
+      "name": "Courtney",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 323,
+          "level": 38,
+          "moves": "Take Down \u00b7 Amnesia \u00b7 Rock Slide \u00b7 Earthquake",
+          "ability": "Magma Armor",
+          "abilityBasis": "Only regular species ability in Generation III",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 38,
+          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "courtney"
+    },
+    {
+      "id": "rs-shelly2",
+      "name": "Shelly",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 319,
+          "level": 38,
+          "moves": "Crunch \u00b7 Screech \u00b7 Slash \u00b7 Taunt",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 38,
+          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "shelly"
+    },
+    {
+      "id": "rs-maxie2",
+      "name": "Maxie",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 41,
+          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 41,
+          "moves": "Bite \u00b7 Wing Attack \u00b7 Confuse Ray \u00b7 Air Cutter",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 43,
+          "moves": "Take Down \u00b7 Amnesia \u00b7 Rock Slide \u00b7 Earthquake",
+          "ability": "Magma Armor",
+          "abilityBasis": "Only regular species ability in Generation III",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "ruby"
+      ],
+      "sprite": "maxie"
+    },
+    {
+      "id": "rs-archie2",
+      "name": "Archie",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 41,
+          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 41,
+          "moves": "Bite \u00b7 Wing Attack \u00b7 Confuse Ray \u00b7 Air Cutter",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 43,
+          "moves": "Screech \u00b7 Slash \u00b7 Taunt \u00b7 Swagger",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/teamaquamagma.shtml",
+      "note": "",
+      "versions": [
+        "sapphire"
+      ],
+      "sprite": "archie"
+    },
+    {
+      "id": "rs-wallace",
+      "name": "Wallace",
+      "location": "Sootopolis City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 370,
+          "level": 40,
+          "moves": "Water Pulse \u00b7 Attract \u00b7 Sweet Kiss \u00b7 Flail",
+          "ability": "Swift Swim",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 340,
+          "level": 42,
+          "moves": "Rain Dance \u00b7 Water Pulse \u00b7 Amnesia \u00b7 Earthquake",
+          "ability": "Oblivious",
+          "abilityBasis": "Only regular species ability in Generation III",
+          "item": ""
+        },
+        {
+          "id": 364,
+          "level": 40,
+          "moves": "Encore \u00b7 Body Slam \u00b7 Aurora Beam \u00b7 Water Pulse",
+          "ability": "Thick Fat",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        },
+        {
+          "id": 119,
+          "level": 42,
+          "moves": "Water Pulse \u00b7 Rain Dance \u00b7 Fury Attack \u00b7 Horn Drill",
+          "ability": "Swift Swim or Water Veil",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": ""
+        },
+        {
+          "id": 350,
+          "level": 43,
+          "moves": "Water Pulse \u00b7 Twister \u00b7 Recover \u00b7 Ice Beam",
+          "ability": "Marvel Scale",
+          "abilityBasis": "Generation III species ability",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "rs-wally2",
+      "name": "Wally",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 334,
+          "level": 44,
+          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 43,
+          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 44,
+          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 41,
+          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 45,
+          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-sidney",
+      "name": "Sidney",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 262,
+          "level": 46,
+          "moves": "Roar \u00b7 Take Down \u00b7 Sand Attack \u00b7 Crunch",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 275,
+          "level": 48,
+          "moves": "Fake Out \u00b7 Double Team \u00b7 Swagger \u00b7 Extrasensory",
+          "ability": "Chlorophyll or Early Bird",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 332,
+          "level": 46,
+          "moves": "Leech Seed \u00b7 Feint Attack \u00b7 Needle Arm \u00b7 Cotton Spore",
+          "ability": "Sand Veil",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 319,
+          "level": 48,
+          "moves": "Crunch \u00b7 Swagger \u00b7 Surf \u00b7 Slash",
+          "ability": "Rough Skin",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 359,
+          "level": 49,
+          "moves": "Aerial Ace \u00b7 Snatch \u00b7 Swords Dance \u00b7 Slash",
+          "ability": "Pressure",
+          "abilityBasis": "Generation III species ability",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-phoebe",
+      "name": "Phoebe",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 356,
+          "level": 48,
+          "moves": "Shadow Punch \u00b7 Confuse Ray \u00b7 Curse \u00b7 Future Sight",
+          "ability": "Pressure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 354,
+          "level": 49,
+          "moves": "Shadow Ball \u00b7 Spite \u00b7 Feint Attack",
+          "ability": "Insomnia",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 302,
+          "level": 50,
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Attract \u00b7 Feint Attack",
+          "ability": "Keen Eye",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 354,
+          "level": 49,
+          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Toxic \u00b7 Skill Swap",
+          "ability": "Insomnia",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 356,
+          "level": 51,
+          "moves": "Shadow Ball \u00b7 Ice Beam \u00b7 Confuse Ray \u00b7 Earthquake",
+          "ability": "Pressure",
+          "abilityBasis": "Generation III species ability",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
+      "note": "First Banette fourth move not verified."
+    },
+    {
+      "id": "rs-glacia",
+      "name": "Glacia",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 362,
+          "level": 50,
+          "moves": "Light Screen \u00b7 Crunch \u00b7 Hail \u00b7 Ice Beam",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 364,
+          "level": 50,
+          "moves": "Surf \u00b7 Body Slam \u00b7 Hail \u00b7 Ice Ball",
+          "ability": "Thick Fat",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 364,
+          "level": 52,
+          "moves": "Attract \u00b7 Dive \u00b7 Hail \u00b7 Blizzard",
+          "ability": "Thick Fat",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 362,
+          "level": 52,
+          "moves": "Shadow Ball \u00b7 Crunch \u00b7 Hail \u00b7 Ice Beam",
+          "ability": "Inner Focus",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 365,
+          "level": 53,
+          "moves": "Surf \u00b7 Body Slam \u00b7 Blizzard \u00b7 Sheer Cold",
+          "ability": "Thick Fat",
+          "abilityBasis": "Generation III species ability",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-drake",
+      "name": "Drake",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 372,
+          "level": 52,
+          "moves": "Rock Tomb \u00b7 Dragon Claw \u00b7 Protect \u00b7 Crunch",
+          "ability": "Rock Head",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 334,
+          "level": 54,
+          "moves": "Take Down \u00b7 Dragon Breath \u00b7 Dragon Dance \u00b7 Refresh",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "moves": "Dig \u00b7 Dragon Breath \u00b7 Fly \u00b7 Sandstorm",
+          "ability": "Levitate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "moves": "Flamethrower \u00b7 Crunch \u00b7 Dragon Breath \u00b7 Sand Attack",
+          "ability": "Levitate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 373,
+          "level": 55,
+          "moves": "Flamethrower \u00b7 Dragon Claw \u00b7 Fly \u00b7 Crunch",
+          "ability": "Intimidate",
+          "abilityBasis": "Generation III species ability",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-steven",
+      "name": "Steven",
+      "location": "Ever Grande City",
+      "category": "Champion",
+      "phase": "Pok\u00e9mon League",
+      "team": [
+        {
+          "id": 227,
+          "level": 57,
+          "moves": "Toxic \u00b7 Aerial Ace \u00b7 Spikes \u00b7 Steel Wing",
+          "ability": "Keen Eye or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 344,
+          "level": 55,
+          "moves": "Reflect \u00b7 Light Screen \u00b7 Ancient Power \u00b7 Earthquake",
+          "ability": "Levitate",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 306,
+          "level": 56,
+          "moves": "Thunder \u00b7 Earthquake \u00b7 Solar Beam \u00b7 Dragon Claw",
+          "ability": "Sturdy or Rock Head",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 346,
+          "level": 56,
+          "moves": "Giga Drain \u00b7 Ancient Power \u00b7 Sludge Bomb \u00b7 Confuse Ray",
+          "ability": "Suction Cups",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 348,
+          "level": 56,
+          "moves": "Water Pulse \u00b7 Ancient Power \u00b7 Aerial Ace \u00b7 Slash",
+          "ability": "Battle Armor",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 376,
+          "level": 58,
+          "moves": "Earthquake \u00b7 Psychic \u00b7 Meteor Mash \u00b7 Hyper Beam",
+          "ability": "Clear Body",
+          "abilityBasis": "Generation III species ability",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
+      "note": ""
+    },
+    {
+      "id": "rs-wally-rematch1",
+      "name": "Wally \u2014 Rematch 1",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 334,
+          "level": 47,
+          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 46,
+          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 47,
+          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 44,
+          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 48,
+          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": "",
+      "sprite": "wally"
+    },
+    {
+      "id": "rs-wally-rematch2",
+      "name": "Wally \u2014 Rematch 2",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 334,
+          "level": 50,
+          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 49,
+          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 50,
+          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 47,
+          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 51,
+          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": "",
+      "sprite": "wally"
+    },
+    {
+      "id": "rs-wally-rematch3",
+      "name": "Wally \u2014 Rematch 3",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 334,
+          "level": 53,
+          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 52,
+          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 53,
+          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 50,
+          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 54,
+          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": "",
+      "sprite": "wally"
+    },
+    {
+      "id": "rs-wally-rematch4",
+      "name": "Wally \u2014 Rematch 4",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 334,
+          "level": 56,
+          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 301,
+          "level": 55,
+          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Generation III species ability",
+          "item": "None"
+        },
+        {
+          "id": 315,
+          "level": 56,
+          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 82,
+          "level": 53,
+          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        },
+        {
+          "id": 282,
+          "level": 57,
+          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/rubysapphire/wally.shtml",
+      "note": "",
+      "sprite": "wally"
+    }
+  ]
+}
