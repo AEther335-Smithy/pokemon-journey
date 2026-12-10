@@ -1,0 +1,1277 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "silver1",
+      "name": "Silver",
+      "location": "Cherrygrove City",
+      "category": "Rival",
+      "phase": "Johto",
+      "team": [],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 155,
+            "level": 5
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 158,
+            "level": 5
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 152,
+            "level": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "falkner",
+      "name": "Falkner",
+      "location": "Violet City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 16,
+          "level": 9
+        },
+        {
+          "id": 17,
+          "level": 13
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "proton1",
+      "name": "Proton",
+      "location": "Slowpoke Well",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 41,
+          "level": 8
+        },
+        {
+          "id": 109,
+          "level": 12
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "silver2",
+      "name": "Silver",
+      "location": "Azalea Town",
+      "category": "Rival",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 92,
+          "level": 14
+        },
+        {
+          "id": 41,
+          "level": 16
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 92,
+            "level": 14
+          },
+          {
+            "id": 41,
+            "level": 16
+          },
+          {
+            "id": 156,
+            "level": 18
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 92,
+            "level": 14
+          },
+          {
+            "id": 41,
+            "level": 16
+          },
+          {
+            "id": 159,
+            "level": 18
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 92,
+            "level": 14
+          },
+          {
+            "id": 41,
+            "level": 16
+          },
+          {
+            "id": 153,
+            "level": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "bugsy",
+      "name": "Bugsy",
+      "location": "Azalea Town",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 123,
+          "level": 17
+        },
+        {
+          "id": 14,
+          "level": 15
+        },
+        {
+          "id": 11,
+          "level": 15
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "whitney",
+      "name": "Whitney",
+      "location": "Goldenrod City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 35,
+          "level": 17
+        },
+        {
+          "id": 241,
+          "level": 19
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "silver3",
+      "name": "Silver",
+      "location": "Burned Tower",
+      "category": "Rival",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 92,
+          "level": 20
+        },
+        {
+          "id": 41,
+          "level": 20
+        },
+        {
+          "id": 81,
+          "level": 18
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 92,
+            "level": 20
+          },
+          {
+            "id": 41,
+            "level": 20
+          },
+          {
+            "id": 81,
+            "level": 18
+          },
+          {
+            "id": 156,
+            "level": 22
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 92,
+            "level": 20
+          },
+          {
+            "id": 41,
+            "level": 20
+          },
+          {
+            "id": 81,
+            "level": 18
+          },
+          {
+            "id": 159,
+            "level": 22
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 92,
+            "level": 20
+          },
+          {
+            "id": 41,
+            "level": 20
+          },
+          {
+            "id": 81,
+            "level": 18
+          },
+          {
+            "id": 153,
+            "level": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "morty",
+      "name": "Morty",
+      "location": "Ecruteak City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 92,
+          "level": 21
+        },
+        {
+          "id": 93,
+          "level": 21
+        },
+        {
+          "id": 94,
+          "level": 25
+        },
+        {
+          "id": 93,
+          "level": 23
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "chuck",
+      "name": "Chuck",
+      "location": "Cianwood City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 57,
+          "level": 29
+        },
+        {
+          "id": 62,
+          "level": 31
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "location": "Olivine City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 81,
+          "level": 30
+        },
+        {
+          "id": 81,
+          "level": 30
+        },
+        {
+          "id": 208,
+          "level": 35
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "petrel1",
+      "name": "Petrel",
+      "location": "Mahogany Hideout",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 41,
+          "level": 22
+        },
+        {
+          "id": 109,
+          "level": 22
+        },
+        {
+          "id": 20,
+          "level": 24
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "ariana1",
+      "name": "Ariana",
+      "location": "Mahogany Hideout",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 24,
+          "level": 25
+        },
+        {
+          "id": 44,
+          "level": 25
+        },
+        {
+          "id": 198,
+          "level": 27
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": "Double battle alongside Lance; this lists Ariana’s team only."
+    },
+    {
+      "id": "pryce",
+      "name": "Pryce",
+      "location": "Mahogany Town",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 86,
+          "level": 30
+        },
+        {
+          "id": 87,
+          "level": 32
+        },
+        {
+          "id": 221,
+          "level": 34
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "petrel2",
+      "name": "Petrel",
+      "location": "Goldenrod Radio Tower",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 109,
+          "level": 30
+        },
+        {
+          "id": 109,
+          "level": 30
+        },
+        {
+          "id": 109,
+          "level": 30
+        },
+        {
+          "id": 109,
+          "level": 30
+        },
+        {
+          "id": 109,
+          "level": 30
+        },
+        {
+          "id": 110,
+          "level": 32
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "silver4",
+      "name": "Silver",
+      "location": "Goldenrod Underground",
+      "category": "Rival",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 42,
+          "level": 32
+        },
+        {
+          "id": 81,
+          "level": 30
+        },
+        {
+          "id": 93,
+          "level": 32
+        },
+        {
+          "id": 215,
+          "level": 34
+        }
+      ],
+      "source": "https://dexvoyage.com/bosses/heartgold-soulsilver/rival-goldenrod-underground/",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 42,
+            "level": 32,
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+          },
+          {
+            "id": 81,
+            "level": 30,
+            "moves": "Supersonic / Spark / Sonic Boom / Thunder Wave"
+          },
+          {
+            "id": 93,
+            "level": 32,
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+          },
+          {
+            "id": 215,
+            "level": 34,
+            "moves": "Icy Wind / Quick Attack / Fury Swipes / Feint Attack"
+          },
+          {
+            "id": 156,
+            "level": 34,
+            "moves": "Smokescreen / Swift / Quick Attack / Flame Wheel"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 42,
+            "level": 30,
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+          },
+          {
+            "id": 81,
+            "level": 28,
+            "moves": "Supersonic / Spark / Sonic Boom / Thunder Wave"
+          },
+          {
+            "id": 93,
+            "level": 30,
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+          },
+          {
+            "id": 215,
+            "level": 32,
+            "moves": "Icy Wind / Quick Attack / Fury Swipes / Feint Attack"
+          },
+          {
+            "id": 160,
+            "level": 32,
+            "moves": "Ice Fang / Water Gun / Crunch / Thrash"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 42,
+            "level": 32,
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+          },
+          {
+            "id": 81,
+            "level": 30,
+            "moves": "Supersonic / Spark / Sonic Boom / Thunder Wave"
+          },
+          {
+            "id": 93,
+            "level": 32,
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+          },
+          {
+            "id": 215,
+            "level": 34,
+            "moves": "Icy Wind / Quick Attack / Fury Swipes / Feint Attack"
+          },
+          {
+            "id": 154,
+            "level": 34,
+            "moves": "Reflect / Synthesis / Poison Powder / Petal Dance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proton2",
+      "name": "Proton",
+      "location": "Goldenrod Radio Tower",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 42,
+          "level": 28
+        },
+        {
+          "id": 110,
+          "level": 33
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "ariana2",
+      "name": "Ariana",
+      "location": "Goldenrod Radio Tower",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 24,
+          "level": 28
+        },
+        {
+          "id": 45,
+          "level": 28
+        },
+        {
+          "id": 198,
+          "level": 33
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "location": "Goldenrod Radio Tower",
+      "category": "Team Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 228,
+          "level": 35
+        },
+        {
+          "id": 109,
+          "level": 35
+        },
+        {
+          "id": 229,
+          "level": 38
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
+      "note": ""
+    },
+    {
+      "id": "clair",
+      "name": "Clair",
+      "location": "Blackthorn City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 130,
+          "level": 38
+        },
+        {
+          "id": 148,
+          "level": 38
+        },
+        {
+          "id": 148,
+          "level": 38
+        },
+        {
+          "id": 230,
+          "level": 41
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "silver5",
+      "name": "Silver",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 215,
+          "level": 36
+        },
+        {
+          "id": 42,
+          "level": 38
+        },
+        {
+          "id": 82,
+          "level": 37
+        },
+        {
+          "id": 64,
+          "level": 37
+        },
+        {
+          "id": 93,
+          "level": 37
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 215,
+            "level": 36
+          },
+          {
+            "id": 42,
+            "level": 38
+          },
+          {
+            "id": 82,
+            "level": 37
+          },
+          {
+            "id": 64,
+            "level": 37
+          },
+          {
+            "id": 93,
+            "level": 37
+          },
+          {
+            "id": 157,
+            "level": 40
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 215,
+            "level": 36
+          },
+          {
+            "id": 42,
+            "level": 38
+          },
+          {
+            "id": 82,
+            "level": 37
+          },
+          {
+            "id": 64,
+            "level": 37
+          },
+          {
+            "id": 93,
+            "level": 37
+          },
+          {
+            "id": 160,
+            "level": 40
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 215,
+            "level": 36
+          },
+          {
+            "id": 42,
+            "level": 38
+          },
+          {
+            "id": 82,
+            "level": 37
+          },
+          {
+            "id": 64,
+            "level": 37
+          },
+          {
+            "id": 93,
+            "level": 37
+          },
+          {
+            "id": 154,
+            "level": 40
+          }
+        ]
+      }
+    },
+    {
+      "id": "will",
+      "name": "Will",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 178,
+          "level": 40
+        },
+        {
+          "id": 124,
+          "level": 41
+        },
+        {
+          "id": 103,
+          "level": 41
+        },
+        {
+          "id": 80,
+          "level": 41
+        },
+        {
+          "id": 178,
+          "level": 42
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "koga",
+      "name": "Koga",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 168,
+          "level": 40
+        },
+        {
+          "id": 49,
+          "level": 41
+        },
+        {
+          "id": 205,
+          "level": 43
+        },
+        {
+          "id": 89,
+          "level": 42
+        },
+        {
+          "id": 169,
+          "level": 44
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 237,
+          "level": 42
+        },
+        {
+          "id": 106,
+          "level": 42
+        },
+        {
+          "id": 107,
+          "level": 42
+        },
+        {
+          "id": 95,
+          "level": 43
+        },
+        {
+          "id": 68,
+          "level": 46
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "karen",
+      "name": "Karen",
+      "location": "Pokémon League",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 197,
+          "level": 42
+        },
+        {
+          "id": 45,
+          "level": 42
+        },
+        {
+          "id": 94,
+          "level": 45
+        },
+        {
+          "id": 198,
+          "level": 44
+        },
+        {
+          "id": 229,
+          "level": 47
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "lance",
+      "name": "Lance",
+      "location": "Pokémon League",
+      "category": "Champion",
+      "phase": "League",
+      "team": [
+        {
+          "id": 130,
+          "level": 46
+        },
+        {
+          "id": 149,
+          "level": 49
+        },
+        {
+          "id": 149,
+          "level": 49
+        },
+        {
+          "id": 142,
+          "level": 48
+        },
+        {
+          "id": 6,
+          "level": 48
+        },
+        {
+          "id": 149,
+          "level": 50
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "surge",
+      "name": "Lt. Surge",
+      "location": "Vermilion City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 26,
+          "level": 51
+        },
+        {
+          "id": 101,
+          "level": 47
+        },
+        {
+          "id": 82,
+          "level": 47
+        },
+        {
+          "id": 101,
+          "level": 47
+        },
+        {
+          "id": 125,
+          "level": 53
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "sabrina",
+      "name": "Sabrina",
+      "location": "Saffron City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 196,
+          "level": 53
+        },
+        {
+          "id": 122,
+          "level": 53
+        },
+        {
+          "id": 65,
+          "level": 55
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "misty",
+      "name": "Misty",
+      "location": "Cerulean City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 55,
+          "level": 49
+        },
+        {
+          "id": 195,
+          "level": 49
+        },
+        {
+          "id": 131,
+          "level": 52
+        },
+        {
+          "id": 121,
+          "level": 54
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "erika",
+      "name": "Erika",
+      "location": "Celadon City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 189,
+          "level": 51
+        },
+        {
+          "id": 114,
+          "level": 52
+        },
+        {
+          "id": 71,
+          "level": 56
+        },
+        {
+          "id": 182,
+          "level": 56
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "janine",
+      "name": "Janine",
+      "location": "Fuchsia City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 169,
+          "level": 47
+        },
+        {
+          "id": 110,
+          "level": 44
+        },
+        {
+          "id": 168,
+          "level": 47
+        },
+        {
+          "id": 168,
+          "level": 47
+        },
+        {
+          "id": 49,
+          "level": 50
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "brock",
+      "name": "Brock",
+      "location": "Pewter City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 75,
+          "level": 51
+        },
+        {
+          "id": 111,
+          "level": 51
+        },
+        {
+          "id": 139,
+          "level": 53
+        },
+        {
+          "id": 95,
+          "level": 54
+        },
+        {
+          "id": 141,
+          "level": 52
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "blaine",
+      "name": "Blaine",
+      "location": "Seafoam Islands",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 219,
+          "level": 54
+        },
+        {
+          "id": 126,
+          "level": 54
+        },
+        {
+          "id": 78,
+          "level": 59
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "location": "Viridian City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 103,
+          "level": 55
+        },
+        {
+          "id": 59,
+          "level": 58
+        },
+        {
+          "id": 112,
+          "level": 58
+        },
+        {
+          "id": 130,
+          "level": 52
+        },
+        {
+          "id": 68,
+          "level": 56
+        },
+        {
+          "id": 18,
+          "level": 60
+        }
+      ],
+      "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
+      "note": ""
+    },
+    {
+      "id": "silver6",
+      "name": "Silver",
+      "location": "Mt. Moon",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 215,
+          "level": 46
+        },
+        {
+          "id": 42,
+          "level": 47
+        },
+        {
+          "id": 82,
+          "level": 46
+        },
+        {
+          "id": 65,
+          "level": 48
+        },
+        {
+          "id": 94,
+          "level": 48
+        }
+      ],
+      "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
+      "note": "",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 215,
+            "level": 46
+          },
+          {
+            "id": 42,
+            "level": 47
+          },
+          {
+            "id": 82,
+            "level": 46
+          },
+          {
+            "id": 65,
+            "level": 48
+          },
+          {
+            "id": 94,
+            "level": 48
+          },
+          {
+            "id": 157,
+            "level": 50
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 215,
+            "level": 46
+          },
+          {
+            "id": 42,
+            "level": 47
+          },
+          {
+            "id": 82,
+            "level": 46
+          },
+          {
+            "id": 65,
+            "level": 48
+          },
+          {
+            "id": 94,
+            "level": 48
+          },
+          {
+            "id": 160,
+            "level": 50
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 215,
+            "level": 46
+          },
+          {
+            "id": 42,
+            "level": 47
+          },
+          {
+            "id": 82,
+            "level": 46
+          },
+          {
+            "id": 65,
+            "level": 48
+          },
+          {
+            "id": 94,
+            "level": 48
+          },
+          {
+            "id": 154,
+            "level": 50
+          }
+        ]
+      }
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "location": "Mt. Silver summit",
+      "category": "Special",
+      "phase": "Final battle",
+      "team": [
+        {
+          "id": 25,
+          "level": 88,
+          "item": "Light Ball"
+        },
+        {
+          "id": 131,
+          "level": 80
+        },
+        {
+          "id": 143,
+          "level": 82
+        },
+        {
+          "id": 3,
+          "level": 84
+        },
+        {
+          "id": 6,
+          "level": 84
+        },
+        {
+          "id": 9,
+          "level": 84
+        }
+      ],
+      "source": "https://dexvoyage.com/bosses/heartgold-soulsilver/red/",
+      "note": ""
+    }
+  ]
+}
