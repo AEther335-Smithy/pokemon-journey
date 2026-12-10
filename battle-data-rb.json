@@ -1131,7 +1131,7 @@
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
       "note": "",
       "movesSource": "https://gardenflouer.com/lab/trainers",
-      "sprite": "lorelei-gen1rb"
+      "sprite": "lorelei-gen3"
     },
     {
       "id": "rb-bruno",
@@ -1226,7 +1226,7 @@
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
       "note": "",
       "movesSource": "https://gardenflouer.com/lab/trainers",
-      "sprite": "agatha-gen1rb"
+      "sprite": "agatha-gen3"
     },
     {
       "id": "rb-lance",
