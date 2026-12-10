@@ -1,0 +1,940 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "gsc-rival1",
+      "name": "Silver",
+      "location": "Cherrygrove City",
+      "category": "Rival",
+      "phase": "Johto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game_character)",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game_character)",
+      "note": "",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 155,
+            "level": 5,
+            "moves": "Tackle · Leer",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 158,
+            "level": 5,
+            "moves": "Scratch · Leer",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 152,
+            "level": 5,
+            "moves": "Tackle · Growl",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gsc-falkner",
+      "name": "Falkner",
+      "location": "Violet City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 16,
+          "level": 7,
+          "moves": "Tackle · Mud-Slap",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 17,
+          "level": 9,
+          "moves": "Tackle · Mud-Slap · Gust",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-bugsy",
+      "name": "Bugsy",
+      "location": "Azalea Town",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 11,
+          "level": 14,
+          "moves": "Tackle · String Shot · Harden",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 14,
+          "level": 14,
+          "moves": "Poison Sting · String Shot · Harden",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 123,
+          "level": 16,
+          "moves": "Quick Attack · Leer · Fury Cutter",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-whitney",
+      "name": "Whitney",
+      "location": "Goldenrod City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 35,
+          "level": 18,
+          "moves": "Double Slap · Mimic · Encore · Metronome",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 241,
+          "level": 20,
+          "moves": "Rollout · Attract · Stomp · Milk Drink",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-morty",
+      "name": "Morty",
+      "location": "Ecruteak City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 92,
+          "level": 21,
+          "moves": "Lick · Spite · Mean Look · Curse",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 93,
+          "level": 21,
+          "moves": "Hypnosis · Mimic · Curse · Night Shade",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 93,
+          "level": 23,
+          "moves": "Spite · Mean Look · Mimic · Night Shade",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 94,
+          "level": 25,
+          "moves": "Hypnosis · Shadow Ball · Mean Look · Dream Eater",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-chuck",
+      "name": "Chuck",
+      "location": "Cianwood City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 57,
+          "level": 27,
+          "moves": "Leer · Rage · Karate Chop · Fury Swipes",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 62,
+          "level": 30,
+          "moves": "Hypnosis · Mind Reader · Surf · Dynamic Punch",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-jasmine",
+      "name": "Jasmine",
+      "location": "Olivine City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 81,
+          "level": 30,
+          "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 81,
+          "level": 30,
+          "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 208,
+          "level": 35,
+          "moves": "Screech · Sunny Day · Rock Throw · Iron Tail",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-pryce",
+      "name": "Pryce",
+      "location": "Mahogany Town",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 86,
+          "level": 27,
+          "moves": "Headbutt · Icy Wind · Aurora Beam · Rest",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 87,
+          "level": 29,
+          "moves": "Headbutt · Icy Wind · Aurora Beam · Rest",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 221,
+          "level": 31,
+          "moves": "Icy Wind · Fury Attack · Mist · Blizzard",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-clair",
+      "name": "Clair",
+      "location": "Blackthorn City",
+      "category": "Gym",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 148,
+          "level": 37,
+          "moves": "Thunder Wave · Surf · Slam · Dragon Breath",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 148,
+          "level": 37,
+          "moves": "Thunder Wave · Thunderbolt · Slam · Dragon Breath",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 148,
+          "level": 37,
+          "moves": "Thunder Wave · Ice Beam · Slam · Dragon Breath",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 230,
+          "level": 40,
+          "moves": "Smokescreen · Surf · Hyper Beam · Dragon Breath",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-will",
+      "name": "Will",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 178,
+          "level": 40,
+          "moves": "Quick Attack · Future Sight · Confuse Ray · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 124,
+          "level": 41,
+          "moves": "Double Slap · Lovely Kiss · Ice Punch · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 103,
+          "level": 41,
+          "moves": "Reflect · Leech Seed · Egg Bomb · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 80,
+          "level": 41,
+          "moves": "Curse · Amnesia · Body Slam · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 178,
+          "level": 42,
+          "moves": "Quick Attack · Future Sight · Confuse Ray · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://pokeruns.com/games/gold-silver/",
+      "detailSource": "https://pokeruns.com/games/gold-silver/",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-koga",
+      "name": "Koga",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 168,
+          "level": 40,
+          "moves": "Double Team · Spider Web · Baton Pass · Giga Drain",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 49,
+          "level": 41,
+          "moves": "Supersonic · Gust · Psychic · Toxic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 205,
+          "level": 43,
+          "moves": "Protect · Swift · Explosion · Spikes",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 89,
+          "level": 42,
+          "moves": "Minimize · Acid Armor · Sludge Bomb · Toxic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 169,
+          "level": 44,
+          "moves": "Double Team · Quick Attack · Wing Attack · Toxic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://pokeruns.com/games/gold-silver/",
+      "detailSource": "https://pokeruns.com/games/gold-silver/",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-bruno",
+      "name": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 237,
+          "level": 42,
+          "moves": "Pursuit · Quick Attack · Dig · Detect",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 106,
+          "level": 42,
+          "moves": "Swagger · Double Kick · High Jump Kick · Foresight",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 107,
+          "level": 42,
+          "moves": "Thunder Punch · Fire Punch · Ice Punch · Mach Punch",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 95,
+          "level": 43,
+          "moves": "Bind · Earthquake · Sandstorm · Rock Slide",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 68,
+          "level": 46,
+          "moves": "Rock Slide · Foresight · Vital Throw · Cross Chop",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://pokeruns.com/games/gold-silver/",
+      "detailSource": "https://pokeruns.com/games/gold-silver/",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-karen",
+      "name": "Karen",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "League",
+      "team": [
+        {
+          "id": 197,
+          "level": 42,
+          "moves": "Sand Attack · Confuse Ray · Feint Attack · Mean Look",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 45,
+          "level": 42,
+          "moves": "Stun Spore · Acid · Moonlight · Petal Dance",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 94,
+          "level": 45,
+          "moves": "Lick · Spite · Curse · Destiny Bond",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 198,
+          "level": 44,
+          "moves": "Quick Attack · Whirlwind · Pursuit · Feint Attack",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 229,
+          "level": 47,
+          "moves": "Roar · Pursuit · Flamethrower · Crunch",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://pokeruns.com/games/gold-silver/",
+      "detailSource": "https://pokeruns.com/games/gold-silver/",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-lance",
+      "name": "Lance",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "League",
+      "team": [
+        {
+          "id": 130,
+          "level": 44,
+          "moves": "Flail · Rain Dance · Surf · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 149,
+          "level": 47,
+          "moves": "Thunder Wave · Twister · Thunder · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 149,
+          "level": 47,
+          "moves": "Thunder Wave · Twister · Blizzard · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 142,
+          "level": 46,
+          "moves": "Wing Attack · Ancient Power · Rock Slide · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 6,
+          "level": 46,
+          "moves": "Flamethrower · Wing Attack · Slash · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 149,
+          "level": 50,
+          "moves": "Fire Blast · Safeguard · Outrage · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://pokeruns.com/games/gold-silver/",
+      "detailSource": "https://pokeruns.com/games/gold-silver/",
+      "note": "Held items not independently verified."
+    },
+    {
+      "id": "gsc-surge",
+      "name": "Lt. Surge",
+      "location": "Vermilion City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 26,
+          "level": 44,
+          "moves": "Thunder Wave · Quick Attack · Thunderbolt · Thunder",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 101,
+          "level": 40,
+          "moves": "Screech · Double Team · Swift · Explosion",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 101,
+          "level": 40,
+          "moves": "Screech · Double Team · Swift · Explosion",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 82,
+          "level": 44,
+          "moves": "Lock-On · Double Team · Swift · Zap Cannon",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 125,
+          "level": 46,
+          "moves": "Quick Attack · Thunder Punch · Light Screen · Thunder",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-sabrina",
+      "name": "Sabrina",
+      "location": "Saffron City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 196,
+          "level": 46,
+          "moves": "Sand Attack · Quick Attack · Swift · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 122,
+          "level": 46,
+          "moves": "Barrier · Reflect · Baton Pass · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 65,
+          "level": 48,
+          "moves": "Recover · Future Sight · Psychic · Reflect",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-erika",
+      "name": "Erika",
+      "location": "Celadon City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 114,
+          "level": 42,
+          "moves": "Vine Whip · Bind · Giga Drain · Sleep Powder",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 189,
+          "level": 41,
+          "moves": "Mega Drain · Leech Seed · Cotton Spore · Giga Drain",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 71,
+          "level": 46,
+          "moves": "Sunny Day · Synthesis · Acid · Razor Leaf",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 182,
+          "level": 46,
+          "moves": "Sunny Day · Synthesis · Petal Dance · Solar Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-janine",
+      "name": "Janine",
+      "location": "Fuchsia City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 169,
+          "level": 36,
+          "moves": "Screech · Supersonic · Confuse Ray · Wing Attack",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 110,
+          "level": 36,
+          "moves": "Smog · Sludge Bomb · Toxic · Explosion",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 110,
+          "level": 36,
+          "moves": "Smog · Sludge Bomb · Toxic · Explosion",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 168,
+          "level": 33,
+          "moves": "Scary Face · Giga Drain · String Shot · Night Shade",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 49,
+          "level": 39,
+          "moves": "Foresight · Double Team · Gust · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-misty",
+      "name": "Misty",
+      "location": "Cerulean City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 55,
+          "level": 42,
+          "moves": "Surf · Disable · Psych Up · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 195,
+          "level": 42,
+          "moves": "Surf · Amnesia · Earthquake · Rain Dance",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 131,
+          "level": 44,
+          "moves": "Surf · Perish Song · Blizzard · Rain Dance",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 121,
+          "level": 47,
+          "moves": "Surf · Confuse Ray · Recover · Ice Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-brock",
+      "name": "Brock",
+      "location": "Pewter City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 75,
+          "level": 41,
+          "moves": "Defense Curl · Rock Slide · Rollout · Earthquake",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 111,
+          "level": 41,
+          "moves": "Fury Attack · Scary Face · Earthquake · Horn Drill",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 139,
+          "level": 42,
+          "moves": "Bite · Surf · Protect · Spike Cannon",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 95,
+          "level": 44,
+          "moves": "Bind · Rock Slide · Bide · Sandstorm",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 141,
+          "level": 42,
+          "moves": "Slash · Surf · Endure · Giga Drain",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-blaine",
+      "name": "Blaine",
+      "location": "Seafoam Islands",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 219,
+          "level": 45,
+          "moves": "Curse · Smog · Flamethrower · Rock Slide",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 126,
+          "level": 45,
+          "moves": "Thunder Punch · Fire Punch · Sunny Day · Confuse Ray",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 78,
+          "level": 50,
+          "moves": "Quick Attack · Fire Spin · Fury Attack · Fire Blast",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-blue",
+      "name": "Blue",
+      "location": "Viridian City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 18,
+          "level": 56,
+          "moves": "Quick Attack · Whirlwind · Wing Attack · Mirror Move",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 65,
+          "level": 54,
+          "moves": "Disable · Recover · Psychic · Reflect",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 112,
+          "level": 56,
+          "moves": "Fury Attack · Sandstorm · Rock Slide · Earthquake",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 130,
+          "level": 58,
+          "moves": "Twister · Hydro Pump · Rain Dance · Hyper Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 103,
+          "level": 58,
+          "moves": "Sunny Day · Leech Seed · Egg Bomb · Solar Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        },
+        {
+          "id": 59,
+          "level": 58,
+          "moves": "Roar · Swift · Flamethrower · Extreme Speed",
+          "ability": "Not applicable (Gen II)",
+          "item": ""
+        }
+      ],
+      "source": "https://www.serebii.net/gs/gyms.shtml",
+      "detailSource": "https://www.serebii.net/gs/gyms.shtml",
+      "note": "Held items not independently verified. Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-red",
+      "name": "Red",
+      "location": "Mt. Silver",
+      "category": "Special",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 25,
+          "level": 81,
+          "moves": "Charm · Quick Attack · Thunderbolt · Thunder",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 196,
+          "level": 73,
+          "moves": "Mud-Slap · Swift · Reflect · Psychic",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 143,
+          "level": 75,
+          "moves": "Amnesia · Snore · Rest · Body Slam",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 3,
+          "level": 77,
+          "moves": "Sunny Day · Giga Drain · Synthesis · Solar Beam",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 6,
+          "level": 77,
+          "moves": "Flamethrower · Wing Attack · Slash · Fire Spin",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 9,
+          "level": 77,
+          "moves": "Rain Dance · Blizzard · Surf · Whirlpool",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Red_(game)",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Red_(game)",
+      "note": "",
+      "sprite": "red"
+    }
+  ]
+}
