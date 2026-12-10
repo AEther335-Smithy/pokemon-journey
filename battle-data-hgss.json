@@ -14,22 +14,35 @@
         "Chikorita": [
           {
             "id": 155,
-            "level": 5
+            "level": 5,
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV",
+            "moves": "Tackle · Leer",
+            "item": "None"
           }
         ],
         "Cyndaquil": [
           {
             "id": 158,
-            "level": 5
+            "level": 5,
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV",
+            "moves": "Scratch · Leer",
+            "item": "None"
           }
         ],
         "Totodile": [
           {
             "id": 152,
-            "level": 5
+            "level": 5,
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV",
+            "moves": "Tackle · Growl",
+            "item": "None"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "falkner",
@@ -40,15 +53,20 @@
       "team": [
         {
           "id": 16,
-          "level": 9
+          "level": 9,
+          "moves": "Tackle · Sand Attack",
+          "item": "None"
         },
         {
           "id": 17,
-          "level": 13
+          "level": 13,
+          "moves": "Tackle · Roost · Gust",
+          "item": "None"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "proton1",
@@ -59,11 +77,15 @@
       "team": [
         {
           "id": 41,
-          "level": 8
+          "level": 8,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 12
+          "level": 12,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
@@ -78,11 +100,15 @@
       "team": [
         {
           "id": 92,
-          "level": 14
+          "level": 14,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 41,
-          "level": 16
+          "level": 16,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -91,43 +117,61 @@
         "Chikorita": [
           {
             "id": 92,
-            "level": 14
+            "level": 14,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 16
+            "level": 16,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 156,
-            "level": 18
+            "level": 18,
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Cyndaquil": [
           {
             "id": 92,
-            "level": 14
+            "level": 14,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 16
+            "level": 16,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 159,
-            "level": 18
+            "level": 18,
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Totodile": [
           {
             "id": 92,
-            "level": 14
+            "level": 14,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 16
+            "level": 16,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 153,
-            "level": 18
+            "level": 18,
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
       }
@@ -141,19 +185,30 @@
       "team": [
         {
           "id": 123,
-          "level": 17
+          "level": 17,
+          "moves": "Quick Attack · Leer · U-turn · Focus Energy",
+          "item": "Sitrus Berry"
         },
         {
           "id": 14,
-          "level": 15
+          "level": 15,
+          "moves": "Poison Sting",
+          "item": "None",
+          "ability": "Shed Skin",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 11,
-          "level": 15
+          "level": 15,
+          "moves": "Tackle",
+          "item": "None",
+          "ability": "Shed Skin",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "whitney",
@@ -164,15 +219,20 @@
       "team": [
         {
           "id": 35,
-          "level": 17
+          "level": 17,
+          "moves": "Double Slap · Mimic · Encore · Metronome",
+          "item": "None"
         },
         {
           "id": 241,
-          "level": 19
+          "level": 19,
+          "moves": "Rollout · Attract · Stomp · Milk Drink",
+          "item": "Lum Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "silver3",
@@ -183,11 +243,15 @@
       "team": [
         {
           "id": 92,
-          "level": 20
+          "level": 20,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 41,
-          "level": 20
+          "level": 20,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 81,
@@ -200,11 +264,15 @@
         "Chikorita": [
           {
             "id": 92,
-            "level": 20
+            "level": 20,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 20
+            "level": 20,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -212,17 +280,23 @@
           },
           {
             "id": 156,
-            "level": 22
+            "level": 22,
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Cyndaquil": [
           {
             "id": 92,
-            "level": 20
+            "level": 20,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 20
+            "level": 20,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -230,17 +304,23 @@
           },
           {
             "id": 159,
-            "level": 22
+            "level": 22,
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Totodile": [
           {
             "id": 92,
-            "level": 20
+            "level": 20,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 41,
-            "level": 20
+            "level": 20,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -248,7 +328,9 @@
           },
           {
             "id": 153,
-            "level": 22
+            "level": 22,
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
       }
@@ -262,23 +344,40 @@
       "team": [
         {
           "id": 92,
-          "level": 21
+          "level": 21,
+          "moves": "Lick · Spite · Mean Look · Curse",
+          "item": "None",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 93,
-          "level": 21
+          "level": 21,
+          "moves": "Hypnosis · Dream Eater · Curse · Nightmare",
+          "item": "None",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 94,
-          "level": 25
+          "level": 25,
+          "moves": "Hypnosis · Shadow Ball · Mean Look · Sucker Punch",
+          "item": "Sitrus Berry",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 93,
-          "level": 23
+          "level": 23,
+          "moves": "Curse · Mean Look · Sucker Punch · Night Shade",
+          "item": "None",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "chuck",
@@ -289,15 +388,20 @@
       "team": [
         {
           "id": 57,
-          "level": 29
+          "level": 29,
+          "moves": "Leer · Double Team · Focus Punch · Rock Slide",
+          "item": "None"
         },
         {
           "id": 62,
-          "level": 31
+          "level": 31,
+          "moves": "Hypnosis · Surf · Focus Punch · Body Slam",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "jasmine",
@@ -308,19 +412,26 @@
       "team": [
         {
           "id": 81,
-          "level": 30
+          "level": 30,
+          "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
+          "item": "None"
         },
         {
           "id": 81,
-          "level": 30
+          "level": 30,
+          "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
+          "item": "None"
         },
         {
           "id": 208,
-          "level": 35
+          "level": 35,
+          "moves": "Screech · Sandstorm · Rock Throw · Iron Tail",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "petrel1",
@@ -331,11 +442,15 @@
       "team": [
         {
           "id": 41,
-          "level": 22
+          "level": 22,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 22
+          "level": 22,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 20,
@@ -377,19 +492,26 @@
       "team": [
         {
           "id": 86,
-          "level": 30
+          "level": 30,
+          "moves": "Snore · Hail · Icy Wind · Rest",
+          "item": "None"
         },
         {
           "id": 87,
-          "level": 32
+          "level": 32,
+          "moves": "Sleep Talk · Ice Shard · Aurora Beam · Rest",
+          "item": "None"
         },
         {
           "id": 221,
-          "level": 34
+          "level": 34,
+          "moves": "Hail · Ice Fang · Mud Bomb · Blizzard",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "petrel2",
@@ -400,27 +522,39 @@
       "team": [
         {
           "id": 109,
-          "level": 30
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 30
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 30
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 30
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 109,
-          "level": 30
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 110,
-          "level": 32
+          "level": 32,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
@@ -435,7 +569,9 @@
       "team": [
         {
           "id": 42,
-          "level": 32
+          "level": 32,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 81,
@@ -443,7 +579,9 @@
         },
         {
           "id": 93,
-          "level": 32
+          "level": 32,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 215,
@@ -457,7 +595,9 @@
           {
             "id": 42,
             "level": 32,
-            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter",
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -467,7 +607,9 @@
           {
             "id": 93,
             "level": 32,
-            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball",
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 215,
@@ -477,14 +619,18 @@
           {
             "id": 156,
             "level": 34,
-            "moves": "Smokescreen / Swift / Quick Attack / Flame Wheel"
+            "moves": "Smokescreen / Swift / Quick Attack / Flame Wheel",
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Cyndaquil": [
           {
             "id": 42,
             "level": 30,
-            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter",
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -494,7 +640,9 @@
           {
             "id": 93,
             "level": 30,
-            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball",
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 215,
@@ -504,14 +652,18 @@
           {
             "id": 160,
             "level": 32,
-            "moves": "Ice Fang / Water Gun / Crunch / Thrash"
+            "moves": "Ice Fang / Water Gun / Crunch / Thrash",
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Totodile": [
           {
             "id": 42,
             "level": 32,
-            "moves": "Astonish / Bite / Confuse Ray / Air Cutter"
+            "moves": "Astonish / Bite / Confuse Ray / Air Cutter",
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 81,
@@ -521,7 +673,9 @@
           {
             "id": 93,
             "level": 32,
-            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball"
+            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball",
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 215,
@@ -531,7 +685,9 @@
           {
             "id": 154,
             "level": 34,
-            "moves": "Reflect / Synthesis / Poison Powder / Petal Dance"
+            "moves": "Reflect / Synthesis / Poison Powder / Petal Dance",
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
       }
@@ -545,11 +701,15 @@
       "team": [
         {
           "id": 42,
-          "level": 28
+          "level": 28,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 110,
-          "level": 33
+          "level": 33,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
@@ -568,7 +728,9 @@
         },
         {
           "id": 45,
-          "level": 28
+          "level": 28,
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 198,
@@ -591,7 +753,9 @@
         },
         {
           "id": 109,
-          "level": 35
+          "level": 35,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 229,
@@ -610,23 +774,34 @@
       "team": [
         {
           "id": 130,
-          "level": 38
+          "level": 38,
+          "moves": "Twister · Dragon Rage · Bite · Dragon Pulse",
+          "item": "None",
+          "ability": "Intimidate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 148,
-          "level": 38
+          "level": 38,
+          "moves": "Thunder Wave · Fire Blast · Slam · Dragon Pulse",
+          "item": "None"
         },
         {
           "id": 148,
-          "level": 38
+          "level": 38,
+          "moves": "Thunder Wave · Aqua Tail · Slam · Dragon Pulse",
+          "item": "None"
         },
         {
           "id": 230,
-          "level": 41
+          "level": 41,
+          "moves": "Smokescreen · Hydro Pump · Hyper Beam · Dragon Pulse",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "silver5",
@@ -641,7 +816,9 @@
         },
         {
           "id": 42,
-          "level": 38
+          "level": 38,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 82,
@@ -653,7 +830,9 @@
         },
         {
           "id": 93,
-          "level": 37
+          "level": 37,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -666,7 +845,9 @@
           },
           {
             "id": 42,
-            "level": 38
+            "level": 38,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -678,11 +859,15 @@
           },
           {
             "id": 93,
-            "level": 37
+            "level": 37,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 157,
-            "level": 40
+            "level": 40,
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Cyndaquil": [
@@ -692,7 +877,9 @@
           },
           {
             "id": 42,
-            "level": 38
+            "level": 38,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -704,11 +891,15 @@
           },
           {
             "id": 93,
-            "level": 37
+            "level": 37,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 160,
-            "level": 40
+            "level": 40,
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Totodile": [
@@ -718,7 +909,9 @@
           },
           {
             "id": 42,
-            "level": 38
+            "level": 38,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -730,11 +923,15 @@
           },
           {
             "id": 93,
-            "level": 37
+            "level": 37,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 154,
-            "level": 40
+            "level": 40,
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
       }
@@ -748,27 +945,40 @@
       "team": [
         {
           "id": 178,
-          "level": 40
+          "level": 40,
+          "moves": "U-turn · Me First · Confuse Ray · Psychic",
+          "item": "None"
         },
         {
           "id": 124,
-          "level": 41
+          "level": 41,
+          "moves": "Double Slap · Lovely Kiss · Ice Punch · Psychic",
+          "item": "None"
         },
         {
           "id": 103,
-          "level": 41
+          "level": 41,
+          "moves": "Reflect · Hypnosis · Egg Bomb · Psychic",
+          "item": "None",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 80,
-          "level": 41
+          "level": 41,
+          "moves": "Curse · Amnesia · Water Pulse · Psychic",
+          "item": "None"
         },
         {
           "id": 178,
-          "level": 42
+          "level": 42,
+          "moves": "Aerial Ace · Ominous Wind · Confuse Ray · Psychic",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "koga",
@@ -779,27 +989,42 @@
       "team": [
         {
           "id": 168,
-          "level": 40
+          "level": 40,
+          "moves": "Poison Jab · Spider Web · Baton Pass · Giga Drain",
+          "item": "None"
         },
         {
           "id": 49,
-          "level": 41
+          "level": 41,
+          "moves": "Supersonic · Gust · Psychic · Toxic",
+          "item": "None"
         },
         {
           "id": 205,
-          "level": 43
+          "level": 43,
+          "moves": "Protect · Swift · Explosion · Toxic Spikes",
+          "item": "None",
+          "ability": "Sturdy",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 89,
-          "level": 42
+          "level": 42,
+          "moves": "Minimize · Screech · Gunk Shot · Toxic",
+          "item": "Black Sludge"
         },
         {
           "id": 169,
-          "level": 44
+          "level": 44,
+          "moves": "Double Team · Quick Attack · Wing Attack · Poison Fang",
+          "item": "Sitrus Berry",
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "bruno",
@@ -810,27 +1035,38 @@
       "team": [
         {
           "id": 237,
-          "level": 42
+          "level": 42,
+          "moves": "Counter · Quick Attack · Dig · Triple Kick",
+          "item": "None"
         },
         {
           "id": 106,
-          "level": 42
+          "level": 42,
+          "moves": "Swagger · Focus Energy · Hi Jump Kick · Blaze Kick",
+          "item": "None"
         },
         {
           "id": 107,
-          "level": 42
+          "level": 42,
+          "moves": "Thunder Punch · Ice Punch · Fire Punch · Bullet Punch",
+          "item": "None"
         },
         {
           "id": 95,
-          "level": 43
+          "level": 43,
+          "moves": "Dragon Breath · Earthquake · Sandstorm · Rock Slide",
+          "item": "None"
         },
         {
           "id": 68,
-          "level": 46
+          "level": 46,
+          "moves": "Rock Slide · Foresight · Revenge · Cross Chop",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "karen",
@@ -841,27 +1077,44 @@
       "team": [
         {
           "id": 197,
-          "level": 42
+          "level": 42,
+          "moves": "Double Team · Confuse Ray · Faint Attack · Payback",
+          "item": "None",
+          "ability": "Synchronize",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 45,
-          "level": 42
+          "level": 42,
+          "moves": "Stun Spore · Acid · Moonlight · Petal Dance",
+          "item": "None",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 94,
-          "level": 45
+          "level": 45,
+          "moves": "Lick · Spite · Focus Blast · Destiny Bond",
+          "item": "None",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 198,
-          "level": 44
+          "level": 44,
+          "moves": "Pluck · Whirlwind · Sucker Punch · Faint Attack",
+          "item": "None"
         },
         {
           "id": 229,
-          "level": 47
+          "level": 47,
+          "moves": "Nasty Plot · Dark Pulse · Flamethrower · Crunch",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "lance",
@@ -872,31 +1125,54 @@
       "team": [
         {
           "id": 130,
-          "level": 46
+          "level": 46,
+          "moves": "Flail · Dragon Pulse · Waterfall · Ice Fang",
+          "item": "None",
+          "ability": "Intimidate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 149,
-          "level": 49
+          "level": 49,
+          "moves": "Thunder Wave · Dragon Rush · Thunder · Hyper Beam",
+          "item": "None",
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 149,
-          "level": 49
+          "level": 49,
+          "moves": "Thunder Wave · Dragon Rush · Blizzard · Hyper Beam",
+          "item": "None",
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 142,
-          "level": 48
+          "level": 48,
+          "moves": "Aerial Ace · Crunch · Rock Slide · Thunder Fang",
+          "item": "None"
         },
         {
           "id": 6,
-          "level": 48
+          "level": 48,
+          "moves": "Shadow Claw · Air Slash · Dragon Claw · Fire Fang",
+          "item": "None",
+          "ability": "Blaze",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 149,
-          "level": 50
+          "level": 50,
+          "moves": "Fire Blast · Safeguard · Outrage · Hyper Beam",
+          "item": "Sitrus Berry",
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "surge",
@@ -907,27 +1183,38 @@
       "team": [
         {
           "id": 26,
-          "level": 51
+          "level": 51,
+          "moves": "Thunder Wave · Quick Attack · Shock Wave · Double Team",
+          "item": "None"
         },
         {
           "id": 101,
-          "level": 47
+          "level": 47,
+          "moves": "Thunder Wave · Double Team · Shock Wave · Light Screen",
+          "item": "None"
         },
         {
           "id": 82,
-          "level": 47
+          "level": 47,
+          "moves": "Supersonic · Double Team · Shock Wave · Mirror Shot",
+          "item": "None"
         },
         {
           "id": 101,
-          "level": 47
+          "level": 47,
+          "moves": "Screech · Double Team · Selfdestruct · Charge Beam",
+          "item": "None"
         },
         {
           "id": 125,
-          "level": 53
+          "level": 53,
+          "moves": "Quick Attack · Shock Wave · Light Screen · Low Kick",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "sabrina",
@@ -938,19 +1225,28 @@
       "team": [
         {
           "id": 196,
-          "level": 53
+          "level": 53,
+          "moves": "Shadow Ball · Skill Swap · Calm Mind · Psychic",
+          "item": "None",
+          "ability": "Synchronize",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 122,
-          "level": 53
+          "level": 53,
+          "moves": "Mimic · Light Screen · Skill Swap · Psychic",
+          "item": "None"
         },
         {
           "id": 65,
-          "level": 55
+          "level": 55,
+          "moves": "Skill Swap · Psychic · Energy Ball · Reflect",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "misty",
@@ -961,23 +1257,32 @@
       "team": [
         {
           "id": 55,
-          "level": 49
+          "level": 49,
+          "moves": "Water Pulse · Disable · Psych Up · Psychic",
+          "item": "None"
         },
         {
           "id": 195,
-          "level": 49
+          "level": 49,
+          "moves": "Water Pulse · Amnesia · Earthquake · Rain Dance",
+          "item": "None"
         },
         {
           "id": 131,
-          "level": 52
+          "level": 52,
+          "moves": "Water Pulse · Sing · Ice Beam · Body Slam",
+          "item": "None"
         },
         {
           "id": 121,
-          "level": 54
+          "level": 54,
+          "moves": "Water Pulse · Confuse Ray · Recover · Ice Beam",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "erika",
@@ -988,23 +1293,36 @@
       "team": [
         {
           "id": 189,
-          "level": 51
+          "level": 51,
+          "moves": "U-turn · Leech Seed · Sunny Day · Giga Drain",
+          "item": "None"
         },
         {
           "id": 114,
-          "level": 52
+          "level": 52,
+          "moves": "Ancient Power · Wring Out · Giga Drain · Sleep Powder",
+          "item": "None"
         },
         {
           "id": 71,
-          "level": 56
+          "level": 56,
+          "moves": "Sunny Day · Synthesis · Grass Knot · Leaf Storm",
+          "item": "None",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 182,
-          "level": 56
+          "level": 56,
+          "moves": "Sunny Day · Synthesis · Giga Drain · Solar Beam",
+          "item": "Sitrus Berry",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "janine",
@@ -1015,27 +1333,42 @@
       "team": [
         {
           "id": 169,
-          "level": 47
+          "level": 47,
+          "moves": "Screech · Supersonic · Confuse Ray · Wing Attack",
+          "item": "None",
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 110,
-          "level": 44
+          "level": 44,
+          "moves": "Double Hit · Sludge Bomb · Toxic · Explosion",
+          "item": "None",
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 168,
-          "level": 47
+          "level": 47,
+          "moves": "Scary Face · Poison Jab · Pin Missile · Psychic",
+          "item": "None"
         },
         {
           "id": 168,
-          "level": 47
+          "level": 47,
+          "moves": "Pin Missile · Poison Jab · Swagger · Night Shade",
+          "item": "None"
         },
         {
           "id": 49,
-          "level": 50
+          "level": 50,
+          "moves": "Sludge Bomb · Double Team · Signal Beam · Psychic",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "brock",
@@ -1046,27 +1379,38 @@
       "team": [
         {
           "id": 75,
-          "level": 51
+          "level": 51,
+          "moves": "Defense Curl · Rock Slide · Rollout · Earthquake",
+          "item": "None"
         },
         {
           "id": 111,
-          "level": 51
+          "level": 51,
+          "moves": "Sandstorm · Scary Face · Earthquake · Horn Drill",
+          "item": "None"
         },
         {
           "id": 139,
-          "level": 53
+          "level": 53,
+          "moves": "Ancient Power · Brine · Protect · Spike Cannon",
+          "item": "None"
         },
         {
           "id": 95,
-          "level": 54
+          "level": 54,
+          "moves": "Iron Tail · Rock Slide · Screech · Sandstorm",
+          "item": "Sitrus Berry"
         },
         {
           "id": 141,
-          "level": 52
+          "level": 52,
+          "moves": "Rock Slide · Aqua Jet · Endure · Giga Drain",
+          "item": "None"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "blaine",
@@ -1077,19 +1421,26 @@
       "team": [
         {
           "id": 219,
-          "level": 54
+          "level": 54,
+          "moves": "Sunny Day · Smog · Overheat · Rock Slide",
+          "item": "White Herb"
         },
         {
           "id": 126,
-          "level": 54
+          "level": 54,
+          "moves": "Thunder Punch · Overheat · Sunny Day · Confuse Ray",
+          "item": "White Herb"
         },
         {
           "id": 78,
-          "level": 59
+          "level": 59,
+          "moves": "Quick Attack · Flare Blitz · Bounce · Overheat",
+          "item": "White Herb"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "blue",
@@ -1100,31 +1451,48 @@
       "team": [
         {
           "id": 103,
-          "level": 55
+          "level": 55,
+          "moves": "Leaf Storm · Psychic · Hypnosis · Trick Room",
+          "item": "None",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 59,
-          "level": 58
+          "level": 58,
+          "moves": "Roar · Dragon Pulse · Flare Blitz · Extreme Speed",
+          "item": "None"
         },
         {
           "id": 112,
-          "level": 58
+          "level": 58,
+          "moves": "Megahorn · Stone Edge · Thunder Fang · Earthquake",
+          "item": "None"
         },
         {
           "id": 130,
-          "level": 52
+          "level": 52,
+          "moves": "Ice Fang · Waterfall · Dragon Dance · Return",
+          "item": "None",
+          "ability": "Intimidate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 68,
-          "level": 56
+          "level": 56,
+          "moves": "Dynamic Punch · Earthquake · Stone Edge · Thunder Punch",
+          "item": "None"
         },
         {
           "id": 18,
-          "level": 60
+          "level": 60,
+          "moves": "Return · Whirlwind · Air Slash · Mirror Move",
+          "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.dittobase.com/heartgold-soulsilver/gym-leaders-elite-four",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     },
     {
       "id": "silver6",
@@ -1139,7 +1507,9 @@
         },
         {
           "id": 42,
-          "level": 47
+          "level": 47,
+          "ability": "Inner Focus",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 82,
@@ -1151,7 +1521,9 @@
         },
         {
           "id": 94,
-          "level": 48
+          "level": 48,
+          "ability": "Levitate",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -1164,7 +1536,9 @@
           },
           {
             "id": 42,
-            "level": 47
+            "level": 47,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -1176,11 +1550,15 @@
           },
           {
             "id": 94,
-            "level": 48
+            "level": 48,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 157,
-            "level": 50
+            "level": 50,
+            "ability": "Blaze",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Cyndaquil": [
@@ -1190,7 +1568,9 @@
           },
           {
             "id": 42,
-            "level": 47
+            "level": 47,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -1202,11 +1582,15 @@
           },
           {
             "id": 94,
-            "level": 48
+            "level": 48,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 160,
-            "level": 50
+            "level": 50,
+            "ability": "Torrent",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ],
         "Totodile": [
@@ -1216,7 +1600,9 @@
           },
           {
             "id": 42,
-            "level": 47
+            "level": 47,
+            "ability": "Inner Focus",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 82,
@@ -1228,11 +1614,15 @@
           },
           {
             "id": 94,
-            "level": 48
+            "level": 48,
+            "ability": "Levitate",
+            "abilityBasis": "Only regular species ability in Generation IV"
           },
           {
             "id": 154,
-            "level": 50
+            "level": 50,
+            "ability": "Overgrow",
+            "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
       }
@@ -1247,31 +1637,51 @@
         {
           "id": 25,
           "level": 88,
-          "item": "Light Ball"
+          "item": "Light Ball",
+          "moves": "Volt Tackle · Iron Tail · Quick Attack · Thunderbolt",
+          "ability": "Static",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 131,
-          "level": 80
+          "level": 80,
+          "moves": "Blizzard · Brine · Psychic · Body Slam",
+          "item": "None"
         },
         {
           "id": 143,
-          "level": 82
+          "level": 82,
+          "moves": "Shadow Ball · Crunch · Blizzard · Giga Impact",
+          "item": "None"
         },
         {
           "id": 3,
-          "level": 84
+          "level": 84,
+          "moves": "Sludge Bomb · Giga Drain · Sleep Powder · Frenzy Plant",
+          "item": "None",
+          "ability": "Overgrow",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 6,
-          "level": 84
+          "level": 84,
+          "moves": "Flare Blitz · Air Slash · Blast Burn · Dragon Pulse",
+          "item": "None",
+          "ability": "Blaze",
+          "abilityBasis": "Only regular species ability in Generation IV"
         },
         {
           "id": 9,
-          "level": 84
+          "level": 84,
+          "moves": "Focus Blast · Hydro Cannon · Blizzard · Flash Cannon",
+          "item": "None",
+          "ability": "Torrent",
+          "abilityBasis": "Only regular species ability in Generation IV"
         }
       ],
       "source": "https://dexvoyage.com/bosses/heartgold-soulsilver/red/",
-      "note": ""
+      "note": "",
+      "detailSource": "https://pokemaps.net/games/hgss/gym-leaders-elite-four"
     }
   ]
 }
