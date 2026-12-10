@@ -53,19 +53,101 @@
           "level": 7,
           "moves": "Tackle · Mud-Slap",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 17,
           "level": 9,
           "moves": "Tackle · Mud-Slap · Gust",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
+    },
+    {
+      "id": "gsc-rival2",
+      "name": "Silver",
+      "location": "Azalea Town",
+      "category": "Rival",
+      "phase": "Johto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 92,
+            "level": 12,
+            "moves": "Hypnosis · Lick · Spite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 14,
+            "moves": "Leech Life · Supersonic · Bite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 156,
+            "level": 16,
+            "moves": "Tackle · Leer · Smokescreen · Ember",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 92,
+            "level": 12,
+            "moves": "Hypnosis · Lick · Spite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 14,
+            "moves": "Leech Life · Supersonic · Bite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 159,
+            "level": 16,
+            "moves": "Scratch · Leer · Rage · Water Gun",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 92,
+            "level": 12,
+            "moves": "Hypnosis · Lick · Spite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 14,
+            "moves": "Leech Life · Supersonic · Bite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 153,
+            "level": 16,
+            "moves": "Growl · Razor Leaf · Reflect · Tackle",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "gsc-bugsy",
@@ -79,26 +161,26 @@
           "level": 14,
           "moves": "Tackle · String Shot · Harden",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 14,
           "level": 14,
           "moves": "Poison Sting · String Shot · Harden",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 123,
           "level": 16,
           "moves": "Quick Attack · Leer · Fury Cutter",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-whitney",
@@ -112,19 +194,122 @@
           "level": 18,
           "moves": "Double Slap · Mimic · Encore · Metronome",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 241,
           "level": 20,
           "moves": "Rollout · Attract · Stomp · Milk Drink",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
+    },
+    {
+      "id": "gsc-rival3",
+      "name": "Silver",
+      "location": "Burned Tower",
+      "category": "Rival",
+      "phase": "Johto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Optional in Gold and Silver; required in Crystal.",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 93,
+            "level": 20,
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 18,
+            "moves": "Tackle · Thunder Shock · Supersonic · Sonic Boom",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 20,
+            "moves": "Leech Life · Supersonic · Bite · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 156,
+            "level": 22,
+            "moves": "Leer · Smokescreen · Ember · Quick Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 93,
+            "level": 20,
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 18,
+            "moves": "Tackle · Thunder Shock · Supersonic · Sonic Boom",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 20,
+            "moves": "Leech Life · Supersonic · Bite · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 159,
+            "level": 22,
+            "moves": "Leer · Rage · Water Gun · Bite",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 93,
+            "level": 20,
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 18,
+            "moves": "Tackle · Thunder Shock · Supersonic · Sonic Boom",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 41,
+            "level": 20,
+            "moves": "Leech Life · Supersonic · Bite · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 153,
+            "level": 22,
+            "moves": "Growl · Reflect · Razor Leaf · Poison Powder",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "gsc-morty",
@@ -138,33 +323,33 @@
           "level": 21,
           "moves": "Lick · Spite · Mean Look · Curse",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 93,
           "level": 21,
           "moves": "Hypnosis · Mimic · Curse · Night Shade",
           "ability": "Not applicable (Gen II)",
-          "item": ""
-        },
-        {
-          "id": 93,
-          "level": 23,
-          "moves": "Spite · Mean Look · Mimic · Night Shade",
-          "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 94,
           "level": 25,
           "moves": "Hypnosis · Shadow Ball · Mean Look · Dream Eater",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
+        },
+        {
+          "id": 93,
+          "level": 23,
+          "moves": "Spite · Mean Look · Mimic · Night Shade",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-chuck",
@@ -178,19 +363,19 @@
           "level": 27,
           "moves": "Leer · Rage · Karate Chop · Fury Swipes",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 62,
           "level": 30,
           "moves": "Hypnosis · Mind Reader · Surf · Dynamic Punch",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-jasmine",
@@ -204,26 +389,94 @@
           "level": 30,
           "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 81,
           "level": 30,
           "moves": "Thunderbolt · Supersonic · Sonic Boom · Thunder Wave",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 208,
           "level": 35,
           "moves": "Screech · Sunny Day · Rock Throw · Iron Tail",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
+    },
+    {
+      "id": "gsc-rocket1",
+      "name": "Rocket Executive (male)",
+      "location": "Mahogany Hideout · B3F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 41,
+          "level": 22,
+          "moves": "Leech Life · Supersonic · Bite · Confuse Ray",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 20,
+          "level": 24,
+          "moves": "Tail Whip · Quick Attack · Hyper Fang · Scary Face",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 22,
+          "moves": "Tackle · Smog · Sludge · Self-Destruct",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "petrel"
+    },
+    {
+      "id": "gsc-rocket2",
+      "name": "Rocket Executive (female)",
+      "location": "Mahogany Hideout · B2F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 24,
+          "level": 23,
+          "moves": "Wrap · Leer · Poison Sting · Bite",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 44,
+          "level": 23,
+          "moves": "Absorb · Sweet Scent · Sleep Powder · Acid",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 198,
+          "level": 25,
+          "moves": "Peck · Pursuit · Haze",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "ariana"
     },
     {
       "id": "gsc-pryce",
@@ -237,26 +490,293 @@
           "level": 27,
           "moves": "Headbutt · Icy Wind · Aurora Beam · Rest",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 87,
           "level": 29,
           "moves": "Headbutt · Icy Wind · Aurora Beam · Rest",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 221,
           "level": 31,
           "moves": "Icy Wind · Fury Attack · Mist · Blizzard",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
+    },
+    {
+      "id": "gsc-rocket3",
+      "name": "Rocket Executive (impostor director)",
+      "location": "Radio Tower · 5F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 109,
+          "level": 30,
+          "moves": "Tackle · Self-Destruct · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 30,
+          "moves": "Tackle · Self-Destruct · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 30,
+          "moves": "Tackle · Self-Destruct · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 110,
+          "level": 32,
+          "moves": "Tackle · Explosion · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 30,
+          "moves": "Tackle · Self-Destruct · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 30,
+          "moves": "Tackle · Smog · Sludge · Smokescreen",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "petrel"
+    },
+    {
+      "id": "gsc-rival4",
+      "name": "Silver",
+      "location": "Goldenrod Underground",
+      "category": "Rival",
+      "phase": "Johto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 42,
+            "level": 30,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 28,
+            "moves": "Tackle · Thunder Shock · Sonic Boom · Thunder Wave",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 30,
+            "moves": "Lick · Mean Look · Curse · Shadow Ball",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 215,
+            "level": 32,
+            "moves": "Leer · Quick Attack · Screech · Faint Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 156,
+            "level": 32,
+            "moves": "Smokescreen · Ember · Quick Attack · Flame Wheel",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 42,
+            "level": 30,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 28,
+            "moves": "Tackle · Thunder Shock · Sonic Boom · Thunder Wave",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 30,
+            "moves": "Lick · Mean Look · Curse · Shadow Ball",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 215,
+            "level": 32,
+            "moves": "Leer · Quick Attack · Screech · Faint Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 160,
+            "level": 32,
+            "moves": "Rage · Water Gun · Bite · Scary Face",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 42,
+            "level": 30,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 81,
+            "level": 28,
+            "moves": "Tackle · Thunder Shock · Sonic Boom · Thunder Wave",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 30,
+            "moves": "Lick · Mean Look · Curse · Shadow Ball",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 215,
+            "level": 32,
+            "moves": "Leer · Quick Attack · Screech · Faint Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 154,
+            "level": 32,
+            "moves": "Reflect · Razor Leaf · Poison Powder · Body Slam",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gsc-rocket4",
+      "name": "Rocket Executive (male)",
+      "location": "Radio Tower · 4F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 42,
+          "level": 36,
+          "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "proton"
+    },
+    {
+      "id": "gsc-rocket5",
+      "name": "Rocket Executive (female)",
+      "location": "Radio Tower · 5F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 24,
+          "level": 32,
+          "moves": "Wrap · Poison Sting · Bite · Glare",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 45,
+          "level": 32,
+          "moves": "Absorb · Sweet Scent · Sleep Powder · Acid",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 198,
+          "level": 32,
+          "moves": "Peck · Pursuit · Haze · Night Shade",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "ariana"
+    },
+    {
+      "id": "gsc-rocket6",
+      "name": "Rocket Executive (leader)",
+      "location": "Radio Tower · 5F",
+      "category": "Rocket",
+      "phase": "Johto",
+      "team": [
+        {
+          "id": 228,
+          "level": 33,
+          "moves": "Ember · Roar · Bite · Faint Attack",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 33,
+          "moves": "Tackle · Sludge · Smokescreen · Haze",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        },
+        {
+          "id": 229,
+          "level": 35,
+          "moves": "Ember · Smog · Bite · Faint Attack",
+          "ability": "Not applicable (Gen II)",
+          "item": "None"
+        }
+      ],
+      "source": "https://www.serebii.net/gs/teamrocket.shtml",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Original Generation II executive; portrait uses remake counterpart.",
+      "sprite": "archer"
     },
     {
       "id": "gsc-clair",
@@ -270,33 +790,178 @@
           "level": 37,
           "moves": "Thunder Wave · Surf · Slam · Dragon Breath",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 148,
           "level": 37,
           "moves": "Thunder Wave · Thunderbolt · Slam · Dragon Breath",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 148,
           "level": 37,
           "moves": "Thunder Wave · Ice Beam · Slam · Dragon Breath",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 230,
           "level": 40,
           "moves": "Smokescreen · Surf · Hyper Beam · Dragon Breath",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": ""
+    },
+    {
+      "id": "gsc-rival5",
+      "name": "Silver",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Johto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 215,
+            "level": 34,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 36,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 35,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 35,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 35,
+            "moves": "Disable · Psybeam · Recover · Future Sight",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 157,
+            "level": 38,
+            "moves": "Smokescreen · Ember · Quick Attack · Flame Wheel",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 215,
+            "level": 34,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 36,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 34,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 35,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 35,
+            "moves": "Disable · Psybeam · Recover · Future Sight",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 160,
+            "level": 38,
+            "moves": "Rage · Water Gun · Scary Face · Slash",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 215,
+            "level": 34,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 36,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 35,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 93,
+            "level": 35,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 64,
+            "level": 35,
+            "moves": "Disable · Psybeam · Recover · Future Sight",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 154,
+            "level": 38,
+            "moves": "Reflect · Razor Leaf · Poison Powder · Body Slam",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "gsc-will",
@@ -310,40 +975,40 @@
           "level": 40,
           "moves": "Quick Attack · Future Sight · Confuse Ray · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 124,
           "level": 41,
           "moves": "Double Slap · Lovely Kiss · Ice Punch · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 103,
           "level": 41,
           "moves": "Reflect · Leech Seed · Egg Bomb · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 80,
           "level": 41,
           "moves": "Curse · Amnesia · Body Slam · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 178,
           "level": 42,
           "moves": "Quick Attack · Future Sight · Confuse Ray · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://pokeruns.com/games/gold-silver/",
       "detailSource": "https://pokeruns.com/games/gold-silver/",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-koga",
@@ -357,40 +1022,40 @@
           "level": 40,
           "moves": "Double Team · Spider Web · Baton Pass · Giga Drain",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 49,
           "level": 41,
           "moves": "Supersonic · Gust · Psychic · Toxic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 205,
           "level": 43,
           "moves": "Protect · Swift · Explosion · Spikes",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 89,
           "level": 42,
           "moves": "Minimize · Acid Armor · Sludge Bomb · Toxic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 169,
           "level": 44,
           "moves": "Double Team · Quick Attack · Wing Attack · Toxic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://pokeruns.com/games/gold-silver/",
       "detailSource": "https://pokeruns.com/games/gold-silver/",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-bruno",
@@ -404,40 +1069,40 @@
           "level": 42,
           "moves": "Pursuit · Quick Attack · Dig · Detect",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 106,
           "level": 42,
           "moves": "Swagger · Double Kick · High Jump Kick · Foresight",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 107,
           "level": 42,
           "moves": "Thunder Punch · Fire Punch · Ice Punch · Mach Punch",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 95,
           "level": 43,
           "moves": "Bind · Earthquake · Sandstorm · Rock Slide",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 68,
           "level": 46,
           "moves": "Rock Slide · Foresight · Vital Throw · Cross Chop",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://pokeruns.com/games/gold-silver/",
       "detailSource": "https://pokeruns.com/games/gold-silver/",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-karen",
@@ -451,40 +1116,40 @@
           "level": 42,
           "moves": "Sand Attack · Confuse Ray · Feint Attack · Mean Look",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 45,
           "level": 42,
           "moves": "Stun Spore · Acid · Moonlight · Petal Dance",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 94,
           "level": 45,
           "moves": "Lick · Spite · Curse · Destiny Bond",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 198,
           "level": 44,
           "moves": "Quick Attack · Whirlwind · Pursuit · Feint Attack",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 229,
           "level": 47,
           "moves": "Roar · Pursuit · Flamethrower · Crunch",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://pokeruns.com/games/gold-silver/",
       "detailSource": "https://pokeruns.com/games/gold-silver/",
-      "note": "Held items not independently verified."
+      "note": ""
     },
     {
       "id": "gsc-lance",
@@ -552,40 +1217,40 @@
           "level": 44,
           "moves": "Thunder Wave · Quick Attack · Thunderbolt · Thunder",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 101,
           "level": 40,
           "moves": "Screech · Double Team · Swift · Explosion",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 101,
           "level": 40,
           "moves": "Screech · Double Team · Swift · Explosion",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 82,
           "level": 44,
           "moves": "Lock-On · Double Team · Swift · Zap Cannon",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 125,
           "level": 46,
           "moves": "Quick Attack · Thunder Punch · Light Screen · Thunder",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified. Kanto gym order is flexible."
+      "note": "Kanto gym order is flexible."
     },
     {
       "id": "gsc-sabrina",
@@ -632,33 +1297,33 @@
           "level": 42,
           "moves": "Vine Whip · Bind · Giga Drain · Sleep Powder",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 189,
           "level": 41,
           "moves": "Mega Drain · Leech Seed · Cotton Spore · Giga Drain",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 71,
           "level": 46,
           "moves": "Sunny Day · Synthesis · Acid · Razor Leaf",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 182,
           "level": 46,
           "moves": "Sunny Day · Synthesis · Petal Dance · Solar Beam",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified. Kanto gym order is flexible."
+      "note": "Kanto gym order is flexible."
     },
     {
       "id": "gsc-janine",
@@ -719,33 +1384,33 @@
           "level": 42,
           "moves": "Surf · Disable · Psych Up · Psychic",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 195,
           "level": 42,
           "moves": "Surf · Amnesia · Earthquake · Rain Dance",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 131,
           "level": 44,
           "moves": "Surf · Perish Song · Blizzard · Rain Dance",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 121,
           "level": 47,
           "moves": "Surf · Confuse Ray · Recover · Ice Beam",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified. Kanto gym order is flexible."
+      "note": "Kanto gym order is flexible."
     },
     {
       "id": "gsc-brock",
@@ -759,40 +1424,40 @@
           "level": 41,
           "moves": "Defense Curl · Rock Slide · Rollout · Earthquake",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 111,
           "level": 41,
           "moves": "Fury Attack · Scary Face · Earthquake · Horn Drill",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 139,
           "level": 42,
           "moves": "Bite · Surf · Protect · Spike Cannon",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 95,
           "level": 44,
           "moves": "Bind · Rock Slide · Bide · Sandstorm",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 141,
           "level": 42,
           "moves": "Slash · Surf · Endure · Giga Drain",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified. Kanto gym order is flexible."
+      "note": "Kanto gym order is flexible."
     },
     {
       "id": "gsc-blaine",
@@ -839,47 +1504,337 @@
           "level": 56,
           "moves": "Quick Attack · Whirlwind · Wing Attack · Mirror Move",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 65,
           "level": 54,
           "moves": "Disable · Recover · Psychic · Reflect",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 112,
           "level": 56,
           "moves": "Fury Attack · Sandstorm · Rock Slide · Earthquake",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 130,
           "level": 58,
           "moves": "Twister · Hydro Pump · Rain Dance · Hyper Beam",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 103,
           "level": 58,
           "moves": "Sunny Day · Leech Seed · Egg Bomb · Solar Beam",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         },
         {
           "id": 59,
           "level": 58,
           "moves": "Roar · Swift · Flamethrower · Extreme Speed",
           "ability": "Not applicable (Gen II)",
-          "item": ""
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/gs/gyms.shtml",
       "detailSource": "https://www.serebii.net/gs/gyms.shtml",
-      "note": "Held items not independently verified. Kanto gym order is flexible."
+      "note": "Kanto gym order is flexible."
+    },
+    {
+      "id": "gsc-rival6",
+      "name": "Silver",
+      "location": "Mt. Moon",
+      "category": "Rival",
+      "phase": "Kanto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 215,
+            "level": 41,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 42,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 41,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 43,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 43,
+            "moves": "Disable · Recover · Future Sight · Psychic",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 157,
+            "level": 45,
+            "moves": "Smokescreen · Quick Attack · Flame Wheel · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 215,
+            "level": 41,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 42,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 41,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 43,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 43,
+            "moves": "Disable · Recover · Future Sight · Psychic",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 160,
+            "level": 45,
+            "moves": "Rage · Water Gun · Scary Face · Slash",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 215,
+            "level": 41,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 42,
+            "level": 42,
+            "moves": "Leech Life · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 41,
+            "moves": "Thunder Shock · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 43,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 43,
+            "moves": "Disable · Recover · Future Sight · Psychic",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 154,
+            "level": 45,
+            "moves": "Razor Leaf · Poison Powder · Body Slam · Light Screen",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gsc-rival7",
+      "name": "Silver",
+      "location": "Indigo Plateau (rematch)",
+      "category": "Rival",
+      "phase": "Kanto",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)/Gold,_Silver,_and_Crystal",
+      "detailSource": "https://raw.githubusercontent.com/pret/pokecrystal/master/data/trainers/parties.asm",
+      "note": "Optional recurring rematch after Mt. Moon.",
+      "sprite": "silver",
+      "variants": {
+        "Chikorita": [
+          {
+            "id": 215,
+            "level": 45,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 169,
+            "level": 48,
+            "moves": "Toxic · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 45,
+            "moves": "Thunder · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 46,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 46,
+            "moves": "Recover · Future Sight · Psychic · Reflect",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 157,
+            "level": 50,
+            "moves": "Smokescreen · Quick Attack · Fire Blast · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Cyndaquil": [
+          {
+            "id": 215,
+            "level": 45,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 169,
+            "level": 48,
+            "moves": "Toxic · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 45,
+            "moves": "Thunder · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 46,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 46,
+            "moves": "Recover · Future Sight · Psychic · Reflect",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 160,
+            "level": 50,
+            "moves": "Surf · Rain Dance · Slash · Screech",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ],
+        "Totodile": [
+          {
+            "id": 215,
+            "level": 45,
+            "moves": "Quick Attack · Screech · Faint Attack · Fury Cutter",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 169,
+            "level": 48,
+            "moves": "Toxic · Bite · Confuse Ray · Wing Attack",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 82,
+            "level": 45,
+            "moves": "Thunder · Sonic Boom · Thunder Wave · Swift",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 94,
+            "level": 46,
+            "moves": "Mean Look · Curse · Shadow Ball · Confuse Ray",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 65,
+            "level": 46,
+            "moves": "Recover · Future Sight · Psychic · Reflect",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          },
+          {
+            "id": 154,
+            "level": 50,
+            "moves": "Giga Drain · Body Slam · Light Screen · Safeguard",
+            "ability": "Not applicable (Gen II)",
+            "item": "None"
+          }
+        ]
+      }
     },
     {
       "id": "gsc-red",
