@@ -79,17 +79,22 @@
           "id": 41,
           "level": 8,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Leech Life · Supersonic",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 12,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Poison Gas · Tackle · Smog · Smokescreen",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Proton"
     },
     {
       "id": "silver2",
@@ -102,13 +107,17 @@
           "id": 92,
           "level": 14,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Lick · Spite · Mean Look · Curse",
+          "item": "None"
         },
         {
           "id": 41,
           "level": 16,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Leech Life · Supersonic · Astonish · Bite",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -119,19 +128,25 @@
             "id": 92,
             "level": 14,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 16,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Leech Life · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 156,
             "level": 18,
             "ability": "Blaze",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Leer · Smokescreen · Ember · Quick Attack",
+            "item": "None"
           }
         ],
         "Cyndaquil": [
@@ -139,19 +154,25 @@
             "id": 92,
             "level": 14,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 16,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Leech Life · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 159,
             "level": 18,
             "ability": "Torrent",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Water Gun · Rage · Bite · Scary Face",
+            "item": "None"
           }
         ],
         "Totodile": [
@@ -159,22 +180,29 @@
             "id": 92,
             "level": 14,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Spite · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 16,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Leech Life · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 153,
             "level": 18,
             "ability": "Overgrow",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Poison Powder · Reflect · Synthesis · Razor Leaf",
+            "item": "None"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "bugsy",
@@ -245,17 +273,25 @@
           "id": 92,
           "level": 20,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Lick · Confuse Ray · Mean Look · Curse",
+          "item": "None"
         },
         {
           "id": 41,
           "level": 20,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Wing Attack · Supersonic · Astonish · Bite",
+          "item": "None"
         },
         {
           "id": 81,
-          "level": 18
+          "level": 18,
+          "ability": "Magnet Pull",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Thunder Shock · Supersonic · Sonic Boom · Thunder Wave",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -266,23 +302,33 @@
             "id": 92,
             "level": 20,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Confuse Ray · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 20,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Wing Attack · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 81,
-            "level": 18
+            "level": 18,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Thunder Shock · Supersonic · Sonic Boom · Thunder Wave",
+            "item": "None"
           },
           {
             "id": 156,
             "level": 22,
             "ability": "Blaze",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Flame Wheel · Smokescreen · Ember · Quick Attack",
+            "item": "None"
           }
         ],
         "Cyndaquil": [
@@ -290,23 +336,33 @@
             "id": 92,
             "level": 20,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Confuse Ray · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 20,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Wing Attack · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 81,
-            "level": 18
+            "level": 18,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Thunder Shock · Supersonic · Sonic Boom · Thunder Wave",
+            "item": "None"
           },
           {
             "id": 159,
             "level": 22,
             "ability": "Torrent",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Water Gun · Scary Face · Ice Fang · Bite",
+            "item": "None"
           }
         ],
         "Totodile": [
@@ -314,26 +370,37 @@
             "id": 92,
             "level": 20,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lick · Confuse Ray · Mean Look · Curse",
+            "item": "None"
           },
           {
             "id": 41,
             "level": 20,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Wing Attack · Supersonic · Astonish · Bite",
+            "item": "None"
           },
           {
             "id": 81,
-            "level": 18
+            "level": 18,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Thunder Shock · Supersonic · Sonic Boom · Thunder Wave",
+            "item": "None"
           },
           {
             "id": 153,
             "level": 22,
             "ability": "Overgrow",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Reflect · Magical Leaf · Poison Powder · Synthesis",
+            "item": "None"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "morty",
@@ -444,21 +511,30 @@
           "id": 41,
           "level": 22,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Astonish · Bite · Wing Attack · Confuse Ray",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 22,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Smog · Smokescreen · Assurance · Selfdestruct",
+          "item": "None"
         },
         {
           "id": 20,
-          "level": 24
+          "level": 24,
+          "ability": "Guts",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Hyper Fang · Sucker Punch · Scary Face · Crunch",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Petrel"
     },
     {
       "id": "ariana1",
@@ -469,19 +545,32 @@
       "team": [
         {
           "id": 24,
-          "level": 25
+          "level": 25,
+          "ability": "Intimidate",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Glare · Crunch · Wrap · Poison Sting",
+          "item": "None"
         },
         {
           "id": 44,
-          "level": 25
+          "level": 25,
+          "ability": "Chlorophyll",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sweet Scent · Mega Drain · Acid · Sleep Powder",
+          "item": "None"
         },
         {
           "id": 198,
-          "level": 27
+          "level": 27,
+          "ability": "Super Luck",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Night Shade · Wing Attack · Astonish · Pursuit",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": "Double battle alongside Lance; this lists Ariana’s team only."
+      "note": "Double battle alongside Lance; this lists Ariana’s team only. Double battle alongside Lance; the accompanying Grunt also has Drowzee Lv. 18 and Grimer Lv. 20.",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Ariana"
     },
     {
       "id": "pryce",
@@ -524,41 +613,54 @@
           "id": 109,
           "level": 30,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Selfdestruct · Tackle",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 30,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Selfdestruct · Tackle",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 30,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Selfdestruct · Tackle",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 30,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
-        },
-        {
-          "id": 109,
-          "level": 30,
-          "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Selfdestruct · Tackle",
+          "item": "None"
         },
         {
           "id": 110,
           "level": 32,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Tackle · Sludge · Smokescreen · Explosion",
+          "item": "None"
+        },
+        {
+          "id": 109,
+          "level": 30,
+          "ability": "Levitate",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Selfdestruct · Tackle",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Petrel"
     },
     {
       "id": "silver4",
@@ -571,21 +673,33 @@
           "id": 42,
           "level": 32,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Air Cutter · Confuse Ray · Bite · Astonish",
+          "item": "None"
         },
         {
           "id": 81,
-          "level": 30
+          "level": 30,
+          "ability": "Magnet Pull",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Thunder Wave · Spark · Supersonic · Sonic Boom",
+          "item": "None"
         },
         {
           "id": 93,
           "level": 32,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Shadow Ball · Confuse Ray · Mean Look · Curse",
+          "item": "None"
         },
         {
           "id": 215,
-          "level": 34
+          "level": 34,
+          "ability": "Inner Focus",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Faint Attack · Quick Attack · Icy Wind · Fury Swipes",
+          "item": "None"
         }
       ],
       "source": "https://dexvoyage.com/bosses/heartgold-soulsilver/rival-goldenrod-underground/",
@@ -595,26 +709,34 @@
           {
             "id": 42,
             "level": 32,
-            "moves": "Astonish / Bite / Confuse Ray / Air Cutter",
+            "moves": "Air Cutter · Confuse Ray · Bite · Astonish",
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 81,
             "level": 30,
-            "moves": "Supersonic / Spark / Sonic Boom / Thunder Wave"
+            "moves": "Thunder Wave · Spark · Supersonic · Sonic Boom",
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 93,
             "level": 32,
-            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball",
+            "moves": "Shadow Ball · Confuse Ray · Mean Look · Curse",
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 215,
             "level": 34,
-            "moves": "Icy Wind / Quick Attack / Fury Swipes / Feint Attack"
+            "moves": "Faint Attack · Quick Attack · Icy Wind · Fury Swipes",
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 156,
@@ -661,26 +783,34 @@
           {
             "id": 42,
             "level": 32,
-            "moves": "Astonish / Bite / Confuse Ray / Air Cutter",
+            "moves": "Air Cutter · Confuse Ray · Bite · Astonish",
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 81,
             "level": 30,
-            "moves": "Supersonic / Spark / Sonic Boom / Thunder Wave"
+            "moves": "Thunder Wave · Spark · Supersonic · Sonic Boom",
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 93,
             "level": 32,
-            "moves": "Confuse Ray / Mean Look / Curse / Shadow Ball",
+            "moves": "Shadow Ball · Confuse Ray · Mean Look · Curse",
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 215,
             "level": 34,
-            "moves": "Icy Wind / Quick Attack / Fury Swipes / Feint Attack"
+            "moves": "Faint Attack · Quick Attack · Icy Wind · Fury Swipes",
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "item": "None"
           },
           {
             "id": 154,
@@ -690,7 +820,8 @@
             "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "proton2",
@@ -703,17 +834,22 @@
           "id": 42,
           "level": 28,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Wing Attack · Confuse Ray · Leech Life · Bite",
+          "item": "None"
         },
         {
           "id": 110,
           "level": 33,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Double Hit · Smokescreen · Smog",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Proton"
     },
     {
       "id": "ariana2",
@@ -724,21 +860,32 @@
       "team": [
         {
           "id": 24,
-          "level": 28
+          "level": 32,
+          "ability": "Intimidate",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Glare · Crunch · Wrap · Poison Sting",
+          "item": "None"
         },
         {
           "id": 45,
-          "level": 28,
+          "level": 32,
           "ability": "Chlorophyll",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sweet Scent · Mega Drain · Acid · Sleep Powder",
+          "item": "None"
         },
         {
           "id": 198,
-          "level": 33
+          "level": 32,
+          "ability": "Super Luck",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Night Shade · Wing Attack · Astonish · Pursuit",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Ariana"
     },
     {
       "id": "archer",
@@ -749,21 +896,32 @@
       "team": [
         {
           "id": 228,
-          "level": 35
+          "level": 35,
+          "ability": "Early Bird",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Faint Attack · Fire Fang · Bite · Roar",
+          "item": "None"
         },
         {
           "id": 109,
           "level": 35,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Sludge · Smokescreen · Tackle · Haze",
+          "item": "None"
         },
         {
           "id": 229,
-          "level": 38
+          "level": 38,
+          "ability": "Early Bird",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Faint Attack · Fire Fang · Bite · Smog",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/teamrocket.shtml",
-      "note": ""
+      "note": "",
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Archer"
     },
     {
       "id": "clair",
@@ -812,7 +970,11 @@
       "team": [
         {
           "id": 215,
-          "level": 36
+          "level": 36,
+          "ability": "Inner Focus",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Faint Attack · Icy Wind · Fury Swipes · Quick Attack",
+          "item": "None"
         },
         {
           "id": 42,
@@ -841,7 +1003,11 @@
         "Chikorita": [
           {
             "id": 215,
-            "level": 36
+            "level": 36,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Icy Wind · Fury Swipes · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
@@ -873,7 +1039,11 @@
         "Cyndaquil": [
           {
             "id": 215,
-            "level": 36
+            "level": 36,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Icy Wind · Fury Swipes · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
@@ -905,7 +1075,11 @@
         "Totodile": [
           {
             "id": 215,
-            "level": 36
+            "level": 36,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Icy Wind · Fury Swipes · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
@@ -934,7 +1108,8 @@
             "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "will",
@@ -1503,17 +1678,27 @@
       "team": [
         {
           "id": 215,
-          "level": 46
+          "level": 46,
+          "ability": "Inner Focus",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Faint Attack · Shadow Claw · Icy Wind · Quick Attack",
+          "item": "None"
         },
         {
           "id": 42,
           "level": 47,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Poison Fang · Air Cutter · Confuse Ray · Bite",
+          "item": "None"
         },
         {
           "id": 82,
-          "level": 46
+          "level": 46,
+          "ability": "Magnet Pull",
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Discharge · Thunder Wave · Magnet Bomb · Supersonic",
+          "item": "None"
         },
         {
           "id": 65,
@@ -1532,17 +1717,27 @@
         "Chikorita": [
           {
             "id": 215,
-            "level": 46
+            "level": 46,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Shadow Claw · Icy Wind · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
             "level": 47,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Poison Fang · Air Cutter · Confuse Ray · Bite",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 46
+            "level": 46,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Discharge · Thunder Wave · Magnet Bomb · Supersonic",
+            "item": "None"
           },
           {
             "id": 65,
@@ -1564,17 +1759,27 @@
         "Cyndaquil": [
           {
             "id": 215,
-            "level": 46
+            "level": 46,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Shadow Claw · Icy Wind · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
             "level": 47,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Poison Fang · Air Cutter · Confuse Ray · Bite",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 46
+            "level": 46,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Discharge · Thunder Wave · Magnet Bomb · Supersonic",
+            "item": "None"
           },
           {
             "id": 65,
@@ -1596,17 +1801,27 @@
         "Totodile": [
           {
             "id": 215,
-            "level": 46
+            "level": 46,
+            "ability": "Inner Focus",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Faint Attack · Shadow Claw · Icy Wind · Quick Attack",
+            "item": "None"
           },
           {
             "id": 42,
             "level": 47,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Poison Fang · Air Cutter · Confuse Ray · Bite",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 46
+            "level": 46,
+            "ability": "Magnet Pull",
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Discharge · Thunder Wave · Magnet Bomb · Supersonic",
+            "item": "None"
           },
           {
             "id": 65,
@@ -1625,7 +1840,8 @@
             "abilityBasis": "Only regular species ability in Generation IV"
           }
         ]
-      }
+      },
+      "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
       "id": "red",
