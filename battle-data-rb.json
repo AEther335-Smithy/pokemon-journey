@@ -1,0 +1,1244 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "rb-blue1",
+      "name": "Blue",
+      "location": "Oak’s Lab",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 4,
+            "level": 5,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 7,
+            "level": 5,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 1,
+            "level": 5,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-blue2",
+      "name": "Blue",
+      "location": "Route 22 (early)",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "Optional early battle.",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 4,
+            "level": 8,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 7,
+            "level": 8,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 16,
+            "level": 9,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 1,
+            "level": 8,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-brock",
+      "name": "Brock",
+      "location": "Pewter City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 95,
+          "level": 14,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blue3",
+      "name": "Blue",
+      "location": "Cerulean City",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 63,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 4,
+            "level": 17,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 63,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 7,
+            "level": 17,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 63,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 19,
+            "level": 15,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 1,
+            "level": 17,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-misty",
+      "name": "Misty",
+      "location": "Cerulean City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 120,
+          "level": 18,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 121,
+          "level": 21,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blue4",
+      "name": "Blue",
+      "location": "S.S. Anne",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 5,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 8,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 19,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 20,
+            "level": 16,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 18,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 2,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-surge",
+      "name": "Lt. Surge",
+      "location": "Vermilion City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 100,
+          "level": 21,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 25,
+          "level": 18,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 26,
+          "level": 24,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-erika",
+      "name": "Erika",
+      "location": "Celadon City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 71,
+          "level": 29,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 114,
+          "level": 24,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 45,
+          "level": 29,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-giovanni1",
+      "name": "Giovanni",
+      "location": "Rocket Hideout B4F",
+      "category": "Team Rocket",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 95,
+          "level": 25,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 111,
+          "level": 24,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 115,
+          "level": 29,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blue5",
+      "name": "Blue",
+      "location": "Pokémon Tower",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 23,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 22,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 5,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 23,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 22,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 8,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 17,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 23,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 22,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 64,
+            "level": 20,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 2,
+            "level": 25,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-koga",
+      "name": "Koga",
+      "location": "Fuchsia City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 109,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 89,
+          "level": 39,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 109,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 110,
+          "level": 43,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blue6",
+      "name": "Blue",
+      "location": "Silph Co.",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 38,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 6,
+            "level": 40,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 38,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 9,
+            "level": 40,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 37,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 38,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 35,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 3,
+            "level": 40,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-giovanni2",
+      "name": "Giovanni",
+      "location": "Silph Co. 11F",
+      "category": "Team Rocket",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 33,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 115,
+          "level": 35,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 111,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 31,
+          "level": 41,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-dojo",
+      "name": "Karate Master",
+      "location": "Fighting Dojo",
+      "category": "Special",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 106,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 107,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "Optional battle."
+    },
+    {
+      "id": "rb-sabrina",
+      "name": "Sabrina",
+      "location": "Saffron City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 64,
+          "level": 38,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 122,
+          "level": 37,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 49,
+          "level": 38,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 65,
+          "level": 43,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blaine",
+      "name": "Blaine",
+      "location": "Cinnabar Island",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 58,
+          "level": 42,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 77,
+          "level": 40,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 78,
+          "level": 42,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 59,
+          "level": 47,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-giovanni3",
+      "name": "Giovanni",
+      "location": "Viridian City",
+      "category": "Gym",
+      "phase": "Kanto",
+      "team": [
+        {
+          "id": 111,
+          "level": 45,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 51,
+          "level": 42,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 31,
+          "level": 44,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 34,
+          "level": 45,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 112,
+          "level": 50,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-blue7",
+      "name": "Blue",
+      "location": "Route 22 (late)",
+      "category": "Rival",
+      "phase": "Kanto",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 50,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 6,
+            "level": 53,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 102,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 50,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 9,
+            "level": 53,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 111,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 45,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 58,
+            "level": 47,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 50,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 3,
+            "level": 53,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rb-lorelei",
+      "name": "Lorelei",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "team": [
+        {
+          "id": 87,
+          "level": 54,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 91,
+          "level": 53,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 80,
+          "level": 54,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 124,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 131,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-bruno",
+      "name": "Bruno",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "team": [
+        {
+          "id": 95,
+          "level": 53,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 107,
+          "level": 55,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 106,
+          "level": 55,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 95,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 68,
+          "level": 58,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-agatha",
+      "name": "Agatha",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "team": [
+        {
+          "id": 94,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 42,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 93,
+          "level": 55,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 24,
+          "level": 58,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 94,
+          "level": 60,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-lance",
+      "name": "Lance",
+      "location": "Indigo Plateau",
+      "category": "Elite Four",
+      "phase": "Pokémon League",
+      "team": [
+        {
+          "id": 130,
+          "level": 58,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 148,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 148,
+          "level": 56,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 142,
+          "level": 60,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        },
+        {
+          "id": 149,
+          "level": 62,
+          "ability": "Not applicable (Gen I)",
+          "item": "Not applicable (Gen I)"
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": ""
+    },
+    {
+      "id": "rb-champion",
+      "name": "Blue",
+      "location": "Indigo Plateau",
+      "category": "Champion",
+      "phase": "Pokémon League",
+      "team": [],
+      "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
+      "note": "",
+      "variants": {
+        "Bulbasaur": [
+          {
+            "id": 18,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 59,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 112,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 103,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 63,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 6,
+            "level": 65,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Charmander": [
+          {
+            "id": 18,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 59,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 112,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 59,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 103,
+            "level": 63,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 9,
+            "level": 65,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ],
+        "Squirtle": [
+          {
+            "id": 18,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 65,
+            "level": 59,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 112,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 130,
+            "level": 61,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 59,
+            "level": 63,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          },
+          {
+            "id": 3,
+            "level": 65,
+            "ability": "Not applicable (Gen I)",
+            "item": "Not applicable (Gen I)"
+          }
+        ]
+      }
+    }
+  ]
+}

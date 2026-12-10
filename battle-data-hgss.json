@@ -980,21 +980,33 @@
           "id": 42,
           "level": 38,
           "ability": "Inner Focus",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Bite · Confuse Ray · Air Cutter · Astonish",
+          "item": "None"
         },
         {
           "id": 82,
-          "level": 37
+          "level": 37,
+          "ability": "Magnet Pull",
+          "moves": "Spark · Thunder Wave · Supersonic · Magnet Bomb",
+          "item": "None",
+          "abilityBasis": "HGSS trainer battle listing"
         },
         {
           "id": 64,
-          "level": 37
+          "level": 37,
+          "ability": "Synchronize",
+          "moves": "Reflect · Disable · Psybeam · Recover",
+          "item": "None",
+          "abilityBasis": "HGSS trainer battle listing"
         },
         {
           "id": 93,
           "level": 37,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Curse · Mean Look · Confuse Ray · Shadow Ball",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -1013,27 +1025,41 @@
             "id": 42,
             "level": 38,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Bite · Confuse Ray · Air Cutter · Astonish",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 37
+            "level": 37,
+            "ability": "Magnet Pull",
+            "moves": "Spark · Thunder Wave · Supersonic · Magnet Bomb",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 64,
-            "level": 37
+            "level": 37,
+            "ability": "Synchronize",
+            "moves": "Reflect · Disable · Psybeam · Recover",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 93,
             "level": 37,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Curse · Mean Look · Confuse Ray · Shadow Ball",
+            "item": "None"
           },
           {
             "id": 157,
             "level": 40,
             "ability": "Blaze",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Lava Plume · Swift · Flame Wheel · Quick Attack",
+            "item": "None"
           }
         ],
         "Cyndaquil": [
@@ -1049,27 +1075,41 @@
             "id": 42,
             "level": 38,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Bite · Confuse Ray · Air Cutter · Astonish",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 37
+            "level": 37,
+            "ability": "Magnet Pull",
+            "moves": "Spark · Thunder Wave · Supersonic · Magnet Bomb",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 64,
-            "level": 37
+            "level": 37,
+            "ability": "Synchronize",
+            "moves": "Reflect · Disable · Psybeam · Recover",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 93,
             "level": 37,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Curse · Mean Look · Confuse Ray · Shadow Ball",
+            "item": "None"
           },
           {
             "id": 160,
             "level": 40,
             "ability": "Torrent",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Waterfall · Slash · Ice Fang · Crunch",
+            "item": "None"
           }
         ],
         "Totodile": [
@@ -1085,27 +1125,41 @@
             "id": 42,
             "level": 38,
             "ability": "Inner Focus",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Bite · Confuse Ray · Air Cutter · Astonish",
+            "item": "None"
           },
           {
             "id": 82,
-            "level": 37
+            "level": 37,
+            "ability": "Magnet Pull",
+            "moves": "Spark · Thunder Wave · Supersonic · Magnet Bomb",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 64,
-            "level": 37
+            "level": 37,
+            "ability": "Synchronize",
+            "moves": "Reflect · Disable · Psybeam · Recover",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 93,
             "level": 37,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Curse · Mean Look · Confuse Ray · Shadow Ball",
+            "item": "None"
           },
           {
             "id": 154,
             "level": 40,
             "ability": "Overgrow",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Reflect · Petal Dance · Poison Powder · Synthesis",
+            "item": "None"
           }
         ]
       },
@@ -1702,13 +1756,19 @@
         },
         {
           "id": 65,
-          "level": 48
+          "level": 48,
+          "ability": "Synchronize",
+          "moves": "Psychic · Reflect · Recover · Disable",
+          "item": "None",
+          "abilityBasis": "HGSS trainer battle listing"
         },
         {
           "id": 94,
           "level": 48,
           "ability": "Levitate",
-          "abilityBasis": "Only regular species ability in Generation IV"
+          "abilityBasis": "HGSS trainer battle listing",
+          "moves": "Shadow Ball · Confuse Ray · Curse · Mean Look",
+          "item": "None"
         }
       ],
       "source": "https://www.serebii.net/heartgoldsoulsilver/rival.shtml",
@@ -1741,19 +1801,27 @@
           },
           {
             "id": 65,
-            "level": 48
+            "level": 48,
+            "ability": "Synchronize",
+            "moves": "Psychic · Reflect · Recover · Disable",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 94,
             "level": 48,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Shadow Ball · Confuse Ray · Curse · Mean Look",
+            "item": "None"
           },
           {
             "id": 157,
             "level": 50,
             "ability": "Blaze",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Flamethrower · Quick Attack · Flame Wheel · Swift",
+            "item": "None"
           }
         ],
         "Cyndaquil": [
@@ -1783,19 +1851,27 @@
           },
           {
             "id": 65,
-            "level": 48
+            "level": 48,
+            "ability": "Synchronize",
+            "moves": "Psychic · Reflect · Recover · Disable",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 94,
             "level": 48,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Shadow Ball · Confuse Ray · Curse · Mean Look",
+            "item": "None"
           },
           {
             "id": 160,
             "level": 50,
             "ability": "Torrent",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Waterfall · Ice Fang · Slash · Crunch",
+            "item": "None"
           }
         ],
         "Totodile": [
@@ -1825,19 +1901,27 @@
           },
           {
             "id": 65,
-            "level": 48
+            "level": 48,
+            "ability": "Synchronize",
+            "moves": "Psychic · Reflect · Recover · Disable",
+            "item": "None",
+            "abilityBasis": "HGSS trainer battle listing"
           },
           {
             "id": 94,
             "level": 48,
             "ability": "Levitate",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Shadow Ball · Confuse Ray · Curse · Mean Look",
+            "item": "None"
           },
           {
             "id": 154,
             "level": 50,
             "ability": "Overgrow",
-            "abilityBasis": "Only regular species ability in Generation IV"
+            "abilityBasis": "HGSS trainer battle listing",
+            "moves": "Light Screen · Petal Dance · Synthesis · Poison Powder",
+            "item": "None"
           }
         ]
       },
