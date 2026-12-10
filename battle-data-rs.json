@@ -10,13 +10,13 @@
       "team": [],
       "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
       "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
-      "sprite": "may",
+      "sprite": "may-gen3rs",
       "variants": {
         "Treecko": [
           {
             "id": 255,
             "level": 5,
-            "moves": "Scratch \u00b7 Growl",
+            "moves": "Scratch · Growl",
             "ability": "Blaze",
             "abilityBasis": "Generation III species ability",
             "item": "None"
@@ -26,7 +26,7 @@
           {
             "id": 258,
             "level": 5,
-            "moves": "Tackle \u00b7 Growl",
+            "moves": "Tackle · Growl",
             "ability": "Torrent",
             "abilityBasis": "Generation III species ability",
             "item": "None"
@@ -36,7 +36,7 @@
           {
             "id": 252,
             "level": 5,
-            "moves": "Pound \u00b7 Leer",
+            "moves": "Pound · Leer",
             "ability": "Overgrow",
             "abilityBasis": "Generation III species ability",
             "item": "None"
@@ -54,7 +54,7 @@
         {
           "id": 74,
           "level": 14,
-          "moves": "Tackle \u00b7 Defense Curl \u00b7 Rock Throw \u00b7 Rock Tomb",
+          "moves": "Tackle · Defense Curl · Rock Throw · Rock Tomb",
           "ability": "Rock Head or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -62,14 +62,15 @@
         {
           "id": 299,
           "level": 15,
-          "moves": "Tackle \u00b7 Harden \u00b7 Rock Throw \u00b7 Rock Tomb",
+          "moves": "Tackle · Harden · Rock Throw · Rock Tomb",
           "ability": "Sturdy or Magnet Pull",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "roxanne-gen3"
     },
     {
       "id": "rs-brawly",
@@ -81,7 +82,7 @@
         {
           "id": 66,
           "level": 17,
-          "moves": "Leer \u00b7 Karate Chop \u00b7 Seismic Toss \u00b7 Bulk Up",
+          "moves": "Leer · Karate Chop · Seismic Toss · Bulk Up",
           "ability": "Guts",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -89,14 +90,15 @@
         {
           "id": 296,
           "level": 18,
-          "moves": "Arm Thrust \u00b7 Knock Off \u00b7 Sand Attack \u00b7 Bulk Up",
+          "moves": "Arm Thrust · Knock Off · Sand Attack · Bulk Up",
           "ability": "Thick Fat or Guts",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "brawly-gen3"
     },
     {
       "id": "rs-rival2",
@@ -107,7 +109,7 @@
       "team": [],
       "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
       "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
-      "sprite": "may",
+      "sprite": "may-gen3rs",
       "variants": {
         "Treecko": [
           {
@@ -199,14 +201,15 @@
         {
           "id": 280,
           "level": 16,
-          "moves": "Growl \u00b7 Confusion \u00b7 Double Team \u00b7 Teleport",
+          "moves": "Growl · Confusion · Double Team · Teleport",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "wally-gen3"
     },
     {
       "id": "rs-wattson",
@@ -218,7 +221,7 @@
         {
           "id": 81,
           "level": 22,
-          "moves": "Supersonic \u00b7 Sonic Boom \u00b7 Thunder Shock \u00b7 Thunder Wave",
+          "moves": "Supersonic · Sonic Boom · Thunder Shock · Thunder Wave",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -226,7 +229,7 @@
         {
           "id": 100,
           "level": 20,
-          "moves": "Rollout \u00b7 Self-Destruct \u00b7 Spark \u00b7 Sonic Boom",
+          "moves": "Rollout · Self-Destruct · Spark · Sonic Boom",
           "ability": "Soundproof or Static",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -234,14 +237,15 @@
         {
           "id": 82,
           "level": 23,
-          "moves": "Supersonic \u00b7 Sonic Boom \u00b7 Shock Wave \u00b7 Thunder Wave",
+          "moves": "Supersonic · Sonic Boom · Shock Wave · Thunder Wave",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "wattson-gen3"
     },
     {
       "id": "rs-tabitha1",
@@ -253,7 +257,7 @@
         {
           "id": 322,
           "level": 20,
-          "moves": "Growl \u00b7 Tackle \u00b7 Ember \u00b7 Magnitude",
+          "moves": "Growl · Tackle · Ember · Magnitude",
           "ability": "Oblivious",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -261,7 +265,7 @@
         {
           "id": 261,
           "level": 20,
-          "moves": "Howl \u00b7 Sand Attack \u00b7 Bite \u00b7 Odor Sleuth",
+          "moves": "Howl · Sand Attack · Bite · Odor Sleuth",
           "ability": "Run Away",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -269,7 +273,7 @@
         {
           "id": 322,
           "level": 20,
-          "moves": "Growl \u00b7 Tackle \u00b7 Ember \u00b7 Magnitude",
+          "moves": "Growl · Tackle · Ember · Magnitude",
           "ability": "Oblivious",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -280,7 +284,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "tabitha"
+      "sprite": "tabitha-gen3"
     },
     {
       "id": "rs-matt1",
@@ -292,7 +296,7 @@
         {
           "id": 318,
           "level": 20,
-          "moves": "Bite \u00b7 Rage \u00b7 Focus Energy \u00b7 Scary Face",
+          "moves": "Bite · Rage · Focus Energy · Scary Face",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -300,7 +304,7 @@
         {
           "id": 261,
           "level": 20,
-          "moves": "Howl \u00b7 Sand Attack \u00b7 Bite \u00b7 Odor Sleuth",
+          "moves": "Howl · Sand Attack · Bite · Odor Sleuth",
           "ability": "Run Away",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -308,7 +312,7 @@
         {
           "id": 318,
           "level": 20,
-          "moves": "Bite \u00b7 Rage \u00b7 Focus Energy \u00b7 Scary Face",
+          "moves": "Bite · Rage · Focus Energy · Scary Face",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -319,7 +323,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "matt"
+      "sprite": "matt-gen3"
     },
     {
       "id": "rs-maxie1",
@@ -331,7 +335,7 @@
         {
           "id": 262,
           "level": 24,
-          "moves": "Sand Attack \u00b7 Bite \u00b7 Odor Sleuth \u00b7 Roar",
+          "moves": "Sand Attack · Bite · Odor Sleuth · Roar",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -339,7 +343,7 @@
         {
           "id": 42,
           "level": 24,
-          "moves": "Supersonic \u00b7 Astonish \u00b7 Bite \u00b7 Wing Attack",
+          "moves": "Supersonic · Astonish · Bite · Wing Attack",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -347,7 +351,7 @@
         {
           "id": 323,
           "level": 25,
-          "moves": "Ember \u00b7 Magnitude \u00b7 Focus Energy",
+          "moves": "Ember · Magnitude · Focus Energy",
           "ability": "Magma Armor",
           "abilityBasis": "Only regular species ability in Generation III",
           "item": "None"
@@ -358,7 +362,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "maxie"
+      "sprite": "maxie-gen3"
     },
     {
       "id": "rs-archie1",
@@ -370,7 +374,7 @@
         {
           "id": 262,
           "level": 24,
-          "moves": "Sand Attack \u00b7 Bite \u00b7 Odor Sleuth \u00b7 Roar",
+          "moves": "Sand Attack · Bite · Odor Sleuth · Roar",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -378,7 +382,7 @@
         {
           "id": 42,
           "level": 24,
-          "moves": "Supersonic \u00b7 Astonish \u00b7 Bite \u00b7 Wing Attack",
+          "moves": "Supersonic · Astonish · Bite · Wing Attack",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -386,7 +390,7 @@
         {
           "id": 319,
           "level": 25,
-          "moves": "Rage \u00b7 Focus Energy \u00b7 Scary Face \u00b7 Crunch",
+          "moves": "Rage · Focus Energy · Scary Face · Crunch",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -397,7 +401,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "archie"
+      "sprite": "archie-gen3"
     },
     {
       "id": "rs-flannery",
@@ -409,7 +413,7 @@
         {
           "id": 218,
           "level": 26,
-          "moves": "Overheat \u00b7 Smog \u00b7 Light Screen \u00b7 Sunny Day",
+          "moves": "Overheat · Smog · Light Screen · Sunny Day",
           "ability": "Magma Armor or Flame Body",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -417,7 +421,7 @@
         {
           "id": 218,
           "level": 26,
-          "moves": "Flamethrower \u00b7 Rock Slide \u00b7 Light Screen \u00b7 Sunny Day",
+          "moves": "Flamethrower · Rock Slide · Light Screen · Sunny Day",
           "ability": "Magma Armor or Flame Body",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -425,14 +429,15 @@
         {
           "id": 324,
           "level": 28,
-          "moves": "Overheat \u00b7 Body Slam \u00b7 Flail \u00b7 Attract",
+          "moves": "Overheat · Body Slam · Flail · Attract",
           "ability": "White Smoke",
           "abilityBasis": "Generation III species ability",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "flannery-gen3"
     },
     {
       "id": "rs-norman",
@@ -444,7 +449,7 @@
         {
           "id": 289,
           "level": 28,
-          "moves": "Encore \u00b7 Facade \u00b7 Yawn \u00b7 Feint Attack",
+          "moves": "Encore · Facade · Yawn · Feint Attack",
           "ability": "Truant",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -452,7 +457,7 @@
         {
           "id": 288,
           "level": 30,
-          "moves": "Slash \u00b7 Feint Attack \u00b7 Facade \u00b7 Encore",
+          "moves": "Slash · Feint Attack · Facade · Encore",
           "ability": "Vital Spirit",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -460,14 +465,15 @@
         {
           "id": 289,
           "level": 31,
-          "moves": "Focus Punch \u00b7 Slack Off \u00b7 Facade \u00b7 Feint Attack",
+          "moves": "Focus Punch · Slack Off · Facade · Feint Attack",
           "ability": "Truant",
           "abilityBasis": "Generation III species ability",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "norman-gen3"
     },
     {
       "id": "rs-courtney1",
@@ -479,7 +485,7 @@
         {
           "id": 322,
           "level": 28,
-          "moves": "Tackle \u00b7 Ember \u00b7 Magnitude \u00b7 Focus Energy",
+          "moves": "Tackle · Ember · Magnitude · Focus Energy",
           "ability": "Oblivious",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -487,7 +493,7 @@
         {
           "id": 262,
           "level": 28,
-          "moves": "Bite \u00b7 Odor Sleuth \u00b7 Roar \u00b7 Swagger",
+          "moves": "Bite · Odor Sleuth · Roar · Swagger",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -498,7 +504,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "courtney"
+      "sprite": "courtney-gen3"
     },
     {
       "id": "rs-shelly1",
@@ -510,7 +516,7 @@
         {
           "id": 318,
           "level": 28,
-          "moves": "Focus Energy \u00b7 Scary Face \u00b7 Crunch \u00b7 Screech",
+          "moves": "Focus Energy · Scary Face · Crunch · Screech",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -518,7 +524,7 @@
         {
           "id": 262,
           "level": 28,
-          "moves": "Bite \u00b7 Odor Sleuth \u00b7 Roar \u00b7 Swagger",
+          "moves": "Bite · Odor Sleuth · Roar · Swagger",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -529,7 +535,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "shelly"
+      "sprite": "shelly-gen3"
     },
     {
       "id": "rs-rival3",
@@ -540,7 +546,7 @@
       "team": [],
       "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
       "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
-      "sprite": "may",
+      "sprite": "may-gen3rs",
       "variants": {
         "Treecko": [
           {
@@ -632,7 +638,7 @@
         {
           "id": 277,
           "level": 31,
-          "moves": "Quick Attack \u00b7 Aerial Ace \u00b7 Double Team \u00b7 Endeavor",
+          "moves": "Quick Attack · Aerial Ace · Double Team · Endeavor",
           "ability": "Guts",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -640,7 +646,7 @@
         {
           "id": 279,
           "level": 30,
-          "moves": "Water Gun \u00b7 Supersonic \u00b7 Protect \u00b7 Aerial Ace",
+          "moves": "Water Gun · Supersonic · Protect · Aerial Ace",
           "ability": "Keen Eye",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -648,7 +654,7 @@
         {
           "id": 227,
           "level": 32,
-          "moves": "Sand Attack \u00b7 Fury Attack \u00b7 Steel Wing \u00b7 Aerial Ace",
+          "moves": "Sand Attack · Fury Attack · Steel Wing · Aerial Ace",
           "ability": "Keen Eye or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -656,14 +662,15 @@
         {
           "id": 334,
           "level": 33,
-          "moves": "Earthquake \u00b7 Dragon Breath \u00b7 Dragon Dance \u00b7 Aerial Ace",
+          "moves": "Earthquake · Dragon Breath · Dragon Dance · Aerial Ace",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "winona-gen3"
     },
     {
       "id": "rs-rival4",
@@ -674,7 +681,7 @@
       "team": [],
       "source": "https://www.serebii.net/rubysapphire/rivals.shtml",
       "note": "Rival portrait uses May; actual rival depends on player character. Unverified moves are left blank.",
-      "sprite": "may",
+      "sprite": "may-gen3rs",
       "variants": {
         "Treecko": [
           {
@@ -790,7 +797,7 @@
         {
           "id": 322,
           "level": 32,
-          "moves": "Magnitude \u00b7 Focus Energy \u00b7 Take Down \u00b7 Amnesia",
+          "moves": "Magnitude · Focus Energy · Take Down · Amnesia",
           "ability": "Oblivious",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -798,7 +805,7 @@
         {
           "id": 262,
           "level": 32,
-          "moves": "Odor Sleuth \u00b7 Roar \u00b7 Swagger \u00b7 Scary Face",
+          "moves": "Odor Sleuth · Roar · Swagger · Scary Face",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -806,7 +813,7 @@
         {
           "id": 323,
           "level": 32,
-          "moves": "Magnitude \u00b7 Focus Energy \u00b7 Take Down \u00b7 Amnesia",
+          "moves": "Magnitude · Focus Energy · Take Down · Amnesia",
           "ability": "Magma Armor",
           "abilityBasis": "Only regular species ability in Generation III",
           "item": "None"
@@ -817,7 +824,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "tabitha"
+      "sprite": "tabitha-gen3"
     },
     {
       "id": "rs-matt2",
@@ -829,7 +836,7 @@
         {
           "id": 318,
           "level": 32,
-          "moves": "Scary Face \u00b7 Crunch \u00b7 Screech \u00b7 Take Down",
+          "moves": "Scary Face · Crunch · Screech · Take Down",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -837,7 +844,7 @@
         {
           "id": 262,
           "level": 32,
-          "moves": "Odor Sleuth \u00b7 Roar \u00b7 Swagger \u00b7 Scary Face",
+          "moves": "Odor Sleuth · Roar · Swagger · Scary Face",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -845,7 +852,7 @@
         {
           "id": 319,
           "level": 32,
-          "moves": "Focus Energy \u00b7 Scary Face \u00b7 Crunch \u00b7 Screech",
+          "moves": "Focus Energy · Scary Face · Crunch · Screech",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -856,7 +863,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "matt"
+      "sprite": "matt-gen3"
     },
     {
       "id": "rs-tateliza",
@@ -868,7 +875,7 @@
         {
           "id": 337,
           "level": 42,
-          "moves": "Light Screen \u00b7 Psychic \u00b7 Hypnosis \u00b7 Calm Mind",
+          "moves": "Light Screen · Psychic · Hypnosis · Calm Mind",
           "ability": "Levitate",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -876,7 +883,7 @@
         {
           "id": 338,
           "level": 42,
-          "moves": "Sunny Day \u00b7 Solar Beam \u00b7 Psychic \u00b7 Flamethrower",
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
           "ability": "Levitate",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -884,7 +891,7 @@
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
       "note": "Held items not independently verified.",
-      "sprite": "tateandliza"
+      "sprite": "tateandliza-gen3"
     },
     {
       "id": "rs-courtney2",
@@ -896,7 +903,7 @@
         {
           "id": 323,
           "level": 38,
-          "moves": "Take Down \u00b7 Amnesia \u00b7 Rock Slide \u00b7 Earthquake",
+          "moves": "Take Down · Amnesia · Rock Slide · Earthquake",
           "ability": "Magma Armor",
           "abilityBasis": "Only regular species ability in Generation III",
           "item": "None"
@@ -904,7 +911,7 @@
         {
           "id": 262,
           "level": 38,
-          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -915,7 +922,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "courtney"
+      "sprite": "courtney-gen3"
     },
     {
       "id": "rs-shelly2",
@@ -927,7 +934,7 @@
         {
           "id": 319,
           "level": 38,
-          "moves": "Crunch \u00b7 Screech \u00b7 Slash \u00b7 Taunt",
+          "moves": "Crunch · Screech · Slash · Taunt",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -935,7 +942,7 @@
         {
           "id": 262,
           "level": 38,
-          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -946,7 +953,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "shelly"
+      "sprite": "shelly-gen3"
     },
     {
       "id": "rs-maxie2",
@@ -958,7 +965,7 @@
         {
           "id": 262,
           "level": 41,
-          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -966,7 +973,7 @@
         {
           "id": 169,
           "level": 41,
-          "moves": "Bite \u00b7 Wing Attack \u00b7 Confuse Ray \u00b7 Air Cutter",
+          "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -974,7 +981,7 @@
         {
           "id": 323,
           "level": 43,
-          "moves": "Take Down \u00b7 Amnesia \u00b7 Rock Slide \u00b7 Earthquake",
+          "moves": "Take Down · Amnesia · Rock Slide · Earthquake",
           "ability": "Magma Armor",
           "abilityBasis": "Only regular species ability in Generation III",
           "item": "None"
@@ -985,7 +992,7 @@
       "versions": [
         "ruby"
       ],
-      "sprite": "maxie"
+      "sprite": "maxie-gen3"
     },
     {
       "id": "rs-archie2",
@@ -997,7 +1004,7 @@
         {
           "id": 262,
           "level": 41,
-          "moves": "Roar \u00b7 Swagger \u00b7 Scary Face \u00b7 Take Down",
+          "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1005,7 +1012,7 @@
         {
           "id": 169,
           "level": 41,
-          "moves": "Bite \u00b7 Wing Attack \u00b7 Confuse Ray \u00b7 Air Cutter",
+          "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1013,7 +1020,7 @@
         {
           "id": 319,
           "level": 43,
-          "moves": "Screech \u00b7 Slash \u00b7 Taunt \u00b7 Swagger",
+          "moves": "Screech · Slash · Taunt · Swagger",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1024,7 +1031,7 @@
       "versions": [
         "sapphire"
       ],
-      "sprite": "archie"
+      "sprite": "archie-gen3"
     },
     {
       "id": "rs-wallace",
@@ -1036,7 +1043,7 @@
         {
           "id": 370,
           "level": 40,
-          "moves": "Water Pulse \u00b7 Attract \u00b7 Sweet Kiss \u00b7 Flail",
+          "moves": "Water Pulse · Attract · Sweet Kiss · Flail",
           "ability": "Swift Swim",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -1044,7 +1051,7 @@
         {
           "id": 340,
           "level": 42,
-          "moves": "Rain Dance \u00b7 Water Pulse \u00b7 Amnesia \u00b7 Earthquake",
+          "moves": "Rain Dance · Water Pulse · Amnesia · Earthquake",
           "ability": "Oblivious",
           "abilityBasis": "Only regular species ability in Generation III",
           "item": ""
@@ -1052,7 +1059,7 @@
         {
           "id": 364,
           "level": 40,
-          "moves": "Encore \u00b7 Body Slam \u00b7 Aurora Beam \u00b7 Water Pulse",
+          "moves": "Encore · Body Slam · Aurora Beam · Water Pulse",
           "ability": "Thick Fat",
           "abilityBasis": "Generation III species ability",
           "item": ""
@@ -1060,7 +1067,7 @@
         {
           "id": 119,
           "level": 42,
-          "moves": "Water Pulse \u00b7 Rain Dance \u00b7 Fury Attack \u00b7 Horn Drill",
+          "moves": "Water Pulse · Rain Dance · Fury Attack · Horn Drill",
           "ability": "Swift Swim or Water Veil",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": ""
@@ -1068,14 +1075,15 @@
         {
           "id": 350,
           "level": 43,
-          "moves": "Water Pulse \u00b7 Twister \u00b7 Recover \u00b7 Ice Beam",
+          "moves": "Water Pulse · Twister · Recover · Ice Beam",
           "ability": "Marvel Scale",
           "abilityBasis": "Generation III species ability",
           "item": ""
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/gyms.shtml",
-      "note": "Held items not independently verified."
+      "note": "Held items not independently verified.",
+      "sprite": "wallace-gen3rs"
     },
     {
       "id": "rs-wally2",
@@ -1087,7 +1095,7 @@
         {
           "id": 334,
           "level": 44,
-          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1095,7 +1103,7 @@
         {
           "id": 301,
           "level": 43,
-          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "moves": "Sing · Assist · Charm · Feint Attack",
           "ability": "Cute Charm",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1103,7 +1111,7 @@
         {
           "id": 315,
           "level": 44,
-          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
           "ability": "Natural Cure or Poison Point",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1111,7 +1119,7 @@
         {
           "id": 82,
           "level": 41,
-          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1119,26 +1127,27 @@
         {
           "id": 282,
           "level": 45,
-          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "wally-gen3"
     },
     {
       "id": "rs-sidney",
       "name": "Sidney",
       "location": "Ever Grande City",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 262,
           "level": 46,
-          "moves": "Roar \u00b7 Take Down \u00b7 Sand Attack \u00b7 Crunch",
+          "moves": "Roar · Take Down · Sand Attack · Crunch",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1146,7 +1155,7 @@
         {
           "id": 275,
           "level": 48,
-          "moves": "Fake Out \u00b7 Double Team \u00b7 Swagger \u00b7 Extrasensory",
+          "moves": "Fake Out · Double Team · Swagger · Extrasensory",
           "ability": "Chlorophyll or Early Bird",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1154,7 +1163,7 @@
         {
           "id": 332,
           "level": 46,
-          "moves": "Leech Seed \u00b7 Feint Attack \u00b7 Needle Arm \u00b7 Cotton Spore",
+          "moves": "Leech Seed · Feint Attack · Needle Arm · Cotton Spore",
           "ability": "Sand Veil",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1162,7 +1171,7 @@
         {
           "id": 319,
           "level": 48,
-          "moves": "Crunch \u00b7 Swagger \u00b7 Surf \u00b7 Slash",
+          "moves": "Crunch · Swagger · Surf · Slash",
           "ability": "Rough Skin",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1170,26 +1179,27 @@
         {
           "id": 359,
           "level": 49,
-          "moves": "Aerial Ace \u00b7 Snatch \u00b7 Swords Dance \u00b7 Slash",
+          "moves": "Aerial Ace · Snatch · Swords Dance · Slash",
           "ability": "Pressure",
           "abilityBasis": "Generation III species ability",
           "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "sidney-gen3"
     },
     {
       "id": "rs-phoebe",
       "name": "Phoebe",
       "location": "Ever Grande City",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 356,
           "level": 48,
-          "moves": "Shadow Punch \u00b7 Confuse Ray \u00b7 Curse \u00b7 Future Sight",
+          "moves": "Shadow Punch · Confuse Ray · Curse · Future Sight",
           "ability": "Pressure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1197,7 +1207,7 @@
         {
           "id": 354,
           "level": 49,
-          "moves": "Shadow Ball \u00b7 Spite \u00b7 Feint Attack",
+          "moves": "Shadow Ball · Spite · Feint Attack",
           "ability": "Insomnia",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1205,7 +1215,7 @@
         {
           "id": 302,
           "level": 50,
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Attract \u00b7 Feint Attack",
+          "moves": "Shadow Ball · Psychic · Attract · Feint Attack",
           "ability": "Keen Eye",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1213,7 +1223,7 @@
         {
           "id": 354,
           "level": 49,
-          "moves": "Shadow Ball \u00b7 Psychic \u00b7 Toxic \u00b7 Skill Swap",
+          "moves": "Shadow Ball · Psychic · Toxic · Skill Swap",
           "ability": "Insomnia",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1221,26 +1231,27 @@
         {
           "id": 356,
           "level": 51,
-          "moves": "Shadow Ball \u00b7 Ice Beam \u00b7 Confuse Ray \u00b7 Earthquake",
+          "moves": "Shadow Ball · Ice Beam · Confuse Ray · Earthquake",
           "ability": "Pressure",
           "abilityBasis": "Generation III species ability",
           "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
-      "note": "First Banette fourth move not verified."
+      "note": "First Banette fourth move not verified.",
+      "sprite": "phoebe-gen3"
     },
     {
       "id": "rs-glacia",
       "name": "Glacia",
       "location": "Ever Grande City",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 362,
           "level": 50,
-          "moves": "Light Screen \u00b7 Crunch \u00b7 Hail \u00b7 Ice Beam",
+          "moves": "Light Screen · Crunch · Hail · Ice Beam",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1248,7 +1259,7 @@
         {
           "id": 364,
           "level": 50,
-          "moves": "Surf \u00b7 Body Slam \u00b7 Hail \u00b7 Ice Ball",
+          "moves": "Surf · Body Slam · Hail · Ice Ball",
           "ability": "Thick Fat",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1256,7 +1267,7 @@
         {
           "id": 364,
           "level": 52,
-          "moves": "Attract \u00b7 Dive \u00b7 Hail \u00b7 Blizzard",
+          "moves": "Attract · Dive · Hail · Blizzard",
           "ability": "Thick Fat",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1264,7 +1275,7 @@
         {
           "id": 362,
           "level": 52,
-          "moves": "Shadow Ball \u00b7 Crunch \u00b7 Hail \u00b7 Ice Beam",
+          "moves": "Shadow Ball · Crunch · Hail · Ice Beam",
           "ability": "Inner Focus",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1272,26 +1283,27 @@
         {
           "id": 365,
           "level": 53,
-          "moves": "Surf \u00b7 Body Slam \u00b7 Blizzard \u00b7 Sheer Cold",
+          "moves": "Surf · Body Slam · Blizzard · Sheer Cold",
           "ability": "Thick Fat",
           "abilityBasis": "Generation III species ability",
           "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "glacia-gen3"
     },
     {
       "id": "rs-drake",
       "name": "Drake",
       "location": "Ever Grande City",
       "category": "Elite Four",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 372,
           "level": 52,
-          "moves": "Rock Tomb \u00b7 Dragon Claw \u00b7 Protect \u00b7 Crunch",
+          "moves": "Rock Tomb · Dragon Claw · Protect · Crunch",
           "ability": "Rock Head",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1299,7 +1311,7 @@
         {
           "id": 334,
           "level": 54,
-          "moves": "Take Down \u00b7 Dragon Breath \u00b7 Dragon Dance \u00b7 Refresh",
+          "moves": "Take Down · Dragon Breath · Dragon Dance · Refresh",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1307,7 +1319,7 @@
         {
           "id": 330,
           "level": 53,
-          "moves": "Dig \u00b7 Dragon Breath \u00b7 Fly \u00b7 Sandstorm",
+          "moves": "Dig · Dragon Breath · Fly · Sandstorm",
           "ability": "Levitate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1315,7 +1327,7 @@
         {
           "id": 330,
           "level": 53,
-          "moves": "Flamethrower \u00b7 Crunch \u00b7 Dragon Breath \u00b7 Sand Attack",
+          "moves": "Flamethrower · Crunch · Dragon Breath · Sand Attack",
           "ability": "Levitate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1323,26 +1335,27 @@
         {
           "id": 373,
           "level": 55,
-          "moves": "Flamethrower \u00b7 Dragon Claw \u00b7 Fly \u00b7 Crunch",
+          "moves": "Flamethrower · Dragon Claw · Fly · Crunch",
           "ability": "Intimidate",
           "abilityBasis": "Generation III species ability",
           "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "drake-gen3"
     },
     {
       "id": "rs-steven",
       "name": "Steven",
       "location": "Ever Grande City",
       "category": "Champion",
-      "phase": "Pok\u00e9mon League",
+      "phase": "Pokémon League",
       "team": [
         {
           "id": 227,
           "level": 57,
-          "moves": "Toxic \u00b7 Aerial Ace \u00b7 Spikes \u00b7 Steel Wing",
+          "moves": "Toxic · Aerial Ace · Spikes · Steel Wing",
           "ability": "Keen Eye or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1350,7 +1363,7 @@
         {
           "id": 344,
           "level": 55,
-          "moves": "Reflect \u00b7 Light Screen \u00b7 Ancient Power \u00b7 Earthquake",
+          "moves": "Reflect · Light Screen · Ancient Power · Earthquake",
           "ability": "Levitate",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1358,7 +1371,7 @@
         {
           "id": 306,
           "level": 56,
-          "moves": "Thunder \u00b7 Earthquake \u00b7 Solar Beam \u00b7 Dragon Claw",
+          "moves": "Thunder · Earthquake · Solar Beam · Dragon Claw",
           "ability": "Sturdy or Rock Head",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1366,7 +1379,7 @@
         {
           "id": 346,
           "level": 56,
-          "moves": "Giga Drain \u00b7 Ancient Power \u00b7 Sludge Bomb \u00b7 Confuse Ray",
+          "moves": "Giga Drain · Ancient Power · Sludge Bomb · Confuse Ray",
           "ability": "Suction Cups",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1374,7 +1387,7 @@
         {
           "id": 348,
           "level": 56,
-          "moves": "Water Pulse \u00b7 Ancient Power \u00b7 Aerial Ace \u00b7 Slash",
+          "moves": "Water Pulse · Ancient Power · Aerial Ace · Slash",
           "ability": "Battle Armor",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1382,18 +1395,19 @@
         {
           "id": 376,
           "level": 58,
-          "moves": "Earthquake \u00b7 Psychic \u00b7 Meteor Mash \u00b7 Hyper Beam",
+          "moves": "Earthquake · Psychic · Meteor Mash · Hyper Beam",
           "ability": "Clear Body",
           "abilityBasis": "Generation III species ability",
           "item": "Sitrus Berry"
         }
       ],
       "source": "https://www.serebii.net/rubysapphire/elitefour.shtml",
-      "note": ""
+      "note": "",
+      "sprite": "steven-gen3"
     },
     {
       "id": "rs-wally-rematch1",
-      "name": "Wally \u2014 Rematch 1",
+      "name": "Wally — Rematch 1",
       "location": "Victory Road",
       "category": "Rival",
       "phase": "Postgame",
@@ -1401,7 +1415,7 @@
         {
           "id": 334,
           "level": 47,
-          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1409,7 +1423,7 @@
         {
           "id": 301,
           "level": 46,
-          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "moves": "Sing · Assist · Charm · Feint Attack",
           "ability": "Cute Charm",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1417,7 +1431,7 @@
         {
           "id": 315,
           "level": 47,
-          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
           "ability": "Natural Cure or Poison Point",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1425,7 +1439,7 @@
         {
           "id": 82,
           "level": 44,
-          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1433,7 +1447,7 @@
         {
           "id": 282,
           "level": 48,
-          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1441,11 +1455,11 @@
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
       "note": "",
-      "sprite": "wally"
+      "sprite": "wally-gen3"
     },
     {
       "id": "rs-wally-rematch2",
-      "name": "Wally \u2014 Rematch 2",
+      "name": "Wally — Rematch 2",
       "location": "Victory Road",
       "category": "Rival",
       "phase": "Postgame",
@@ -1453,7 +1467,7 @@
         {
           "id": 334,
           "level": 50,
-          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1461,7 +1475,7 @@
         {
           "id": 301,
           "level": 49,
-          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "moves": "Sing · Assist · Charm · Feint Attack",
           "ability": "Cute Charm",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1469,7 +1483,7 @@
         {
           "id": 315,
           "level": 50,
-          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
           "ability": "Natural Cure or Poison Point",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1477,7 +1491,7 @@
         {
           "id": 82,
           "level": 47,
-          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1485,7 +1499,7 @@
         {
           "id": 282,
           "level": 51,
-          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1493,11 +1507,11 @@
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
       "note": "",
-      "sprite": "wally"
+      "sprite": "wally-gen3"
     },
     {
       "id": "rs-wally-rematch3",
-      "name": "Wally \u2014 Rematch 3",
+      "name": "Wally — Rematch 3",
       "location": "Victory Road",
       "category": "Rival",
       "phase": "Postgame",
@@ -1505,7 +1519,7 @@
         {
           "id": 334,
           "level": 53,
-          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1513,7 +1527,7 @@
         {
           "id": 301,
           "level": 52,
-          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "moves": "Sing · Assist · Charm · Feint Attack",
           "ability": "Cute Charm",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1521,7 +1535,7 @@
         {
           "id": 315,
           "level": 53,
-          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
           "ability": "Natural Cure or Poison Point",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1529,7 +1543,7 @@
         {
           "id": 82,
           "level": 50,
-          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1537,7 +1551,7 @@
         {
           "id": 282,
           "level": 54,
-          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1545,11 +1559,11 @@
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
       "note": "",
-      "sprite": "wally"
+      "sprite": "wally-gen3"
     },
     {
       "id": "rs-wally-rematch4",
-      "name": "Wally \u2014 Rematch 4",
+      "name": "Wally — Rematch 4",
       "location": "Victory Road",
       "category": "Rival",
       "phase": "Postgame",
@@ -1557,7 +1571,7 @@
         {
           "id": 334,
           "level": 56,
-          "moves": "Aerial Ace \u00b7 Safeguard \u00b7 Dragon Breath \u00b7 Dragon Dance",
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
           "ability": "Natural Cure",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1565,7 +1579,7 @@
         {
           "id": 301,
           "level": 55,
-          "moves": "Sing \u00b7 Assist \u00b7 Charm \u00b7 Feint Attack",
+          "moves": "Sing · Assist · Charm · Feint Attack",
           "ability": "Cute Charm",
           "abilityBasis": "Generation III species ability",
           "item": "None"
@@ -1573,7 +1587,7 @@
         {
           "id": 315,
           "level": 56,
-          "moves": "Magical Leaf \u00b7 Leech Seed \u00b7 Giga Drain \u00b7 Toxic",
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
           "ability": "Natural Cure or Poison Point",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1581,7 +1595,7 @@
         {
           "id": 82,
           "level": 53,
-          "moves": "Supersonic \u00b7 Thunderbolt \u00b7 Tri Attack \u00b7 Screech",
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1589,7 +1603,7 @@
         {
           "id": 282,
           "level": 57,
-          "moves": "Double Team \u00b7 Calm Mind \u00b7 Psychic \u00b7 Future Sight",
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
           "ability": "Synchronize or Trace",
           "abilityBasis": "Possible regular Generation III species abilities; exact slot not verified",
           "item": "None"
@@ -1597,7 +1611,7 @@
       ],
       "source": "https://www.serebii.net/rubysapphire/wally.shtml",
       "note": "",
-      "sprite": "wally"
+      "sprite": "wally-gen3"
     }
   ]
 }
