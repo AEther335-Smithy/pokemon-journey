@@ -1928,6 +1928,276 @@
       "detailSource": "https://bulbapedia.bulbagarden.net/wiki/Silver_(game)"
     },
     {
+      "id": "will-rematch",
+      "name": "Will (Rematch)",
+      "sprite": "will",
+      "location": "Indigo Plateau · After 16 badges",
+      "category": "Elite Four",
+      "phase": "Postgame League",
+      "team": [
+        {
+          "id": 437,
+          "level": 58,
+          "ability": "Heatproof",
+          "item": "None",
+          "moves": "Gravity · Reflect · Payback · Psychic"
+        },
+        {
+          "id": 124,
+          "level": 60,
+          "ability": "Forewarn",
+          "item": "None",
+          "moves": "Fake Tears · Lovely Kiss · Dream Eater · Blizzard"
+        },
+        {
+          "id": 326,
+          "level": 59,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Confuse Ray · Signal Beam · Power Gem · Psychic"
+        },
+        {
+          "id": 80,
+          "level": 60,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Curse · Amnesia · Body Slam · Psychic"
+        },
+        {
+          "id": 282,
+          "level": 61,
+          "ability": "Trace",
+          "item": "None",
+          "moves": "Calm Mind · Charge Beam · Focus Blast · Psychic"
+        },
+        {
+          "id": 178,
+          "level": 62,
+          "ability": "Early Bird",
+          "item": "Sitrus Berry",
+          "moves": "Confuse Ray · Quick Attack · Shadow Ball · Psychic"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau/Generation_IV",
+      "note": "Upgraded Pokémon League team, available after earning all 16 badges."
+    },
+    {
+      "id": "koga-rematch",
+      "name": "Koga (Rematch)",
+      "sprite": "koga",
+      "location": "Indigo Plateau · After 16 badges",
+      "category": "Elite Four",
+      "phase": "Postgame League",
+      "team": [
+        {
+          "id": 435,
+          "level": 61,
+          "ability": "Aftermath",
+          "item": "None",
+          "moves": "Toxic · Dig · Sucker Punch · Explosion"
+        },
+        {
+          "id": 49,
+          "level": 63,
+          "ability": "Tinted Lens",
+          "item": "None",
+          "moves": "Baton Pass · Double Team · Silver Wind · Psychic"
+        },
+        {
+          "id": 454,
+          "level": 60,
+          "ability": "Dry Skin",
+          "item": "None",
+          "moves": "Swagger · X-Scissor · Cross Chop · Gunk Shot"
+        },
+        {
+          "id": 317,
+          "level": 62,
+          "ability": "Sticky Hold",
+          "item": "Leftovers",
+          "moves": "Sludge Bomb · Amnesia · Pain Split · Yawn"
+        },
+        {
+          "id": 169,
+          "level": 64,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Fly · Cross Poison · Mean Look · Toxic"
+        },
+        {
+          "id": 89,
+          "level": 62,
+          "ability": "Sticky Hold",
+          "item": "Black Sludge",
+          "moves": "Minimize · Screech · Swagger · Toxic"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau/Generation_IV",
+      "note": "Upgraded Pokémon League team, available after earning all 16 badges."
+    },
+    {
+      "id": "bruno-rematch",
+      "name": "Bruno (Rematch)",
+      "sprite": "bruno",
+      "location": "Indigo Plateau · After 16 badges",
+      "category": "Elite Four",
+      "phase": "Postgame League",
+      "team": [
+        {
+          "id": 237,
+          "level": 62,
+          "ability": "Technician",
+          "item": "None",
+          "moves": "Close Combat · Earthquake · Counter · Quick Attack"
+        },
+        {
+          "id": 106,
+          "level": 61,
+          "ability": "Reckless",
+          "item": "None",
+          "moves": "Close Combat · Blaze Kick · Reversal · Swagger"
+        },
+        {
+          "id": 107,
+          "level": 61,
+          "ability": "Iron Fist",
+          "item": "None",
+          "moves": "Close Combat · Drain Punch · Bullet Punch · Substitute"
+        },
+        {
+          "id": 297,
+          "level": 62,
+          "ability": "Guts",
+          "item": "Sitrus Berry",
+          "moves": "Bulk Up · Low Kick · Payback · Bullet Punch"
+        },
+        {
+          "id": 68,
+          "level": 64,
+          "ability": "No Guard",
+          "item": "None",
+          "moves": "Dynamic Punch · Stone Edge · Bullet Punch · Foresight"
+        },
+        {
+          "id": 448,
+          "level": 64,
+          "ability": "Inner Focus",
+          "item": "None",
+          "moves": "Close Combat · Iron Tail · Counter · Extreme Speed"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau/Generation_IV",
+      "note": "Upgraded Pokémon League team, available after earning all 16 badges."
+    },
+    {
+      "id": "karen-rematch",
+      "name": "Karen (Rematch)",
+      "sprite": "karen",
+      "location": "Indigo Plateau · After 16 badges",
+      "category": "Elite Four",
+      "phase": "Postgame League",
+      "team": [
+        {
+          "id": 461,
+          "level": 62,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Ice Punch · Night Slash · Low Kick · Ice Shard"
+        },
+        {
+          "id": 359,
+          "level": 62,
+          "ability": "Super Luck",
+          "item": "None",
+          "moves": "Detect · Perish Song · Night Slash · Psycho Cut"
+        },
+        {
+          "id": 442,
+          "level": 62,
+          "ability": "Pressure",
+          "item": "None",
+          "moves": "Curse · Confuse Ray · Pain Split · Sucker Punch"
+        },
+        {
+          "id": 229,
+          "level": 63,
+          "ability": "Flash Fire",
+          "item": "None",
+          "moves": "Nasty Plot · Dark Pulse · Flamethrower · Sludge Bomb"
+        },
+        {
+          "id": 430,
+          "level": 64,
+          "ability": "Super Luck",
+          "item": "None",
+          "moves": "Thunder Wave · Whirlwind · Drill Peck · Sucker Punch"
+        },
+        {
+          "id": 197,
+          "level": 64,
+          "ability": "Synchronize",
+          "item": "Sitrus Berry",
+          "moves": "Confuse Ray · Curse · Payback · Sucker Punch"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau/Generation_IV",
+      "note": "Upgraded Pokémon League team, available after earning all 16 badges."
+    },
+    {
+      "id": "lance-rematch",
+      "name": "Lance (Rematch)",
+      "sprite": "lance",
+      "location": "Indigo Plateau · After 16 badges",
+      "category": "Champion",
+      "phase": "Postgame League",
+      "team": [
+        {
+          "id": 373,
+          "level": 72,
+          "ability": "Intimidate",
+          "item": "Lum Berry",
+          "moves": "Dragon Claw · Flamethrower · Shadow Claw · Rest"
+        },
+        {
+          "id": 130,
+          "level": 68,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Dragon Dance · Waterfall · Ice Fang · Thunder Wave"
+        },
+        {
+          "id": 445,
+          "level": 72,
+          "ability": "Sand Veil",
+          "item": "None",
+          "moves": "Outrage · Swords Dance · Earthquake · Roar"
+        },
+        {
+          "id": 334,
+          "level": 73,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Double Team · Dragon Breath · Perish Song · Hyper Beam"
+        },
+        {
+          "id": 6,
+          "level": 68,
+          "ability": "Blaze",
+          "item": "None",
+          "moves": "Flamethrower · Hyper Beam · Dragon Claw · Air Slash"
+        },
+        {
+          "id": 149,
+          "level": 75,
+          "ability": "Inner Focus",
+          "item": "Sitrus Berry",
+          "moves": "Draco Meteor · Safeguard · Fire Blast · Hyper Beam"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Indigo_Plateau/Generation_IV",
+      "note": "Upgraded Pokémon League team, available after earning all 16 badges."
+    },
+    {
       "id": "red",
       "name": "Red",
       "location": "Mt. Silver summit",
