@@ -16,7 +16,8 @@
             "id": 4,
             "level": 5,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Scratch · Growl"
           }
         ],
         "Charmander": [
@@ -24,7 +25,8 @@
             "id": 7,
             "level": 5,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip"
           }
         ],
         "Squirtle": [
@@ -32,10 +34,12 @@
             "id": 1,
             "level": 5,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Growl"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue2",
@@ -52,13 +56,15 @@
             "id": 16,
             "level": 9,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack"
           },
           {
             "id": 4,
             "level": 8,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Scratch · Growl"
           }
         ],
         "Charmander": [
@@ -66,13 +72,15 @@
             "id": 16,
             "level": 9,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack"
           },
           {
             "id": 7,
             "level": 8,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Bubble"
           }
         ],
         "Squirtle": [
@@ -80,16 +88,19 @@
             "id": 16,
             "level": 9,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack"
           },
           {
             "id": 1,
             "level": 8,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Growl · Leech Seed"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-brock",
@@ -102,17 +113,20 @@
           "id": 74,
           "level": 12,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Defense Curl"
         },
         {
           "id": 95,
           "level": 14,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Screech · Bide"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue3",
@@ -129,25 +143,29 @@
             "id": 17,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 63,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport"
           },
           {
             "id": 19,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 4,
             "level": 17,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Scratch · Growl · Ember · Leer"
           }
         ],
         "Charmander": [
@@ -155,25 +173,29 @@
             "id": 17,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 63,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport"
           },
           {
             "id": 19,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 7,
             "level": 17,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Bubble · Water Gun"
           }
         ],
         "Squirtle": [
@@ -181,28 +203,33 @@
             "id": 17,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 63,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport"
           },
           {
             "id": 19,
             "level": 15,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 1,
             "level": 17,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Growl · Leech Seed · Vine Whip"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-misty",
@@ -215,17 +242,20 @@
           "id": 120,
           "level": 18,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Water Gun"
         },
         {
           "id": 121,
           "level": 21,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Water Gun · Bubble Beam"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue4",
@@ -242,25 +272,29 @@
             "id": 17,
             "level": 19,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 20,
             "level": 16,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 64,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 5,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Scratch · Growl · Ember · Leer"
           }
         ],
         "Charmander": [
@@ -268,25 +302,29 @@
             "id": 17,
             "level": 19,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 20,
             "level": 16,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 64,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 8,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Bubble · Water Gun"
           }
         ],
         "Squirtle": [
@@ -294,28 +332,33 @@
             "id": 17,
             "level": 19,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack"
           },
           {
             "id": 20,
             "level": 16,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Tail Whip · Quick Attack · Hyper Fang"
           },
           {
             "id": 64,
             "level": 18,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 2,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tackle · Growl · Leech Seed · Vine Whip"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-surge",
@@ -328,23 +371,27 @@
           "id": 100,
           "level": 21,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Screech · Sonic Boom"
         },
         {
           "id": 25,
           "level": 18,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Thunder Shock · Growl · Thunder Wave · Quick Attack"
         },
         {
           "id": 26,
           "level": 24,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Thunder Shock · Growl · Thunderbolt"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-erika",
@@ -357,23 +404,27 @@
           "id": 71,
           "level": 29,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Razor Leaf · Wrap · Poison Powder · Sleep Powder"
         },
         {
           "id": 114,
           "level": 24,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Constrict · Bind"
         },
         {
           "id": 45,
           "level": 29,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Petal Dance · Poison Powder · Mega Drain · Sleep Powder"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-giovanni1",
@@ -386,23 +437,27 @@
           "id": 95,
           "level": 25,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Screech · Bind · Rock Throw · Rage"
         },
         {
           "id": 111,
           "level": 24,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Horn Attack"
         },
         {
           "id": 115,
           "level": 29,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Comet Punch · Rage · Bite"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue5",
@@ -419,31 +474,36 @@
             "id": 17,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack · Whirlwind"
           },
           {
             "id": 102,
             "level": 23,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Barrage · Hypnosis"
           },
           {
             "id": 130,
             "level": 22,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 64,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 5,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Growl · Ember · Leer · Rage"
           }
         ],
         "Charmander": [
@@ -451,31 +511,36 @@
             "id": 17,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack · Whirlwind"
           },
           {
             "id": 58,
             "level": 23,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Roar · Ember · Leer"
           },
           {
             "id": 102,
             "level": 22,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Barrage · Hypnosis"
           },
           {
             "id": 64,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 8,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tail Whip · Bubble · Water Gun · Bite"
           }
         ],
         "Squirtle": [
@@ -483,34 +548,40 @@
             "id": 17,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Gust · Sand Attack · Quick Attack · Whirlwind"
           },
           {
             "id": 130,
             "level": 23,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 58,
             "level": 22,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Roar · Ember"
           },
           {
             "id": 64,
             "level": 20,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Teleport · Confusion · Disable"
           },
           {
             "id": 2,
             "level": 25,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Growl · Leech Seed · Vine Whip · Poison Powder"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-koga",
@@ -523,29 +594,34 @@
           "id": 109,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Smog · Sludge · Smokescreen"
         },
         {
           "id": 89,
           "level": 39,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Disable · Poison Gas · Minimize · Sludge"
         },
         {
           "id": 109,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Smog · Sludge · Smokescreen"
         },
         {
           "id": 110,
           "level": 43,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Smog · Sludge · Toxic · Self-Destruct"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue6",
@@ -562,31 +638,36 @@
             "id": 18,
             "level": 37,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Sand Attack · Quick Attack · Whirlwind · Wing Attack"
           },
           {
             "id": 102,
             "level": 38,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Reflect · Leech Seed · Stun Spore · Poison Powder"
           },
           {
             "id": 130,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 65,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Confusion · Disable · Psybeam · Recover"
           },
           {
             "id": 6,
             "level": 40,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Ember · Leer · Rage · Slash"
           }
         ],
         "Charmander": [
@@ -594,31 +675,36 @@
             "id": 18,
             "level": 37,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Sand Attack · Quick Attack · Whirlwind · Wing Attack"
           },
           {
             "id": 58,
             "level": 38,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Roar · Ember · Leer · Take Down"
           },
           {
             "id": 102,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Hypnosis · Reflect · Leech Seed · Stun Spore"
           },
           {
             "id": 65,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Confusion · Disable · Psybeam · Recover"
           },
           {
             "id": 9,
             "level": 40,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bubble · Water Gun · Bite · Withdraw"
           }
         ],
         "Squirtle": [
@@ -626,34 +712,40 @@
             "id": 18,
             "level": 37,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Sand Attack · Quick Attack · Whirlwind · Wing Attack"
           },
           {
             "id": 130,
             "level": 38,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 58,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Roar · Ember · Leer · Take Down"
           },
           {
             "id": 65,
             "level": 35,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Confusion · Disable · Psybeam · Recover"
           },
           {
             "id": 3,
             "level": 40,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Leech Seed · Vine Whip · Poison Powder · Razor Leaf"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-giovanni2",
@@ -666,29 +758,34 @@
           "id": 33,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Horn Attack · Poison Sting · Focus Energy · Fury Attack"
         },
         {
           "id": 115,
           "level": 35,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Comet Punch · Rage · Bite · Tail Whip"
         },
         {
           "id": 111,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Horn Attack · Stomp · Tail Whip"
         },
         {
           "id": 31,
           "level": 41,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Scratch · Tail Whip · Body Slam · Poison Sting"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-dojo",
@@ -701,17 +798,20 @@
           "id": 106,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Double Kick · Meditate · Rolling Kick"
         },
         {
           "id": 107,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Comet Punch · Agility · Fire Punch"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": "Optional battle."
+      "note": "Optional battle.",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-sabrina",
@@ -724,29 +824,34 @@
           "id": 64,
           "level": 38,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Disable · Psybeam · Recover · Psychic"
         },
         {
           "id": 122,
           "level": 37,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Confusion · Barrier · Light Screen · Double Slap"
         },
         {
           "id": 49,
           "level": 38,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Poison Powder · Leech Life · Stun Spore · Psybeam"
         },
         {
           "id": 65,
           "level": 43,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Psybeam · Recover · Psywave · Reflect"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blaine",
@@ -759,29 +864,34 @@
           "id": 58,
           "level": 42,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Ember · Leer · Take Down · Agility"
         },
         {
           "id": 77,
           "level": 40,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tail Whip · Stomp · Growl · Fire Spin"
         },
         {
           "id": 78,
           "level": 42,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tail Whip · Stomp · Growl · Fire Spin"
         },
         {
           "id": 59,
           "level": 47,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Roar · Ember · Fire Blast · Take Down"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-giovanni3",
@@ -794,35 +904,41 @@
           "id": 111,
           "level": 45,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Stomp · Tail Whip · Fury Attack · Horn Drill"
         },
         {
           "id": 51,
           "level": 42,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Growl · Dig · Sand Attack · Slash"
         },
         {
           "id": 31,
           "level": 44,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Scratch · Tail Whip · Body Slam · Poison Sting"
         },
         {
           "id": 34,
           "level": 45,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Tackle · Horn Attack · Poison Sting · Thrash"
         },
         {
           "id": 112,
           "level": 50,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Stomp · Tail Whip · Fissure · Horn Drill"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-blue7",
@@ -839,37 +955,43 @@
             "id": 18,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Agility"
           },
           {
             "id": 111,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Stomp · Tail Whip · Fury Attack · Horn Drill"
           },
           {
             "id": 102,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Leech Seed · Stun Spore · Poison Powder · Solar Beam"
           },
           {
             "id": 130,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 65,
             "level": 50,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 6,
             "level": 53,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Leer · Rage · Slash · Flamethrower"
           }
         ],
         "Charmander": [
@@ -877,37 +999,43 @@
             "id": 18,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Agility"
           },
           {
             "id": 111,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Stomp · Tail Whip · Fury Attack · Horn Drill"
           },
           {
             "id": 58,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Ember · Leer · Take Down · Agility"
           },
           {
             "id": 102,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Leech Seed · Stun Spore · Poison Powder · Solar Beam"
           },
           {
             "id": 65,
             "level": 50,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 9,
             "level": 53,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Withdraw · Skull Bash · Hydro Pump"
           }
         ],
         "Squirtle": [
@@ -915,40 +1043,47 @@
             "id": 18,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Quick Attack · Whirlwind · Wing Attack · Agility"
           },
           {
             "id": 111,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Stomp · Tail Whip · Fury Attack · Horn Drill"
           },
           {
             "id": 130,
             "level": 45,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Dragon Rage · Leer · Hydro Pump"
           },
           {
             "id": 58,
             "level": 47,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Ember · Leer · Take Down · Agility"
           },
           {
             "id": 65,
             "level": 50,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 3,
             "level": 53,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Vine Whip · Poison Powder · Razor Leaf · Growth"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-lorelei",
@@ -961,35 +1096,42 @@
           "id": 87,
           "level": 54,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Growl · Aurora Beam · Rest · Take Down"
         },
         {
           "id": 91,
           "level": 53,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Supersonic · Clamp · Aurora Beam · Spike Cannon"
         },
         {
           "id": 80,
           "level": 54,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Growl · Water Gun · Withdraw · Amnesia"
         },
         {
           "id": 124,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Double Slap · Ice Punch · Body Slam · Thrash"
         },
         {
           "id": 131,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Body Slam · Confuse Ray · Blizzard · Hydro Pump"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers",
+      "sprite": "lorelei-gen1rb"
     },
     {
       "id": "rb-bruno",
@@ -1002,35 +1144,41 @@
           "id": 95,
           "level": 53,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Rock Throw · Rage · Slam · Harden"
         },
         {
           "id": 107,
           "level": 55,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Ice Punch · Thunder Punch · Mega Punch · Counter"
         },
         {
           "id": 106,
           "level": 55,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Jump Kick · Focus Energy · High Jump Kick · Mega Kick"
         },
         {
           "id": 95,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Rock Throw · Rage · Slam · Harden"
         },
         {
           "id": 68,
           "level": 58,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Leer · Focus Energy · Fissure · Submission"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-agatha",
@@ -1043,35 +1191,42 @@
           "id": 94,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Confuse Ray · Night Shade · Hypnosis · Dream Eater"
         },
         {
           "id": 42,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Supersonic · Confuse Ray · Wing Attack · Haze"
         },
         {
           "id": 93,
           "level": 55,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Confuse Ray · Night Shade · Hypnosis · Dream Eater"
         },
         {
           "id": 24,
           "level": 58,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Bite · Glare · Screech · Acid"
         },
         {
           "id": 94,
           "level": 60,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Confuse Ray · Night Shade · Toxic · Dream Eater"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers",
+      "sprite": "agatha-gen1rb"
     },
     {
       "id": "rb-lance",
@@ -1084,35 +1239,41 @@
           "id": 130,
           "level": 58,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Dragon Rage · Leer · Hydro Pump · Hyper Beam"
         },
         {
           "id": 148,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Agility · Slam · Dragon Rage · Hyper Beam"
         },
         {
           "id": 148,
           "level": 56,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Agility · Slam · Dragon Rage · Hyper Beam"
         },
         {
           "id": 142,
           "level": 60,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Supersonic · Bite · Take Down · Hyper Beam"
         },
         {
           "id": 149,
           "level": 62,
           "ability": "Not applicable (Gen I)",
-          "item": "Not applicable (Gen I)"
+          "item": "Not applicable (Gen I)",
+          "moves": "Agility · Slam · Barrier · Hyper Beam"
         }
       ],
       "source": "https://raw.githubusercontent.com/pret/pokered/master/data/trainers/parties.asm",
-      "note": ""
+      "note": "",
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     },
     {
       "id": "rb-champion",
@@ -1129,37 +1290,43 @@
             "id": 18,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Whirlwind · Wing Attack · Sky Attack · Mirror Move"
           },
           {
             "id": 65,
             "level": 59,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 112,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tail Whip · Fury Attack · Horn Drill · Leer"
           },
           {
             "id": 103,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Barrage · Hypnosis · Stomp"
           },
           {
             "id": 130,
             "level": 63,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Dragon Rage · Leer · Hydro Pump · Hyper Beam"
           },
           {
             "id": 6,
             "level": 65,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Rage · Slash · Fire Blast · Fire Spin"
           }
         ],
         "Charmander": [
@@ -1167,37 +1334,43 @@
             "id": 18,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Whirlwind · Wing Attack · Sky Attack · Mirror Move"
           },
           {
             "id": 65,
             "level": 59,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 112,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tail Whip · Fury Attack · Horn Drill · Leer"
           },
           {
             "id": 59,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Roar · Ember · Leer · Take Down"
           },
           {
             "id": 103,
             "level": 63,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Barrage · Hypnosis · Stomp"
           },
           {
             "id": 9,
             "level": 65,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Bite · Withdraw · Blizzard · Hydro Pump"
           }
         ],
         "Squirtle": [
@@ -1205,40 +1378,47 @@
             "id": 18,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Whirlwind · Wing Attack · Sky Attack · Mirror Move"
           },
           {
             "id": 65,
             "level": 59,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Psybeam · Recover · Psychic · Reflect"
           },
           {
             "id": 112,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Tail Whip · Fury Attack · Horn Drill · Leer"
           },
           {
             "id": 130,
             "level": 61,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Dragon Rage · Leer · Hydro Pump · Hyper Beam"
           },
           {
             "id": 59,
             "level": 63,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Roar · Ember · Leer · Take Down"
           },
           {
             "id": 3,
             "level": 65,
             "ability": "Not applicable (Gen I)",
-            "item": "Not applicable (Gen I)"
+            "item": "Not applicable (Gen I)",
+            "moves": "Razor Leaf · Growth · Mega Drain · Solar Beam"
           }
         ]
-      }
+      },
+      "movesSource": "https://gardenflouer.com/lab/trainers"
     }
   ]
 }
