@@ -57,7 +57,7 @@
           "moves": "Tackle · Defense Curl · Rock Throw · Rock Tomb",
           "ability": "Rock Head or Sturdy",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 74,
@@ -65,7 +65,7 @@
           "moves": "Tackle · Defense Curl · Rock Throw · Rock Tomb",
           "ability": "Rock Head or Sturdy",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 299,
@@ -76,8 +76,9 @@
           "item": "Oran Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "roxanne-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "roxanne-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-rustboro-rival",
@@ -159,7 +160,7 @@
           "moves": "Karate Chop · Low Kick · Seismic Toss · Bulk Up",
           "ability": "Guts",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 307,
@@ -167,7 +168,7 @@
           "moves": "Focus Punch · Light Screen · Reflect · Bulk Up",
           "ability": "Pure Power",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 296,
@@ -178,8 +179,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "brawly-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "brawly-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-rival2",
@@ -304,7 +306,7 @@
           "moves": "Rollout · Spark · Self-Destruct · Shock Wave",
           "ability": "Soundproof or Static",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 309,
@@ -312,7 +314,7 @@
           "moves": "Shock Wave · Leer · Quick Attack · Howl",
           "ability": "Static or Lightning Rod",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 82,
@@ -320,7 +322,7 @@
           "moves": "Supersonic · Shock Wave · Thunder Wave · Sonic Boom",
           "ability": "Magnet Pull or Sturdy",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 310,
@@ -331,8 +333,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "wattson-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "wattson-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-tabitha1",
@@ -425,7 +428,7 @@
           "moves": "Overheat · Take Down · Magnitude · Sunny Day",
           "ability": "Oblivious",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 218,
@@ -433,7 +436,7 @@
           "moves": "Overheat · Smog · Light Screen · Sunny Day",
           "ability": "Magma Armor or Flame Body",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 323,
@@ -441,7 +444,7 @@
           "moves": "Overheat · Tackle · Sunny Day · Attract",
           "ability": "Magma Armor",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 324,
@@ -452,8 +455,9 @@
           "item": "White Herb"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "flannery-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "flannery-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-norman",
@@ -468,15 +472,15 @@
           "moves": "Teeter Dance · Psybeam · Facade · Encore",
           "ability": "Own Tempo",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 288,
           "level": 27,
-          "moves": "Slash · Facade · Encore · Feint Attack",
+          "moves": "Slash · Facade · Encore · Faint Attack",
           "ability": "Vital Spirit",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 264,
@@ -484,19 +488,20 @@
           "moves": "Slash · Belly Drum · Facade · Headbutt",
           "ability": "Pickup",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 289,
           "level": 31,
-          "moves": "Counter · Yawn · Facade · Feint Attack",
+          "moves": "Counter · Yawn · Facade · Faint Attack",
           "ability": "Truant",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "norman-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "norman-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-shelly1",
@@ -522,9 +527,9 @@
           "item": "None"
         }
       ],
-      "source": "https://bulbapedia.bulbagarden.net/wiki/Shelly",
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
       "sprite": "shelly-gen3",
-      "note": "Weather Institute battle."
+      "note": "Weather Institute battle. Species, levels and held items checked against game party data; default moves still require learnset verification."
     },
     {
       "id": "em-rival3",
@@ -630,7 +635,7 @@
           "moves": "Perish Song · Mirror Move · Safeguard · Aerial Ace",
           "ability": "Natural Cure",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 357,
@@ -638,7 +643,7 @@
           "moves": "Sunny Day · Aerial Ace · Solar Beam · Synthesis",
           "ability": "Chlorophyll",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 279,
@@ -646,7 +651,7 @@
           "moves": "Water Gun · Supersonic · Protect · Aerial Ace",
           "ability": "Keen Eye",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 227,
@@ -654,7 +659,7 @@
           "moves": "Sand Attack · Fury Attack · Steel Wing · Aerial Ace",
           "ability": "Keen Eye or Sturdy",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 334,
@@ -665,8 +670,9 @@
           "item": "Oran Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "winona-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "winona-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-rival4",
@@ -874,7 +880,7 @@
           "moves": "Odor Sleuth · Roar · Swagger · Scary Face",
           "ability": "Intimidate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 42,
@@ -882,11 +888,12 @@
           "moves": "Astonish · Bite · Wing Attack · Confuse Ray",
           "ability": "Inner Focus",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "matt-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "matt-gen3",
+      "note": "Species, levels and held items checked against game party data; default moves still require learnset verification."
     },
     {
       "id": "em-tateliza",
@@ -901,7 +908,7 @@
           "moves": "Earthquake · Ancient Power · Psychic · Light Screen",
           "ability": "Levitate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 178,
@@ -909,7 +916,7 @@
           "moves": "Psychic · Sunny Day · Confuse Ray · Calm Mind",
           "ability": "Synchronize or Early Bird",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 337,
@@ -928,9 +935,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
       "sprite": "tateandliza-gen3",
-      "note": "Double battle."
+      "note": "Double battle. Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-space",
@@ -1005,7 +1012,7 @@
           "moves": "Scary Face · Crunch · Screech · Slash",
           "ability": "Rough Skin",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 262,
@@ -1013,12 +1020,12 @@
           "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
       "sprite": "shelly-gen3",
-      "note": "Optional battle; may be paired with an Aqua Grunt (grunt excluded)."
+      "note": "Optional battle; may be paired with an Aqua Grunt (grunt excluded). Species, levels and held items checked against game party data; default moves still require learnset verification."
     },
     {
       "id": "em-archie",
@@ -1033,7 +1040,7 @@
           "moves": "Roar · Swagger · Scary Face · Take Down",
           "ability": "Intimidate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 169,
@@ -1041,7 +1048,7 @@
           "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
           "ability": "Inner Focus",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 319,
@@ -1049,11 +1056,12 @@
           "moves": "Screech · Slash · Taunt · Swagger",
           "ability": "Rough Skin",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "archie-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "archie-gen3",
+      "note": "Species, levels and held items checked against game party data; default moves still require learnset verification."
     },
     {
       "id": "em-juan",
@@ -1068,7 +1076,7 @@
           "moves": "Water Pulse · Attract · Sweet Kiss · Flail",
           "ability": "Swift Swim",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 340,
@@ -1076,7 +1084,7 @@
           "moves": "Rain Dance · Water Pulse · Amnesia · Earthquake",
           "ability": "Oblivious",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 364,
@@ -1084,7 +1092,7 @@
           "moves": "Encore · Body Slam · Aurora Beam · Water Pulse",
           "ability": "Thick Fat or Ice Body",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 342,
@@ -1092,7 +1100,7 @@
           "moves": "Water Pulse · Crabhammer · Taunt · Leer",
           "ability": "Hyper Cutter or Shell Armor",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 230,
@@ -1103,8 +1111,9 @@
           "item": "Chesto Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "juan-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "juan-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-wally2",
@@ -1170,7 +1179,7 @@
           "moves": "Roar · Double-Edge · Sand Attack · Crunch",
           "ability": "Intimidate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 275,
@@ -1178,15 +1187,15 @@
           "moves": "Torment · Double Team · Swagger · Extrasensory",
           "ability": "Chlorophyll or Early Bird",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 332,
           "level": 46,
-          "moves": "Leech Seed · Feint Attack · Needle Arm · Cotton Spore",
+          "moves": "Leech Seed · Faint Attack · Needle Arm · Cotton Spore",
           "ability": "Sand Veil",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 342,
@@ -1194,7 +1203,7 @@
           "moves": "Surf · Swords Dance · Strength · Facade",
           "ability": "Hyper Cutter or Shell Armor",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 359,
@@ -1205,8 +1214,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "sidney-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "sidney-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-phoebe",
@@ -1221,23 +1231,23 @@
           "moves": "Shadow Punch · Confuse Ray · Curse · Protect",
           "ability": "Pressure",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 354,
           "level": 49,
-          "moves": "Shadow Ball · Grudge · Will-O-Wisp · Feint Attack",
+          "moves": "Shadow Ball · Grudge · Will-O-Wisp · Faint Attack",
           "ability": "Insomnia",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 302,
           "level": 50,
-          "moves": "Shadow Ball · Double Team · Night Shade · Feint Attack",
+          "moves": "Shadow Ball · Double Team · Night Shade · Faint Attack",
           "ability": "Keen Eye",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 354,
@@ -1245,7 +1255,7 @@
           "moves": "Shadow Ball · Psychic · Thunderbolt · Facade",
           "ability": "Insomnia",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 356,
@@ -1256,8 +1266,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "phoebe-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "phoebe-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-glacia",
@@ -1272,7 +1283,7 @@
           "moves": "Encore · Body Slam · Hail · Ice Ball",
           "ability": "Thick Fat or Ice Body",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 362,
@@ -1280,7 +1291,7 @@
           "moves": "Light Screen · Crunch · Icy Wind · Ice Beam",
           "ability": "Inner Focus",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 364,
@@ -1288,7 +1299,7 @@
           "moves": "Attract · Double-Edge · Hail · Blizzard",
           "ability": "Thick Fat or Ice Body",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 362,
@@ -1296,7 +1307,7 @@
           "moves": "Shadow Ball · Explosion · Hail · Ice Beam",
           "ability": "Inner Focus",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 365,
@@ -1307,8 +1318,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "glacia-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "glacia-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-drake",
@@ -1323,7 +1335,7 @@
           "moves": "Rock Tomb · Dragon Claw · Protect · Double-Edge",
           "ability": "Rock Head",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 334,
@@ -1331,7 +1343,7 @@
           "moves": "Double-Edge · Dragon Breath · Dragon Dance · Aerial Ace",
           "ability": "Natural Cure",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 230,
@@ -1339,7 +1351,7 @@
           "moves": "Smokescreen · Dragon Dance · Surf · Body Slam",
           "ability": "Swift Swim",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 330,
@@ -1347,7 +1359,7 @@
           "moves": "Flamethrower · Crunch · Dragon Breath · Earthquake",
           "ability": "Levitate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 373,
@@ -1358,8 +1370,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "drake-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "drake-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-wallace",
@@ -1374,7 +1387,7 @@
           "moves": "Rain Dance · Water Spout · Double-Edge · Blizzard",
           "ability": "Water Veil or Oblivious",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 73,
@@ -1382,7 +1395,7 @@
           "moves": "Toxic · Hydro Pump · Sludge Bomb · Ice Beam",
           "ability": "Clear Body or Liquid Ooze",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 272,
@@ -1390,7 +1403,7 @@
           "moves": "Giga Drain · Surf · Leech Seed · Double Team",
           "ability": "Swift Swim or Rain Dish",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 340,
@@ -1398,7 +1411,7 @@
           "moves": "Earthquake · Surf · Amnesia · Hyper Beam",
           "ability": "Oblivious",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 130,
@@ -1406,7 +1419,7 @@
           "moves": "Dragon Dance · Earthquake · Hyper Beam · Surf",
           "ability": "Intimidate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 350,
@@ -1417,8 +1430,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "wallace-gen3rs"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "wallace-gen3rs",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     },
     {
       "id": "em-steven",
@@ -1433,7 +1447,7 @@
           "moves": "Toxic · Aerial Ace · Spikes · Steel Wing",
           "ability": "Keen Eye or Sturdy",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 344,
@@ -1441,7 +1455,7 @@
           "moves": "Reflect · Light Screen · Ancient Power · Earthquake",
           "ability": "Levitate",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 306,
@@ -1449,7 +1463,7 @@
           "moves": "Thunder · Earthquake · Solar Beam · Dragon Claw",
           "ability": "Sturdy or Rock Head",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 346,
@@ -1457,7 +1471,7 @@
           "moves": "Giga Drain · Ancient Power · Ingrain · Confuse Ray",
           "ability": "Suction Cups",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 348,
@@ -1465,7 +1479,7 @@
           "moves": "Water Pulse · Ancient Power · Aerial Ace · Slash",
           "ability": "Battle Armor",
           "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
-          "item": "Not verified"
+          "item": "None"
         },
         {
           "id": 376,
@@ -1476,8 +1490,9 @@
           "item": "Sitrus Berry"
         }
       ],
-      "source": "https://www.poketools.com/emerald/gym-leaders",
-      "sprite": "steven-gen3"
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "sprite": "steven-gen3",
+      "note": "Species, levels, moves and held items checked against Emerald game party data."
     }
   ]
 }
