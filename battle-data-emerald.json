@@ -1,0 +1,1483 @@
+{
+  "version": 1,
+  "battles": [
+    {
+      "id": "em-rival1",
+      "name": "May / Brendan",
+      "location": "Route 103",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "note": "Rival portrait uses May; actual rival depends on player character.",
+      "sprite": "may-gen3rs",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 255,
+            "level": 5,
+            "moves": "Scratch · Growl",
+            "ability": "Blaze",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 258,
+            "level": 5,
+            "moves": "Tackle · Growl",
+            "ability": "Torrent",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 252,
+            "level": 5,
+            "moves": "Pound · Leer",
+            "ability": "Overgrow",
+            "abilityBasis": "Generation III species ability",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "id": "em-roxanne",
+      "name": "Roxanne",
+      "location": "Rustboro City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 74,
+          "level": 12,
+          "moves": "Tackle · Defense Curl · Rock Throw · Rock Tomb",
+          "ability": "Rock Head or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 74,
+          "level": 12,
+          "moves": "Tackle · Defense Curl · Rock Throw · Rock Tomb",
+          "ability": "Rock Head or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 299,
+          "level": 15,
+          "moves": "Block · Harden · Tackle · Rock Tomb",
+          "ability": "Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Oran Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "roxanne-gen3"
+    },
+    {
+      "id": "em-rustboro-rival",
+      "name": "May / Brendan",
+      "location": "Rustboro City",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Emerald/Part_3",
+      "note": "Optional. May uses Torkoal; Brendan uses Slugma for the Torchic branch. Portrait and displayed team use May.",
+      "sprite": "may-gen3rs",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 270,
+            "level": 13,
+            "ability": "Swift Swim",
+            "item": "None",
+            "moves": "Astonish · Growl · Absorb · Nature Power",
+            "abilityBasis": "Generation III trainer reference"
+          },
+          {
+            "id": 255,
+            "level": 15,
+            "ability": "Blaze",
+            "item": "None",
+            "moves": "Scratch · Growl · Focus Energy · Ember",
+            "abilityBasis": "Generation III trainer reference"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 324,
+            "level": 13,
+            "ability": "White Smoke",
+            "item": "None",
+            "moves": "Ember · Smog · Curse",
+            "abilityBasis": "Generation III trainer reference"
+          },
+          {
+            "id": 258,
+            "level": 15,
+            "ability": "Torrent",
+            "item": "None",
+            "moves": "Growl · Mud-Slap · Water Gun · Bide",
+            "abilityBasis": "Generation III trainer reference"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 278,
+            "level": 13,
+            "ability": "Keen Eye",
+            "item": "None",
+            "moves": "Growl · Water Gun · Supersonic · Wing Attack",
+            "abilityBasis": "Generation III trainer reference"
+          },
+          {
+            "id": 252,
+            "level": 15,
+            "ability": "Overgrow",
+            "item": "None",
+            "moves": "Pound · Leer · Absorb · Quick Attack",
+            "abilityBasis": "Generation III trainer reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "em-brawly",
+      "name": "Brawly",
+      "location": "Dewford Town",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 66,
+          "level": 16,
+          "moves": "Karate Chop · Low Kick · Seismic Toss · Bulk Up",
+          "ability": "Guts",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 307,
+          "level": 16,
+          "moves": "Focus Punch · Light Screen · Reflect · Bulk Up",
+          "ability": "Pure Power",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 296,
+          "level": 19,
+          "moves": "Arm Thrust · Vital Throw · Reversal · Bulk Up",
+          "ability": "Thick Fat or Guts",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "brawly-gen3"
+    },
+    {
+      "id": "em-rival2",
+      "name": "May / Brendan",
+      "location": "Route 110",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "may-gen3rs",
+      "note": "Portrait uses May. Team selected by player starter; lead order may differ with player character.",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 278,
+            "level": 18,
+            "moves": "Growl · Water Gun · Supersonic · Wing Attack",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 271,
+            "level": 18,
+            "moves": "Astonish · Growl · Absorb · Nature Power",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 256,
+            "level": 20,
+            "moves": "Focus Energy · Ember · Double Kick · Peck",
+            "ability": "Blaze",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 271,
+            "level": 18,
+            "moves": "Astonish · Growl · Absorb · Nature Power",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 218,
+            "level": 18,
+            "moves": "Yawn · Smog · Ember · Rock Throw",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 259,
+            "level": 20,
+            "moves": "Water Gun · Bide · Mud Shot · Foresight",
+            "ability": "Torrent",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 218,
+            "level": 18,
+            "moves": "Yawn · Smog · Ember · Rock Throw",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 278,
+            "level": 18,
+            "moves": "Growl · Water Gun · Supersonic · Wing Attack",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 253,
+            "level": 20,
+            "moves": "Absorb · Quick Attack · Fury Cutter · Pursuit",
+            "ability": "Overgrow",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "em-wally1",
+      "name": "Wally",
+      "location": "Mauville City",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 280,
+          "level": 16,
+          "moves": "Growl · Confusion · Double Team · Teleport",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "wally-gen3"
+    },
+    {
+      "id": "em-wattson",
+      "name": "Wattson",
+      "location": "Mauville City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 100,
+          "level": 20,
+          "moves": "Rollout · Spark · Self-Destruct · Shock Wave",
+          "ability": "Soundproof or Static",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 309,
+          "level": 20,
+          "moves": "Shock Wave · Leer · Quick Attack · Howl",
+          "ability": "Static or Lightning Rod",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 82,
+          "level": 22,
+          "moves": "Supersonic · Shock Wave · Thunder Wave · Sonic Boom",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 310,
+          "level": 24,
+          "moves": "Quick Attack · Thunder Wave · Shock Wave · Howl",
+          "ability": "Static or Lightning Rod",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "wattson-gen3"
+    },
+    {
+      "id": "em-tabitha1",
+      "name": "Tabitha",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 18,
+          "moves": "Growl · Tackle · Ember",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 261,
+          "level": 20,
+          "moves": "Howl · Sand Attack · Bite · Odor Sleuth",
+          "ability": "Run Away",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 322,
+          "level": 22,
+          "moves": "Growl · Tackle · Ember · Magnitude",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 41,
+          "level": 22,
+          "moves": "Supersonic · Astonish · Bite · Wing Attack",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "tabitha-gen3"
+    },
+    {
+      "id": "em-maxie1",
+      "name": "Maxie",
+      "location": "Mt. Chimney",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 24,
+          "moves": "Sand Attack · Bite · Odor Sleuth · Roar",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 41,
+          "level": 24,
+          "moves": "Supersonic · Astonish · Bite · Wing Attack",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 323,
+          "level": 25,
+          "moves": "Tackle · Ember · Magnitude · Focus Energy",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "maxie-gen3"
+    },
+    {
+      "id": "em-flannery",
+      "name": "Flannery",
+      "location": "Lavaridge Town",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 24,
+          "moves": "Overheat · Take Down · Magnitude · Sunny Day",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 218,
+          "level": 24,
+          "moves": "Overheat · Smog · Light Screen · Sunny Day",
+          "ability": "Magma Armor or Flame Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 323,
+          "level": 26,
+          "moves": "Overheat · Tackle · Sunny Day · Attract",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 324,
+          "level": 29,
+          "moves": "Overheat · Sunny Day · Body Slam · Attract",
+          "ability": "White Smoke",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "White Herb"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "flannery-gen3"
+    },
+    {
+      "id": "em-norman",
+      "name": "Norman",
+      "location": "Petalburg City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 327,
+          "level": 27,
+          "moves": "Teeter Dance · Psybeam · Facade · Encore",
+          "ability": "Own Tempo",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 288,
+          "level": 27,
+          "moves": "Slash · Facade · Encore · Feint Attack",
+          "ability": "Vital Spirit",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 264,
+          "level": 29,
+          "moves": "Slash · Belly Drum · Facade · Headbutt",
+          "ability": "Pickup",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 289,
+          "level": 31,
+          "moves": "Counter · Yawn · Facade · Feint Attack",
+          "ability": "Truant",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "norman-gen3"
+    },
+    {
+      "id": "em-shelly1",
+      "name": "Shelly",
+      "location": "Weather Institute",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 318,
+          "level": 28,
+          "moves": "Focus Energy · Scary Face · Crunch · Screech",
+          "ability": "Rough Skin",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 28,
+          "moves": "Bite · Odor Sleuth · Roar · Swagger",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Shelly",
+      "sprite": "shelly-gen3",
+      "note": "Weather Institute battle."
+    },
+    {
+      "id": "em-rival3",
+      "name": "May / Brendan",
+      "location": "Route 119",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "may-gen3rs",
+      "note": "Portrait uses May. Team selected by player starter; lead order may differ with player character.",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 279,
+            "level": 29,
+            "moves": "Wing Attack · Supersonic · Mist · Protect",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 271,
+            "level": 29,
+            "moves": "Absorb · Nature Power · Fake Out · Fury Swipes",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 256,
+            "level": 31,
+            "moves": "Double Kick · Peck · Sand Attack · Bulk Up",
+            "ability": "Blaze",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 271,
+            "level": 29,
+            "moves": "Absorb · Nature Power · Fake Out · Fury Swipes",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 218,
+            "level": 29,
+            "moves": "Ember · Rock Throw · Harden · Amnesia",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 259,
+            "level": 31,
+            "moves": "Mud Shot · Foresight · Mud Sport · Take Down",
+            "ability": "Torrent",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 218,
+            "level": 29,
+            "moves": "Ember · Rock Throw · Harden · Amnesia",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 279,
+            "level": 29,
+            "moves": "Wing Attack · Supersonic · Mist · Protect",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 253,
+            "level": 31,
+            "moves": "Fury Cutter · Pursuit · Screech · Leaf Blade",
+            "ability": "Overgrow",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "em-winona",
+      "name": "Winona",
+      "location": "Fortree City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 333,
+          "level": 29,
+          "moves": "Perish Song · Mirror Move · Safeguard · Aerial Ace",
+          "ability": "Natural Cure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 357,
+          "level": 29,
+          "moves": "Sunny Day · Aerial Ace · Solar Beam · Synthesis",
+          "ability": "Chlorophyll",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 279,
+          "level": 30,
+          "moves": "Water Gun · Supersonic · Protect · Aerial Ace",
+          "ability": "Keen Eye",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 227,
+          "level": 31,
+          "moves": "Sand Attack · Fury Attack · Steel Wing · Aerial Ace",
+          "ability": "Keen Eye or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 334,
+          "level": 33,
+          "moves": "Earthquake · Dragon Breath · Dragon Dance · Aerial Ace",
+          "ability": "Natural Cure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Oran Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "winona-gen3"
+    },
+    {
+      "id": "em-rival4",
+      "name": "May / Brendan",
+      "location": "Lilycove City",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "may-gen3rs",
+      "note": "Portrait uses May. Team selected by player starter; lead order may differ with player character.",
+      "variants": {
+        "Treecko": [
+          {
+            "id": 357,
+            "level": 31,
+            "moves": "Stomp · Sweet Scent · Whirlwind · Magical Leaf",
+            "ability": "Chlorophyll",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 279,
+            "level": 32,
+            "moves": "Wing Attack · Supersonic · Mist · Protect",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 272,
+            "level": 32,
+            "moves": "Astonish · Growl · Absorb · Nature Power",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 256,
+            "level": 34,
+            "moves": "Peck · Sand Attack · Bulk Up · Quick Attack",
+            "ability": "Blaze",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Torchic": [
+          {
+            "id": 357,
+            "level": 31,
+            "moves": "Stomp · Sweet Scent · Whirlwind · Magical Leaf",
+            "ability": "Chlorophyll",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 272,
+            "level": 32,
+            "moves": "Astonish · Growl · Absorb · Nature Power",
+            "ability": "Swift Swim or Rain Dish",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 218,
+            "level": 32,
+            "moves": "Ember · Rock Throw · Harden · Amnesia",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 259,
+            "level": 34,
+            "moves": "Mud Shot · Foresight · Mud Sport · Take Down",
+            "ability": "Torrent",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ],
+        "Mudkip": [
+          {
+            "id": 357,
+            "level": 31,
+            "moves": "Stomp · Sweet Scent · Whirlwind · Magical Leaf",
+            "ability": "Chlorophyll",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 218,
+            "level": 32,
+            "moves": "Ember · Rock Throw · Harden · Amnesia",
+            "ability": "Magma Armor or Flame Body",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 279,
+            "level": 32,
+            "moves": "Wing Attack · Supersonic · Mist · Protect",
+            "ability": "Keen Eye",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          },
+          {
+            "id": 253,
+            "level": 34,
+            "moves": "Fury Cutter · Pursuit · Screech · Leaf Blade",
+            "ability": "Overgrow",
+            "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+            "item": "Not verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "em-tabitha2",
+      "name": "Tabitha",
+      "location": "Magma Hideout",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 322,
+          "level": 26,
+          "moves": "Tackle · Ember · Magnitude · Focus Energy",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 262,
+          "level": 28,
+          "moves": "Bite · Odor Sleuth · Roar · Swagger",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 41,
+          "level": 30,
+          "moves": "Astonish · Bite · Wing Attack · Confuse Ray",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 323,
+          "level": 33,
+          "moves": "Focus Energy · Take Down · Amnesia · Rock Slide",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "tabitha-gen3"
+    },
+    {
+      "id": "em-maxie2",
+      "name": "Maxie",
+      "location": "Magma Hideout",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 37,
+          "moves": "Roar · Swagger · Scary Face · Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 169,
+          "level": 38,
+          "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 323,
+          "level": 39,
+          "moves": "Take Down · Amnesia · Rock Slide · Earthquake",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "maxie-gen3"
+    },
+    {
+      "id": "em-matt",
+      "name": "Matt",
+      "location": "Aqua Hideout",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 34,
+          "moves": "Odor Sleuth · Roar · Swagger · Scary Face",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 42,
+          "level": 34,
+          "moves": "Astonish · Bite · Wing Attack · Confuse Ray",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "matt-gen3"
+    },
+    {
+      "id": "em-tateliza",
+      "name": "Tate & Liza",
+      "location": "Mossdeep City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 344,
+          "level": 41,
+          "moves": "Earthquake · Ancient Power · Psychic · Light Screen",
+          "ability": "Levitate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 178,
+          "level": 41,
+          "moves": "Psychic · Sunny Day · Confuse Ray · Calm Mind",
+          "ability": "Synchronize or Early Bird",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 337,
+          "level": 42,
+          "moves": "Light Screen · Psychic · Hypnosis · Calm Mind",
+          "ability": "Levitate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        },
+        {
+          "id": 338,
+          "level": 42,
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
+          "ability": "Levitate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "tateandliza-gen3",
+      "note": "Double battle."
+    },
+    {
+      "id": "em-space",
+      "name": "Maxie & Tabitha",
+      "location": "Mossdeep Space Center",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 42,
+          "moves": "Swagger · Scary Face · Take Down · Taunt",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 169,
+          "level": 43,
+          "moves": "Wing Attack · Confuse Ray · Air Cutter · Mean Look",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 44,
+          "moves": "Take Down · Amnesia · Rock Slide · Earthquake",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 323,
+          "level": 36,
+          "moves": "Focus Energy · Take Down · Amnesia · Rock Slide",
+          "ability": "Magma Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 262,
+          "level": 38,
+          "moves": "Roar · Swagger · Scary Face · Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        },
+        {
+          "id": 42,
+          "level": 40,
+          "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "None"
+        }
+      ],
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Emerald/Part_14",
+      "sprite": "maxie-gen3",
+      "note": "Multi battle alongside Steven."
+    },
+    {
+      "id": "em-shelly2",
+      "name": "Shelly",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 319,
+          "level": 37,
+          "moves": "Scary Face · Crunch · Screech · Slash",
+          "ability": "Rough Skin",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 262,
+          "level": 37,
+          "moves": "Roar · Swagger · Scary Face · Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "shelly-gen3",
+      "note": "Optional battle; may be paired with an Aqua Grunt (grunt excluded)."
+    },
+    {
+      "id": "em-archie",
+      "name": "Archie",
+      "location": "Seafloor Cavern",
+      "category": "Villain",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 41,
+          "moves": "Roar · Swagger · Scary Face · Take Down",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 169,
+          "level": 41,
+          "moves": "Bite · Wing Attack · Confuse Ray · Air Cutter",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 319,
+          "level": 43,
+          "moves": "Screech · Slash · Taunt · Swagger",
+          "ability": "Rough Skin",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "archie-gen3"
+    },
+    {
+      "id": "em-juan",
+      "name": "Juan",
+      "location": "Sootopolis City",
+      "category": "Gym",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 370,
+          "level": 41,
+          "moves": "Water Pulse · Attract · Sweet Kiss · Flail",
+          "ability": "Swift Swim",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 340,
+          "level": 41,
+          "moves": "Rain Dance · Water Pulse · Amnesia · Earthquake",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 364,
+          "level": 43,
+          "moves": "Encore · Body Slam · Aurora Beam · Water Pulse",
+          "ability": "Thick Fat or Ice Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 342,
+          "level": 43,
+          "moves": "Water Pulse · Crabhammer · Taunt · Leer",
+          "ability": "Hyper Cutter or Shell Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 230,
+          "level": 46,
+          "moves": "Water Pulse · Double Team · Ice Beam · Rest",
+          "ability": "Swift Swim",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Chesto Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "juan-gen3"
+    },
+    {
+      "id": "em-wally2",
+      "name": "Wally",
+      "location": "Victory Road",
+      "category": "Rival",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 334,
+          "level": 44,
+          "moves": "Aerial Ace · Safeguard · Dragon Breath · Dragon Dance",
+          "ability": "Natural Cure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 301,
+          "level": 43,
+          "moves": "Sing · Assist · Charm · Feint Attack",
+          "ability": "Cute Charm",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 315,
+          "level": 44,
+          "moves": "Magical Leaf · Leech Seed · Giga Drain · Toxic",
+          "ability": "Natural Cure or Poison Point",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 82,
+          "level": 41,
+          "moves": "Supersonic · Thunderbolt · Tri Attack · Screech",
+          "ability": "Magnet Pull or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 282,
+          "level": 45,
+          "moves": "Double Team · Calm Mind · Psychic · Future Sight",
+          "ability": "Synchronize or Trace",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "wally-gen3"
+    },
+    {
+      "id": "em-sidney",
+      "name": "Sidney",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 262,
+          "level": 46,
+          "moves": "Roar · Double-Edge · Sand Attack · Crunch",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 275,
+          "level": 48,
+          "moves": "Torment · Double Team · Swagger · Extrasensory",
+          "ability": "Chlorophyll or Early Bird",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 332,
+          "level": 46,
+          "moves": "Leech Seed · Feint Attack · Needle Arm · Cotton Spore",
+          "ability": "Sand Veil",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 342,
+          "level": 48,
+          "moves": "Surf · Swords Dance · Strength · Facade",
+          "ability": "Hyper Cutter or Shell Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 359,
+          "level": 49,
+          "moves": "Aerial Ace · Rock Slide · Swords Dance · Slash",
+          "ability": "Pressure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "sidney-gen3"
+    },
+    {
+      "id": "em-phoebe",
+      "name": "Phoebe",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 356,
+          "level": 48,
+          "moves": "Shadow Punch · Confuse Ray · Curse · Protect",
+          "ability": "Pressure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 354,
+          "level": 49,
+          "moves": "Shadow Ball · Grudge · Will-O-Wisp · Feint Attack",
+          "ability": "Insomnia",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 302,
+          "level": 50,
+          "moves": "Shadow Ball · Double Team · Night Shade · Feint Attack",
+          "ability": "Keen Eye",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 354,
+          "level": 49,
+          "moves": "Shadow Ball · Psychic · Thunderbolt · Facade",
+          "ability": "Insomnia",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 356,
+          "level": 51,
+          "moves": "Shadow Ball · Ice Beam · Rock Slide · Earthquake",
+          "ability": "Pressure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "phoebe-gen3"
+    },
+    {
+      "id": "em-glacia",
+      "name": "Glacia",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 364,
+          "level": 50,
+          "moves": "Encore · Body Slam · Hail · Ice Ball",
+          "ability": "Thick Fat or Ice Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 362,
+          "level": 50,
+          "moves": "Light Screen · Crunch · Icy Wind · Ice Beam",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 364,
+          "level": 52,
+          "moves": "Attract · Double-Edge · Hail · Blizzard",
+          "ability": "Thick Fat or Ice Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 362,
+          "level": 52,
+          "moves": "Shadow Ball · Explosion · Hail · Ice Beam",
+          "ability": "Inner Focus",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 365,
+          "level": 53,
+          "moves": "Surf · Body Slam · Ice Beam · Sheer Cold",
+          "ability": "Thick Fat or Ice Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "glacia-gen3"
+    },
+    {
+      "id": "em-drake",
+      "name": "Drake",
+      "location": "Ever Grande City",
+      "category": "Elite Four",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 372,
+          "level": 52,
+          "moves": "Rock Tomb · Dragon Claw · Protect · Double-Edge",
+          "ability": "Rock Head",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 334,
+          "level": 54,
+          "moves": "Double-Edge · Dragon Breath · Dragon Dance · Aerial Ace",
+          "ability": "Natural Cure",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 230,
+          "level": 53,
+          "moves": "Smokescreen · Dragon Dance · Surf · Body Slam",
+          "ability": "Swift Swim",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 330,
+          "level": 53,
+          "moves": "Flamethrower · Crunch · Dragon Breath · Earthquake",
+          "ability": "Levitate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 373,
+          "level": 55,
+          "moves": "Flamethrower · Dragon Claw · Rock Slide · Crunch",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "drake-gen3"
+    },
+    {
+      "id": "em-wallace",
+      "name": "Wallace",
+      "location": "Ever Grande City",
+      "category": "Champion",
+      "phase": "Hoenn",
+      "team": [
+        {
+          "id": 321,
+          "level": 57,
+          "moves": "Rain Dance · Water Spout · Double-Edge · Blizzard",
+          "ability": "Water Veil or Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 73,
+          "level": 55,
+          "moves": "Toxic · Hydro Pump · Sludge Bomb · Ice Beam",
+          "ability": "Clear Body or Liquid Ooze",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 272,
+          "level": 56,
+          "moves": "Giga Drain · Surf · Leech Seed · Double Team",
+          "ability": "Swift Swim or Rain Dish",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 340,
+          "level": 56,
+          "moves": "Earthquake · Surf · Amnesia · Hyper Beam",
+          "ability": "Oblivious",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 130,
+          "level": 56,
+          "moves": "Dragon Dance · Earthquake · Hyper Beam · Surf",
+          "ability": "Intimidate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 350,
+          "level": 58,
+          "moves": "Recover · Surf · Ice Beam · Toxic",
+          "ability": "Marvel Scale",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "wallace-gen3rs"
+    },
+    {
+      "id": "em-steven",
+      "name": "Steven",
+      "location": "Meteor Falls",
+      "category": "Special",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 227,
+          "level": 77,
+          "moves": "Toxic · Aerial Ace · Spikes · Steel Wing",
+          "ability": "Keen Eye or Sturdy",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 344,
+          "level": 75,
+          "moves": "Reflect · Light Screen · Ancient Power · Earthquake",
+          "ability": "Levitate",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 306,
+          "level": 76,
+          "moves": "Thunder · Earthquake · Solar Beam · Dragon Claw",
+          "ability": "Sturdy or Rock Head",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 346,
+          "level": 76,
+          "moves": "Giga Drain · Ancient Power · Ingrain · Confuse Ray",
+          "ability": "Suction Cups",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 348,
+          "level": 76,
+          "moves": "Water Pulse · Ancient Power · Aerial Ace · Slash",
+          "ability": "Battle Armor",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Not verified"
+        },
+        {
+          "id": 376,
+          "level": 78,
+          "moves": "Earthquake · Psychic · Meteor Mash · Shadow Ball",
+          "ability": "Clear Body",
+          "abilityBasis": "Possible Generation III species abilities; exact trainer slot not independently verified",
+          "item": "Sitrus Berry"
+        }
+      ],
+      "source": "https://www.poketools.com/emerald/gym-leaders",
+      "sprite": "steven-gen3"
+    }
+  ]
+}
