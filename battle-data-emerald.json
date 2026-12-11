@@ -1493,6 +1493,622 @@
       "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
       "sprite": "steven-gen3",
       "note": "Species, levels, moves and held items checked against Emerald game party data."
+    },
+    {
+      "location": "Rustboro City",
+      "sprite": "roxanne-gen3",
+      "id": "em-roxanne-rematch1",
+      "name": "Roxanne — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 76,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Protect · Rollout · Magnitude · Explosion",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 32
+        },
+        {
+          "id": 140,
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry",
+          "moves": "Swords Dance · Ice Beam · Surf · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 35
+        },
+        {
+          "id": 95,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Iron Tail · Explosion · Roar · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 35
+        },
+        {
+          "id": 299,
+          "ability": "Sturdy",
+          "item": "Sitrus Berry",
+          "moves": "Double Team · Explosion · Protect · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 37
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Rustboro City",
+      "sprite": "roxanne-gen3",
+      "id": "em-roxanne-rematch2",
+      "name": "Roxanne — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 138,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Protect · Ice Beam · Rock Slide · Surf",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 37
+        },
+        {
+          "id": 76,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Protect · Rollout · Magnitude · Explosion",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 37
+        },
+        {
+          "id": 141,
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry",
+          "moves": "Swords Dance · Ice Beam · Surf · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 40
+        },
+        {
+          "id": 95,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Iron Tail · Explosion · Roar · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 40
+        },
+        {
+          "id": 299,
+          "ability": "Sturdy",
+          "item": "Sitrus Berry",
+          "moves": "Double Team · Explosion · Protect · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 42
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Rustboro City",
+      "sprite": "roxanne-gen3",
+      "id": "em-roxanne-rematch3",
+      "name": "Roxanne — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 139,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Protect · Ice Beam · Rock Slide · Surf",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 42
+        },
+        {
+          "id": 76,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Protect · Rollout · Earthquake · Explosion",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 42
+        },
+        {
+          "id": 141,
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry",
+          "moves": "Swords Dance · Ice Beam · Surf · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 45
+        },
+        {
+          "id": 95,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Iron Tail · Explosion · Roar · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 45
+        },
+        {
+          "id": 299,
+          "ability": "Sturdy",
+          "item": "Sitrus Berry",
+          "moves": "Double Team · Explosion · Protect · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 47
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Rustboro City",
+      "sprite": "roxanne-gen3",
+      "id": "em-roxanne-rematch4",
+      "name": "Roxanne — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 142,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Rock Slide · Hyper Beam · Supersonic · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 47
+        },
+        {
+          "id": 76,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Focus Punch · Rollout · Earthquake · Explosion",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 47
+        },
+        {
+          "id": 139,
+          "ability": "Swift Swim",
+          "item": "None",
+          "moves": "Protect · Ice Beam · Rock Slide · Surf",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 47
+        },
+        {
+          "id": 141,
+          "ability": "Swift Swim",
+          "item": "Sitrus Berry",
+          "moves": "Swords Dance · Ice Beam · Surf · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 50
+        },
+        {
+          "id": 208,
+          "ability": "Rock Head",
+          "item": "None",
+          "moves": "Iron Tail · Explosion · Roar · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 50
+        },
+        {
+          "id": 299,
+          "ability": "Sturdy",
+          "item": "Sitrus Berry",
+          "moves": "Double Team · Explosion · Protect · Rock Slide",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 52
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Dewford Town",
+      "sprite": "brawly-gen3",
+      "id": "em-brawly-rematch1",
+      "name": "Brawly — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 68,
+          "ability": "Guts",
+          "item": "Sitrus Berry",
+          "moves": "Karate Chop · Rock Slide · Focus Punch · Bulk Up",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 33
+        },
+        {
+          "id": 307,
+          "ability": "Pure Power",
+          "item": "None",
+          "moves": "Psychic · Light Screen · Reflect · Focus Punch",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 33
+        },
+        {
+          "id": 237,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Pursuit · Counter · Protect · Triple Kick",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 35
+        },
+        {
+          "id": 297,
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry",
+          "moves": "Fake Out · Focus Punch · Belly Drum · Earthquake",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 37
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Dewford Town",
+      "sprite": "brawly-gen3",
+      "id": "em-brawly-rematch2",
+      "name": "Brawly — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 68,
+          "ability": "Guts",
+          "item": "Sitrus Berry",
+          "moves": "Karate Chop · Rock Slide · Focus Punch · Bulk Up",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 38
+        },
+        {
+          "id": 308,
+          "ability": "Pure Power",
+          "item": "None",
+          "moves": "Psychic · Light Screen · Reflect · Focus Punch",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 38
+        },
+        {
+          "id": 237,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Pursuit · Counter · Protect · Triple Kick",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 40
+        },
+        {
+          "id": 297,
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry",
+          "moves": "Fake Out · Focus Punch · Belly Drum · Earthquake",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 42
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Dewford Town",
+      "sprite": "brawly-gen3",
+      "id": "em-brawly-rematch3",
+      "name": "Brawly — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 107,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Sky Uppercut · Protect · Fire Punch · Ice Punch",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 40
+        },
+        {
+          "id": 68,
+          "ability": "Guts",
+          "item": "Sitrus Berry",
+          "moves": "Karate Chop · Rock Slide · Focus Punch · Bulk Up",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 43
+        },
+        {
+          "id": 308,
+          "ability": "Pure Power",
+          "item": "None",
+          "moves": "Focus Punch · Light Screen · Reflect · Psychic",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 43
+        },
+        {
+          "id": 237,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Pursuit · Counter · Protect · Triple Kick",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 45
+        },
+        {
+          "id": 297,
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry",
+          "moves": "Fake Out · Focus Punch · Belly Drum · Earthquake",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 47
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Dewford Town",
+      "sprite": "brawly-gen3",
+      "id": "em-brawly-rematch4",
+      "name": "Brawly — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 106,
+          "ability": "Limber",
+          "item": "None",
+          "moves": "Mega Kick · Focus Punch · Earthquake · Bulk Up",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 46
+        },
+        {
+          "id": 107,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Sky Uppercut · Protect · Fire Punch · Ice Punch",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 46
+        },
+        {
+          "id": 68,
+          "ability": "Guts",
+          "item": "Sitrus Berry",
+          "moves": "Cross Chop · Rock Slide · Focus Punch · Bulk Up",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 48
+        },
+        {
+          "id": 308,
+          "ability": "Pure Power",
+          "item": "None",
+          "moves": "Focus Punch · Light Screen · Reflect · Psychic",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 48
+        },
+        {
+          "id": 237,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Pursuit · Counter · Protect · Triple Kick",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 50
+        },
+        {
+          "id": 297,
+          "ability": "Thick Fat",
+          "item": "Sitrus Berry",
+          "moves": "Fake Out · Focus Punch · Belly Drum · Earthquake",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 52
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Mauville City",
+      "sprite": "wattson-gen3",
+      "id": "em-wattson-rematch1",
+      "name": "Wattson — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 179,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Protect · Thunder Wave · Light Screen",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 36
+        },
+        {
+          "id": 101,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Rollout · Thunder · Explosion · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 36
+        },
+        {
+          "id": 82,
+          "ability": "Magnet Pull",
+          "item": "Sitrus Berry",
+          "moves": "Supersonic · Protect · Thunder · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 38
+        },
+        {
+          "id": 310,
+          "ability": "Static",
+          "item": "Sitrus Berry",
+          "moves": "Bite · Thunder Wave · Thunder · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 40
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Mauville City",
+      "sprite": "wattson-gen3",
+      "id": "em-wattson-rematch2",
+      "name": "Wattson — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 25,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Slam · Rain Dance · Shock Wave",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 39
+        },
+        {
+          "id": 180,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Protect · Thunder Wave · Light Screen",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 41
+        },
+        {
+          "id": 101,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Rollout · Thunder · Explosion · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 41
+        },
+        {
+          "id": 82,
+          "ability": "Magnet Pull",
+          "item": "Sitrus Berry",
+          "moves": "Supersonic · Protect · Thunder · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 43
+        },
+        {
+          "id": 310,
+          "ability": "Static",
+          "item": "Sitrus Berry",
+          "moves": "Bite · Thunder Wave · Thunder · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 45
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Mauville City",
+      "sprite": "wattson-gen3",
+      "id": "em-wattson-rematch3",
+      "name": "Wattson — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 26,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Slam · Rain Dance · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 44
+        },
+        {
+          "id": 181,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Protect · Thunder Wave · Light Screen",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 46
+        },
+        {
+          "id": 101,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Rollout · Thunder · Explosion · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 46
+        },
+        {
+          "id": 82,
+          "ability": "Magnet Pull",
+          "item": "Sitrus Berry",
+          "moves": "Supersonic · Protect · Thunder · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 48
+        },
+        {
+          "id": 310,
+          "ability": "Static",
+          "item": "Sitrus Berry",
+          "moves": "Bite · Thunder Wave · Thunder · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 50
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Mauville City",
+      "sprite": "wattson-gen3",
+      "id": "em-wattson-rematch4",
+      "name": "Wattson — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 125,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Swift · Focus Punch · ThunderPunch · Light Screen",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 50
+        },
+        {
+          "id": 26,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Slam · Rain Dance · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 51
+        },
+        {
+          "id": 181,
+          "ability": "Static",
+          "item": "None",
+          "moves": "Thunder · Protect · Thunder Wave · Light Screen",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 51
+        },
+        {
+          "id": 101,
+          "ability": "Soundproof",
+          "item": "None",
+          "moves": "Rollout · Thunder · Explosion · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 53
+        },
+        {
+          "id": 82,
+          "ability": "Magnet Pull",
+          "item": "Sitrus Berry",
+          "moves": "Supersonic · Protect · Thunder · Rain Dance",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 53
+        },
+        {
+          "id": 310,
+          "ability": "Static",
+          "item": "Sitrus Berry",
+          "moves": "Bite · Thunder Wave · Thunder · Protect",
+          "abilityBasis": "Emerald first ability slot.",
+          "level": 55
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Party, moves and held items from original game data."
     }
   ]
 }
