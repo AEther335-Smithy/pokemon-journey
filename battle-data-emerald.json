@@ -2109,6 +2109,1586 @@
       ],
       "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
       "note": "Double Battle. Party, moves and held items from original game data."
+    },
+    {
+      "location": "Lavaridge Town",
+      "sprite": "flannery-gen3",
+      "id": "em-flannery-rematch1",
+      "name": "Flannery — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 219,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Attract · Light Screen · Rock Slide",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 38
+        },
+        {
+          "id": 77,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Flamethrower · Attract · Solar Beam · Bounce",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 36
+        },
+        {
+          "id": 323,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Earthquake · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 38
+        },
+        {
+          "id": 324,
+          "ability": "White Smoke",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Explosion · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 40
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Lavaridge Town",
+      "sprite": "flannery-gen3",
+      "id": "em-flannery-rematch2",
+      "name": "Flannery — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 58,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Helping Hand · Flamethrower · Roar · Sunny Day",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 41
+        },
+        {
+          "id": 219,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Attract · Light Screen · Rock Slide",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 77,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Flamethrower · Attract · Solar Beam · Bounce",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 41
+        },
+        {
+          "id": 323,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Earthquake · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 324,
+          "ability": "White Smoke",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Explosion · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 45
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Lavaridge Town",
+      "sprite": "flannery-gen3",
+      "id": "em-flannery-rematch3",
+      "name": "Flannery — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 228,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Roar · Solar Beam · Taunt · Sunny Day",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 58,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Helping Hand · Flamethrower · Sunny Day · Roar",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 219,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Attract · Light Screen · Rock Slide",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 78,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Flamethrower · Attract · Solar Beam · Bounce",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 323,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Earthquake · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 324,
+          "ability": "White Smoke",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Explosion · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Lavaridge Town",
+      "sprite": "flannery-gen3",
+      "id": "em-flannery-rematch4",
+      "name": "Flannery — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 59,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Helping Hand · Flamethrower · Sunny Day · Roar",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        },
+        {
+          "id": 219,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Attract · Light Screen · Rock Slide",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 229,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Roar · Solar Beam · Taunt · Sunny Day",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        },
+        {
+          "id": 78,
+          "ability": "Run Away",
+          "item": "None",
+          "moves": "Flamethrower · Attract · Solar Beam · Bounce",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        },
+        {
+          "id": 323,
+          "ability": "Magma Armor",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Earthquake · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 324,
+          "ability": "White Smoke",
+          "item": "White Herb",
+          "moves": "Overheat · Sunny Day · Explosion · Attract",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Petalburg City",
+      "sprite": "norman-gen3",
+      "id": "em-norman-rematch1",
+      "name": "Norman — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 113,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Light Screen · Sing · Skill Swap · Focus Punch",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 42
+        },
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Blizzard · Shadow Ball · Double-Edge · Fire Blast",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 42
+        },
+        {
+          "id": 327,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Teeter Dance · Skill Swap · Facade · Hypnosis",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Hyper Beam · Flamethrower · Thunderbolt · Shadow Ball",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 45
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Petalburg City",
+      "sprite": "norman-gen3",
+      "id": "em-norman-rematch2",
+      "name": "Norman — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Blizzard · Shadow Ball · Double-Edge · Fire Blast",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 47
+        },
+        {
+          "id": 113,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Light Screen · Sing · Skill Swap · Focus Punch",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 47
+        },
+        {
+          "id": 115,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Fake Out · Dizzy Punch · Endure · Reversal",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 45
+        },
+        {
+          "id": 327,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Teeter Dance · Skill Swap · Facade · Hypnosis",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Hyper Beam · Flamethrower · Thunderbolt · Shadow Ball",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Petalburg City",
+      "sprite": "norman-gen3",
+      "id": "em-norman-rematch3",
+      "name": "Norman — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Blizzard · Shadow Ball · Double-Edge · Fire Blast",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 52
+        },
+        {
+          "id": 242,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Light Screen · Sing · Skill Swap · Focus Punch",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 52
+        },
+        {
+          "id": 115,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Fake Out · Dizzy Punch · Endure · Reversal",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        },
+        {
+          "id": 327,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Teeter Dance · Skill Swap · Facade · Hypnosis",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Hyper Beam · Flamethrower · Thunderbolt · Shadow Ball",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Petalburg City",
+      "sprite": "norman-gen3",
+      "id": "em-norman-rematch4",
+      "name": "Norman — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Blizzard · Shadow Ball · Double-Edge · Fire Blast",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 57
+        },
+        {
+          "id": 242,
+          "ability": "Natural Cure",
+          "item": "None",
+          "moves": "Protect · Sing · Skill Swap · Focus Punch",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 57
+        },
+        {
+          "id": 115,
+          "ability": "Early Bird",
+          "item": "None",
+          "moves": "Fake Out · Dizzy Punch · Endure · Reversal",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        },
+        {
+          "id": 128,
+          "ability": "Intimidate",
+          "item": "None",
+          "moves": "Take Down · Protect · Fire Blast · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 57
+        },
+        {
+          "id": 327,
+          "ability": "Own Tempo",
+          "item": "None",
+          "moves": "Teeter Dance · Skill Swap · Facade · Hypnosis",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 289,
+          "ability": "Truant",
+          "item": "Sitrus Berry",
+          "moves": "Hyper Beam · Flamethrower · Thunderbolt · Shadow Ball",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 60
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Fortree City",
+      "sprite": "winona-gen3",
+      "id": "em-winona-rematch1",
+      "name": "Winona — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 147,
+          "ability": "Shed Skin",
+          "item": "Sitrus Berry",
+          "moves": "Thunder Wave · Thunderbolt · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 40
+        },
+        {
+          "id": 357,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Aerial Ace · Solar Beam · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 38
+        },
+        {
+          "id": 279,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Surf · Supersonic · Protect · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 41
+        },
+        {
+          "id": 227,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Whirlwind · Spikes · Steel Wing · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 334,
+          "ability": "Natural Cure",
+          "item": "Chesto Berry",
+          "moves": "Aerial Ace · Rest · Dragon Dance · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 45
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Fortree City",
+      "sprite": "winona-gen3",
+      "id": "em-winona-rematch2",
+      "name": "Winona — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 163,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Psychic · Reflect · Dream Eater",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 357,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Aerial Ace · Solar Beam · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 43
+        },
+        {
+          "id": 148,
+          "ability": "Shed Skin",
+          "item": "Sitrus Berry",
+          "moves": "Thunder Wave · Thunderbolt · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 45
+        },
+        {
+          "id": 279,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Surf · Supersonic · Protect · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 227,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Whirlwind · Spikes · Steel Wing · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 334,
+          "ability": "Natural Cure",
+          "item": "Chesto Berry",
+          "moves": "Aerial Ace · Rest · Dragon Dance · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Fortree City",
+      "sprite": "winona-gen3",
+      "id": "em-winona-rematch3",
+      "name": "Winona — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 164,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Psychic · Reflect · Dream Eater",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 357,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Aerial Ace · Solar Beam · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 49
+        },
+        {
+          "id": 148,
+          "ability": "Shed Skin",
+          "item": "Sitrus Berry",
+          "moves": "Thunder Wave · Thunderbolt · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        },
+        {
+          "id": 279,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Surf · Supersonic · Protect · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        },
+        {
+          "id": 227,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Whirlwind · Spikes · Steel Wing · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 334,
+          "ability": "Natural Cure",
+          "item": "Chesto Berry",
+          "moves": "Aerial Ace · Rest · Dragon Dance · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Fortree City",
+      "sprite": "winona-gen3",
+      "id": "em-winona-rematch4",
+      "name": "Winona — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 164,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Psychic · Reflect · Dream Eater",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 357,
+          "ability": "Chlorophyll",
+          "item": "None",
+          "moves": "Sunny Day · Aerial Ace · Solar Beam · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 54
+        },
+        {
+          "id": 279,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Surf · Supersonic · Protect · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        },
+        {
+          "id": 149,
+          "ability": "Inner Focus",
+          "item": "Sitrus Berry",
+          "moves": "Hyper Beam · Thunderbolt · Earthquake · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        },
+        {
+          "id": 227,
+          "ability": "Keen Eye",
+          "item": "None",
+          "moves": "Whirlwind · Spikes · Steel Wing · Aerial Ace",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 334,
+          "ability": "Natural Cure",
+          "item": "Chesto Berry",
+          "moves": "Sky Attack · Rest · Dragon Dance · Earthquake",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 60
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Mossdeep City",
+      "sprite": "tateandliza-gen3",
+      "id": "em-tateliza-rematch1",
+      "name": "Tate & Liza — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 79,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Yawn · Psychic · Calm Mind · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 344,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Earthquake · AncientPower · Psychic · Light Screen",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 49
+        },
+        {
+          "id": 178,
+          "ability": "Synchronize",
+          "item": "Chesto Berry",
+          "moves": "Psychic · Rest · Confuse Ray · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 49
+        },
+        {
+          "id": 337,
+          "ability": "Levitate",
+          "item": "Chesto Berry",
+          "moves": "Earthquake · Psychic · Rest · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        },
+        {
+          "id": 338,
+          "ability": "Levitate",
+          "item": "Sitrus Berry",
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Mossdeep City",
+      "sprite": "tateandliza-gen3",
+      "id": "em-tateliza-rematch2",
+      "name": "Tate & Liza — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 96,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Dream Eater · Headbutt · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 79,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Yawn · Psychic · Calm Mind · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 344,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Earthquake · AncientPower · Psychic · Light Screen",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 54
+        },
+        {
+          "id": 178,
+          "ability": "Synchronize",
+          "item": "Chesto Berry",
+          "moves": "Psychic · Rest · Confuse Ray · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 54
+        },
+        {
+          "id": 337,
+          "ability": "Levitate",
+          "item": "Chesto Berry",
+          "moves": "Earthquake · Psychic · Rest · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        },
+        {
+          "id": 338,
+          "ability": "Levitate",
+          "item": "Sitrus Berry",
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 55
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Mossdeep City",
+      "sprite": "tateandliza-gen3",
+      "id": "em-tateliza-rematch3",
+      "name": "Tate & Liza — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 97,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Dream Eater · Headbutt · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 344,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Earthquake · Explosion · Psychic · Light Screen",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 59
+        },
+        {
+          "id": 79,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Yawn · Psychic · Calm Mind · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 178,
+          "ability": "Synchronize",
+          "item": "Chesto Berry",
+          "moves": "Psychic · Rest · Confuse Ray · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 59
+        },
+        {
+          "id": 337,
+          "ability": "Levitate",
+          "item": "Chesto Berry",
+          "moves": "Earthquake · Psychic · Rest · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 60
+        },
+        {
+          "id": 338,
+          "ability": "Levitate",
+          "item": "Sitrus Berry",
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 60
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Mossdeep City",
+      "sprite": "tateandliza-gen3",
+      "id": "em-tateliza-rematch4",
+      "name": "Tate & Liza — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 97,
+          "ability": "Insomnia",
+          "item": "None",
+          "moves": "Hypnosis · Dream Eater · Headbutt · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 63
+        },
+        {
+          "id": 344,
+          "ability": "Levitate",
+          "item": "None",
+          "moves": "Earthquake · Explosion · Psychic · Light Screen",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 64
+        },
+        {
+          "id": 199,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Yawn · Psychic · Calm Mind · Protect",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 63
+        },
+        {
+          "id": 178,
+          "ability": "Synchronize",
+          "item": "Chesto Berry",
+          "moves": "Psychic · Rest · Confuse Ray · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 64
+        },
+        {
+          "id": 337,
+          "ability": "Levitate",
+          "item": "Chesto Berry",
+          "moves": "Earthquake · Psychic · Rest · Calm Mind",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 65
+        },
+        {
+          "id": 338,
+          "ability": "Levitate",
+          "item": "Sitrus Berry",
+          "moves": "Sunny Day · Solar Beam · Psychic · Flamethrower",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 65
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Sootopolis City",
+      "sprite": "juan-gen3",
+      "id": "em-juan-rematch1",
+      "name": "Juan — Rematch 1",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 60,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hypnosis · Rain Dance · Protect · Hydro Pump",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 340,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Rain Dance · Water Pulse · Double Team · Fissure",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 46
+        },
+        {
+          "id": 365,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Water Pulse · Body Slam · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 342,
+          "ability": "Hyper Cutter",
+          "item": "Chesto Berry",
+          "moves": "Rest · Crabhammer · Taunt · Double Team",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 48
+        },
+        {
+          "id": 230,
+          "ability": "Swift Swim",
+          "item": "Chesto Berry",
+          "moves": "Water Pulse · Double Team · Ice Beam · Rest",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Sootopolis City",
+      "sprite": "juan-gen3",
+      "id": "em-juan-rematch2",
+      "name": "Juan — Rematch 2",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 61,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hypnosis · Rain Dance · Protect · Hydro Pump",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 50
+        },
+        {
+          "id": 340,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Rain Dance · Water Pulse · Double Team · Fissure",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 51
+        },
+        {
+          "id": 365,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Water Pulse · Body Slam · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 342,
+          "ability": "Hyper Cutter",
+          "item": "Chesto Berry",
+          "moves": "Rest · Guillotine · Taunt · Double Team",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 53
+        },
+        {
+          "id": 230,
+          "ability": "Swift Swim",
+          "item": "Chesto Berry",
+          "moves": "Water Pulse · Double Team · Ice Beam · Rest",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 56
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Sootopolis City",
+      "sprite": "juan-gen3",
+      "id": "em-juan-rematch3",
+      "name": "Juan — Rematch 3",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 131,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hydro Pump · Perish Song · Ice Beam · Confuse Ray",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 56
+        },
+        {
+          "id": 340,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Rain Dance · Water Pulse · Double Team · Fissure",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 61,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hypnosis · Rain Dance · Protect · Hydro Pump",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 56
+        },
+        {
+          "id": 365,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Water Pulse · Body Slam · Protect · Ice Beam",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 342,
+          "ability": "Hyper Cutter",
+          "item": "Chesto Berry",
+          "moves": "Rest · Guillotine · Taunt · Double Team",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 58
+        },
+        {
+          "id": 230,
+          "ability": "Swift Swim",
+          "item": "Chesto Berry",
+          "moves": "Water Pulse · Double Team · Ice Beam · Rest",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 61
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "location": "Sootopolis City",
+      "sprite": "juan-gen3",
+      "id": "em-juan-rematch4",
+      "name": "Juan — Rematch 4",
+      "category": "Gym",
+      "phase": "Postgame",
+      "team": [
+        {
+          "id": 131,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hydro Pump · Perish Song · Ice Beam · Confuse Ray",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 61
+        },
+        {
+          "id": 340,
+          "ability": "Oblivious",
+          "item": "None",
+          "moves": "Rain Dance · Water Pulse · Double Team · Fissure",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 63
+        },
+        {
+          "id": 186,
+          "ability": "Water Absorb",
+          "item": "None",
+          "moves": "Hypnosis · Rain Dance · Hydro Pump · Perish Song",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 61
+        },
+        {
+          "id": 365,
+          "ability": "Thick Fat",
+          "item": "None",
+          "moves": "Water Pulse · Body Slam · Protect · Sheer Cold",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 63
+        },
+        {
+          "id": 342,
+          "ability": "Hyper Cutter",
+          "item": "Chesto Berry",
+          "moves": "Rest · Guillotine · Taunt · Double Team",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 63
+        },
+        {
+          "id": 230,
+          "ability": "Swift Swim",
+          "item": "Chesto Berry",
+          "moves": "Water Pulse · Double Team · Ice Beam · Rest",
+          "abilityBasis": "Generation III first ability slot; species slot transcription not independently audited.",
+          "level": 66
+        }
+      ],
+      "source": "https://github.com/pret/pokeemerald/blob/master/src/data/trainer_parties.h",
+      "note": "Double Battle. Original game party data; ability slots transcribed for Generation III."
+    },
+    {
+      "id": "em-frontier-anabel-silver",
+      "name": "Anabel — Silver Symbol",
+      "location": "Battle Tower",
+      "sprite": "anabel-gen3",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 65,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Bright Powder",
+          "moves": "ThunderPunch · Fire Punch · Ice Punch · Disable",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 244,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "Lum Berry",
+          "moves": "Fire Blast · Calm Mind · Return · Roar",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 143,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Quick Claw",
+          "moves": "Body Slam · Belly Drum · Yawn · Shadow Ball",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 35. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-anabel-gold",
+      "name": "Anabel — Gold Symbol",
+      "location": "Battle Tower",
+      "sprite": "anabel-gen3",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 243,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "Lum Berry",
+          "moves": "Thunderbolt · Calm Mind · Reflect · Rest",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 381,
+          "level": 50,
+          "ability": "Levitate",
+          "item": "Bright Powder",
+          "moves": "Psychic · Dragon Claw · Calm Mind · Recover",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 143,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Chesto Berry",
+          "moves": "Curse · Return · Rest · Shadow Ball",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 70. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-tucker-silver",
+      "name": "Tucker — Silver Symbol",
+      "location": "Battle Dome",
+      "sprite": "tucker",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 260,
+          "level": 50,
+          "ability": "Torrent",
+          "item": "Focus Band",
+          "moves": "Surf · Earthquake · Ice Beam · Counter",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 373,
+          "level": 50,
+          "ability": "Intimidate",
+          "item": "Lum Berry",
+          "moves": "Earthquake · Brick Break · Dragon Claw · Aerial Ace",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 6,
+          "level": 50,
+          "ability": "Blaze",
+          "item": "White Herb",
+          "moves": "Overheat · Rock Slide · Aerial Ace · Earthquake",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Tournament 5. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60. Uses two of the three registered Pokémon."
+    },
+    {
+      "id": "em-frontier-tucker-gold",
+      "name": "Tucker — Gold Symbol",
+      "location": "Battle Dome",
+      "sprite": "tucker",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 260,
+          "level": 50,
+          "ability": "Torrent",
+          "item": "Leftovers",
+          "moves": "Surf · Earthquake · Ice Beam · Mirror Coat",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 376,
+          "level": 50,
+          "ability": "Clear Body",
+          "item": "Quick Claw",
+          "moves": "Psychic · Meteor Mash · Earthquake · Protect",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 380,
+          "level": 50,
+          "ability": "Levitate",
+          "item": "Chesto Berry",
+          "moves": "Thunderbolt · Psychic · Calm Mind · Rest",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Tournament 10. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60. Uses two of the three registered Pokémon."
+    },
+    {
+      "id": "em-frontier-spenser-silver",
+      "name": "Spenser — Silver Symbol",
+      "location": "Battle Palace",
+      "sprite": "spenser",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 169,
+          "level": 50,
+          "ability": "Inner Focus",
+          "item": "Bright Powder",
+          "moves": "Confuse Ray · Double Team · Toxic · Fly",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 289,
+          "level": 50,
+          "ability": "Truant",
+          "item": "Scope Lens",
+          "moves": "Earthquake · Swagger · Shadow Ball · Brick Break",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 131,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Quick Claw",
+          "moves": "Ice Beam · Horn Drill · Confuse Ray · Protect",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 21. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-spenser-gold",
+      "name": "Spenser — Gold Symbol",
+      "location": "Battle Palace",
+      "sprite": "spenser",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 59,
+          "level": 50,
+          "ability": "Variable",
+          "item": "White Herb",
+          "moves": "Overheat · ExtremeSpeed · Roar · Protect",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 289,
+          "level": 50,
+          "ability": "Truant",
+          "item": "Scope Lens",
+          "moves": "Hyper Beam · Earthquake · Shadow Ball · Yawn",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 245,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "King's Rock",
+          "moves": "Blizzard · Surf · Bite · Calm Mind",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 42. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-greta-silver",
+      "name": "Greta — Silver Symbol",
+      "location": "Battle Arena",
+      "sprite": "greta",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 214,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Salac Berry",
+          "moves": "Megahorn · Rock Tomb · Endure · Reversal",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 197,
+          "level": 50,
+          "ability": "Synchronize",
+          "item": "Leftovers",
+          "moves": "Body Slam · Confuse Ray · Psychic · Faint Attack",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 292,
+          "level": 50,
+          "ability": "Wonder Guard",
+          "item": "Bright Powder",
+          "moves": "Shadow Ball · Return · Confuse Ray · Aerial Ace",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 28. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-greta-gold",
+      "name": "Greta — Gold Symbol",
+      "location": "Battle Arena",
+      "sprite": "greta",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 197,
+          "level": 50,
+          "ability": "Synchronize",
+          "item": "Chesto Berry",
+          "moves": "Double-Edge · Confuse Ray · Rest · Psychic",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 94,
+          "level": 50,
+          "ability": "Levitate",
+          "item": "Leftovers",
+          "moves": "Psychic · Hypnosis · Dream Eater · Destiny Bond",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 286,
+          "level": 50,
+          "ability": "Effect Spore",
+          "item": "Lum Berry",
+          "moves": "Spore · Focus Punch · Giga Drain · Headbutt",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Battle 56. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-lucy-silver",
+      "name": "Lucy — Silver Symbol",
+      "location": "Battle Pike",
+      "sprite": "lucy",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 336,
+          "level": 50,
+          "ability": "Shed Skin",
+          "item": "Quick Claw",
+          "moves": "Swagger · Crunch · Poison Fang · Giga Drain",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 213,
+          "level": 50,
+          "ability": "Sturdy",
+          "item": "Chesto Berry",
+          "moves": "Toxic · Sandstorm · Protect · Rest",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 350,
+          "level": 50,
+          "ability": "Marvel Scale",
+          "item": "Leftovers",
+          "moves": "Ice Beam · Mirror Coat · Surf · Recover",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Room 28. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-lucy-gold",
+      "name": "Lucy — Gold Symbol",
+      "location": "Battle Pike",
+      "sprite": "lucy",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 336,
+          "level": 50,
+          "ability": "Shed Skin",
+          "item": "Focus Band",
+          "moves": "Swagger · Crunch · Sludge Bomb · Giga Drain",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 208,
+          "level": 50,
+          "ability": "Variable",
+          "item": "Bright Powder",
+          "moves": "Earthquake · Rock Slide · Explosion · Screech",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 130,
+          "level": 50,
+          "ability": "Intimidate",
+          "item": "Chesto Berry",
+          "moves": "Dragon Dance · Return · Rest · Roar",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Room 140. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-brandon-silver",
+      "name": "Brandon — Silver Symbol",
+      "location": "Battle Pyramid",
+      "sprite": "brandon",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 377,
+          "level": 50,
+          "ability": "Clear Body",
+          "item": "Quick Claw",
+          "moves": "Explosion · Superpower · Earthquake · AncientPower",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 379,
+          "level": 50,
+          "ability": "Clear Body",
+          "item": "Leftovers",
+          "moves": "Earthquake · Metal Claw · Toxic · Iron Defense",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 378,
+          "level": 50,
+          "ability": "Clear Body",
+          "item": "Chesto Berry",
+          "moves": "Ice Beam · Amnesia · Thunder · Rest",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Floor 21. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-brandon-gold",
+      "name": "Brandon — Gold Symbol",
+      "location": "Battle Pyramid",
+      "sprite": "brandon",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [
+        {
+          "id": 144,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "Scope Lens",
+          "moves": "Blizzard · Water Pulse · Aerial Ace · Reflect",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 145,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "Lum Berry",
+          "moves": "Thunder · Detect · Drill Peck · Light Screen",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        },
+        {
+          "id": 146,
+          "level": 50,
+          "ability": "Pressure",
+          "item": "Bright Powder",
+          "moves": "Fire Blast · Hyper Beam · Aerial Ace · Safeguard",
+          "abilityBasis": "Frontier personalities generated randomly; Variable means no fixed ability."
+        }
+      ],
+      "source": "https://pokemaps.net/games/rse/battle-frontier",
+      "detailSource": "https://github.com/pret/pokeemerald/blob/master/src/frontier_util.c",
+      "note": "Floor 70. Level 50 format shown; Open Level scales to your highest Pokémon, minimum 60."
+    },
+    {
+      "id": "em-frontier-noland-silver",
+      "name": "Noland — Silver Symbol",
+      "location": "Battle Factory",
+      "sprite": "noland",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [],
+      "randomTeam": true,
+      "source": "https://www.serebii.net/emerald/frontierleader.shtml",
+      "note": "Battle 21. Random rental team; no fixed species, moves, items or abilities."
+    },
+    {
+      "id": "em-frontier-noland-gold",
+      "name": "Noland — Gold Symbol",
+      "location": "Battle Factory",
+      "sprite": "noland",
+      "category": "Special",
+      "phase": "Battle Frontier",
+      "team": [],
+      "randomTeam": true,
+      "source": "https://www.serebii.net/emerald/frontierleader.shtml",
+      "note": "Battle 42. Random rental team; no fixed species, moves, items or abilities."
     }
   ]
 }
